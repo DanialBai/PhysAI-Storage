@@ -1,0 +1,44 @@
+{
+  "protocol": "WORLD_SPEC section 31.11",
+  "gap_kwh": {
+    "own_less_kin": {
+      "mean": 0.3261560145836462,
+      "largest": {
+        "July": 1.3396124226268578,
+        "October": 1.5888492874713442,
+        "January": 3.1773422429796336,
+        "April": 1.5352027883612465
+      },
+      "mean_by_period": {
+        "July": 0.18585040605996378,
+        "October": 0.4357890421677808,
+        "January": 0.2248405545249901,
+        "April": 0.45814405558185
+      }
+    },
+    "known_less_kin": {
+      "mean": 0.41582039808234433,
+      "largest": {
+        "July": 1.4003304398762144,
+        "October": 1.8355307192651393,
+        "January": 3.363789986252211,
+        "April": 1.6383140051847254
+      },
+      "mean_by_period": {
+        "July": 0.2918775218673818,
+        "October": 0.46712172151598386,
+        "January": 0.2507861972404878,
+        "April": 0.6534961517055237
+      }
+    }
+  },
+  "one_price": {
+    "July": false,
+    "October": true,
+    "January": false,
+    "April": true
+  },
+  "files": {
+    "schedule_all.csv": "0ffe78992783907823c9cfb43bb216e398433ef982e8e855bc261569c1999a41"
+  }
+}

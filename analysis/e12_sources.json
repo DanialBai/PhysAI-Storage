@@ -1,0 +1,23 @@
+{
+  "oxford": {
+    "doi": "10.5287/bodleian:aVR4oDV4N",
+    "base": "https://ora.ox.ac.uk/objects/uuid:e41d3d4c-f74e-4d76-81fd-0caa77ec6cec/files/",
+    "files": [
+      ["meta_data.csv", "dtd96k277p", 30337], ["LICENSE", "r3b591896q", 1153],
+      ["readme.md.txt", "rkw52j8536", 3076], ["zip_to_npy.py", "dxp68kg603", 717],
+      ["GITT_OCV.mpt", "dw0892b24g", 83771698],
+      ["set_0.zip", "d3b591882v", 292802485], ["set_1.zip", "d7d278t433", 287351389],
+      ["set_2.zip", "dqj72p736b", 284543563], ["set_3.zip", "d8049g533x", 288562736],
+      ["set_4.zip", "df7623c86j", 291836884], ["set_5.zip", "dcz30ps94w", 280380830],
+      ["set_6.zip", "dgt54kn28c", 300798725], ["set_7.zip", "drx913q19w", 264814532],
+      ["set_8.zip", "dp8418n53w", 283778513], ["set_9.zip", "dfq977v07k", 300694522],
+      ["set_10.zip", "d9g54xh85t", 81975272]
+    ]
+  },
+  "dtu": {
+    "source": "DTU, ACES final report (4 November 2020)",
+    "url": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/238801002/ACES_project_final_report_04_11_2020.pdf",
+    "capacity_table_doi": "10.1109/TVT.2021.3093161",
+    "capacity_table_url": "https://backend.orbit.dtu.dk/ws/files/251913315/09468399.pdf"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "bootstrap_replicates": 2000,
+  "unit": "AUD per exposed home-year",
+  "comparison_timing": "Direct matched-minus-informed comparison added after scoring.",
+  "worlds": {
+    "base": {
+      "exposure": {
+        "early_homes": 114,
+        "early_years": 228,
+        "life_homes": 299,
+        "life_years": 3446
+      },
+      "informed_minus_primary": {
+        "estimate": 0.5954513014195774,
+        "low": 0.3193510956345586,
+        "high": 0.9136292137595696
+      },
+      "matched_minus_informed": {
+        "estimate": -0.13857734453458323,
+        "low": -0.34407130996647706,
+        "high": 0.027693021669084727
+      },
+      "bootstrap_seed": [
+        20261119,
+        0,
+        0,
+        30
+      ],
+      "input_sha256": {
+        "home_metrics.csv.gz": "b4a3a3cbccdee88dc1ccdd8266e9f224e5dc88d155341dbe86941fda2683e17a",
+        "contrasts.csv.gz": "59ebe1060c90765dbe7290ad700c4a0f0ec20d3a905b921da0634fe59d37b656"
+      }
+    },
+    "flat": {
+      "exposure": {
+        "early_homes": 114,
+        "early_years": 228,
+        "life_homes": 299,
+        "life_years": 3446
+      },
+      "informed_minus_primary": {
+        "estimate": 0.015975867837682765,
+        "low": -0.21750503436055846,
+        "high": 0.26070976374791044
+      },
+      "matched_minus_informed": {
+        "estimate": -0.44730079426090386,
+        "low": -0.5865612104751912,
+        "high": -0.3129087702140898
+      },
+      "bootstrap_seed": [
+        20261119,
+        1,
+        0,
+        30
+      ],
+      "input_sha256": {
+        "home_metrics.csv.gz": "42fc9da3f58372be8d8a1399f87b0e00836cc36ae731d18fa11c574fa13272be",
+        "contrasts.csv.gz": "64ae536e0f496374e1608f02a2c8b2d0cec52d5c0ae4498e4b592d73c0df9ca9"
+      }
+    }
+  }
+}

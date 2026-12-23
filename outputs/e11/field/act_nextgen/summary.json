@@ -1,0 +1,30 @@
+{
+  "sites": 100,
+  "sign_unresolved": 0,
+  "positive_means_charge": 100,
+  "calendar_site_months": 1200,
+  "covered_site_months": 1199,
+  "sites_with_eligible_months": 100,
+  "eligible_months": 1199,
+  "signed_loss_pct_per_month": {
+    "n": 1199,
+    "mean": 4.295590167883158,
+    "median": 3.4800519391976663,
+    "q25": 2.30757268135792,
+    "q75": 5.134397006916471
+  },
+  "median_monthly_loss_pct_per_site": {
+    "n": 100,
+    "mean": 4.3403227772097654,
+    "median": 3.440898505288621,
+    "q25": 2.4637811695889225,
+    "q75": 5.188285826914839
+  },
+  "negative_loss_months": 36,
+  "independent_grid_meter": false,
+  "common_cadence_seconds": 300,
+  "gap_limit_seconds": 450,
+  "timezone": "Australia/Sydney",
+  "sign_min_n": 30,
+  "sign_min_abs_correlation": 0.2
+}

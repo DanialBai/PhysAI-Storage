@@ -1,0 +1,49 @@
+{
+  "scope": "Post hoc scale comparison, base time-of-use, zero refund, battery, 30 training homes, 200 draws per fold, six equally weighted prices.",
+  "homes": 299,
+  "decision_home_years": 3446,
+  "unit": "AUD per exposed home-year unless otherwise specified",
+  "general_meter": {
+    "annual_supply_charge": 643.6045,
+    "no_battery_bill": 1982.2762689169808,
+    "specification_bill": 1371.980682599897,
+    "matched_bill": 1369.0992101229888,
+    "specification_operating_savings": 610.2955863170839
+  },
+  "matched_minus_specification": {
+    "extra_operating_savings": 2.881472476908209,
+    "extra_committed_payments": 2.424598520023216,
+    "net_gain": 0.45687395688499416,
+    "net_percent_of_spec_bill": 0.03330031994468174,
+    "bill_reduction_percent_of_spec_bill": 0.21002281689912955,
+    "net_percent_of_no_battery_bill": 0.02304794563951511,
+    "net_percent_of_spec_operating_savings": 0.07486109471019861,
+    "median_household_net_per_year": 0.0,
+    "net_per_home_over_observed_horizon": 5.2655105532631765,
+    "net_by_equipment_price": {
+      "100": 1.766391138549011,
+      "200": 0.9429216450251943,
+      "300": 0.032416341194675624,
+      "400": -0.0004853834583400385,
+      "600": 0.0,
+      "900": 0.0
+    }
+  },
+  "steep_minus_specification": {
+    "net": -4.999769223188282,
+    "net_percent_of_spec_bill": -0.3644197973482938
+  },
+  "perfect_foresight_minus_specification": 2.0609816334786046,
+  "matched_gain_as_percent_of_perfect_foresight_gap": 22.16778400464756,
+  "controlled_load_sensitivity": {
+    "homes_with_separate_load": 136,
+    "controlled_load_1": {
+      "mean_bill": 1545.4497681977239,
+      "net_gain_percent": 0.029562523886997146
+    },
+    "controlled_load_2": {
+      "mean_bill": 1584.4414214745386,
+      "net_gain_percent": 0.028835017230224306
+    }
+  }
+}

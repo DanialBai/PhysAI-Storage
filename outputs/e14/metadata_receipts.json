@@ -1,0 +1,14 @@
+[
+  {
+    "file": "record.json",
+    "url": "https://zenodo.org/api/records/22947521",
+    "bytes": 11049,
+    "sha256": "70a8dd90fd407c2c31f31ed04ce2d1091520bc623e0b1383ce7ab787dccfa9f7"
+  },
+  {
+    "file": "zenodo_record.json",
+    "url": "https://zenodo.org/api/records/24119965",
+    "bytes": 48615,
+    "sha256": "e94af2cfb06dec8696d5d17fe3945904a0748e7ee86f744e0f3ec32a29464291"
+  }
+]

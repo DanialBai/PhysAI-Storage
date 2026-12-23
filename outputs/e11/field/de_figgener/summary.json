@@ -1,0 +1,35 @@
+{
+  "systems": 21,
+  "archive_months": 1269,
+  "scheduled_tests": 60,
+  "published_capacity_points": 60,
+  "matched_within_two_days": 60,
+  "unmatched_capacity_points": 0,
+  "max_abs_difference_published_age_years": 0.0026071737823585295,
+  "early_test_counts": {
+    "0": 14,
+    "1": 6,
+    "2": 1
+  },
+  "sites_with_late_test": 17,
+  "own_vs_hold_eligible": 1,
+  "three_way_eligible": 0,
+  "late_tests_in_three_way": 0,
+  "mae_pp": {
+    "hold": {
+      "n": 0
+    },
+    "own": {
+      "n": 0
+    },
+    "donor": {
+      "n": 0
+    }
+  },
+  "donor_minus_hold_mae_pp": {
+    "n": 0
+  },
+  "capacity_source": "Supplementary Data 1, Fig 8 a)-d), Capacity_Ah / system nominal Ah",
+  "dated_schedule_source": "Capacity_Tests.xlsx",
+  "donor_cutoff": "strictly before target's second installation anniversary"
+}

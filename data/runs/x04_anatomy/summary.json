@@ -1,0 +1,1290 @@
+{
+  "anatomy": {
+    "pv_yield": {
+      "name": "pv_yield",
+      "homes": 2649,
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "home_years": 9190,
+      "spread_sd": 0.25100395349665483,
+      "spread_robust_sd": 0.1469801734524217,
+      "icc_last3": {
+        "icc": 0.7121079892826826,
+        "sd_site": 0.21408005757967416,
+        "sd_within": 0.13611879325537976,
+        "homes": 2393,
+        "years": 3
+      },
+      "icc_all": {
+        "icc": 0.7312586565863773,
+        "sd_site": 0.2049130954764418,
+        "sd_within": 0.12422283765618503,
+        "homes": 1283,
+        "years": 4
+      },
+      "variogram_classical": [
+        0.015583443130794902,
+        0.020950183813534314,
+        0.022727488022817037
+      ],
+      "variogram_robust": [
+        0.0003984681402198904,
+        0.0007922250171557646,
+        0.0014410181891600156
+      ],
+      "variogram_pairs": [
+        6532,
+        3895,
+        1289
+      ],
+      "growth_classical": 1.458438153369622,
+      "growth_robust": 3.6163949980161654,
+      "change_autocorr": -0.2595793840122806,
+      "jumps": {
+        "over_30pct": {
+          "rate_per_home_year": 0.07746478873239436,
+          "followed": 272,
+          "reverts": 0.3492647058823529,
+          "stays": 0.5367647058823529,
+          "downward": 0.4963235294117647
+        },
+        "over_50pct": {
+          "rate_per_home_year": 0.041641151255358236,
+          "followed": 142,
+          "reverts": 0.3380281690140845,
+          "stays": 0.5704225352112676,
+          "downward": 0.47183098591549294
+        }
+      },
+      "events": {
+        "spike_rate": 0.020329387545033453,
+        "spike_years": 3886,
+        "spike_downward": 0.9620253164556962,
+        "step_rate": 0.00857365549493375,
+        "step_transitions": 1283,
+        "step_downward": 0.36363636363636365
+      },
+      "common_year_effect": [
+        -0.03421579102884742,
+        0.0013506569046084493,
+        0.03459621600310836,
+        -0.001731081878867613
+      ],
+      "common_year_sd": 0.02435384690356329,
+      "ordinary_year": {
+        "walk": {
+          "sd_noise": 0.0,
+          "sd_walk_per_year": 0.031005668875900214,
+          "share_of_change_that_stays": 1.0,
+          "rmse": 0.0001085708333193009,
+          "ci95_var": {
+            "noise": [
+              0.0,
+              0.0
+            ],
+            "walk": [
+              0.0007807075913214292,
+              0.0011433099174783198
+            ]
+          }
+        },
+        "three": {
+          "sd_noise": 0.016116685712403548,
+          "sd_walk_per_year": 0.004733378145322721,
+          "sd_site_trend_per_year": 0.015969855824908893,
+          "ci95_sd": {
+            "noise": [
+              0.005329287462498504,
+              0.01680762699715219
+            ],
+            "walk": [
+              0.0,
+              0.026076086206925687
+            ],
+            "site_trend": [
+              0.0068186401885149735,
+              0.01753777683162118
+            ]
+          }
+        },
+        "fixed_share_one_year": 0.9815551090596212
+      }
+    },
+    "controlled_load": {
+      "name": "controlled_load",
+      "homes": 3530,
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "home_years": 25851,
+      "spread_sd": 0.5495448720524809,
+      "spread_robust_sd": 0.48933372474376674,
+      "icc_last3": {
+        "icc": 0.8378018692493646,
+        "sd_site": 0.507719504668499,
+        "sd_within": 0.223396367789561,
+        "homes": 2871,
+        "years": 3
+      },
+      "icc_all": {
+        "icc": 0.6966431777178413,
+        "sd_site": 0.4287976284147427,
+        "sd_within": 0.2829593594644109,
+        "homes": 2773,
+        "years": 8
+      },
+      "variogram_classical": [
+        0.044933553940186055,
+        0.07551070764768124,
+        0.10085409613695491,
+        0.12163966017643504,
+        0.1344270977305927,
+        0.14769013628541305,
+        0.15379474495125478
+      ],
+      "variogram_robust": [
+        0.010298347324022024,
+        0.024029319133085765,
+        0.03810961858219275,
+        0.0514436342450809,
+        0.06330815150038009,
+        0.0719919737332897,
+        0.08525769697355094
+      ],
+      "variogram_pairs": [
+        22182,
+        18671,
+        15264,
+        12032,
+        8916,
+        5870,
+        2878
+      ],
+      "growth_classical": 2.2445163423131027,
+      "growth_robust": 3.7005567381960294,
+      "change_autocorr": -0.08712075903592302,
+      "jumps": {
+        "over_30pct": {
+          "rate_per_home_year": 0.19078532143179155,
+          "followed": 3283,
+          "reverts": 0.1934206518428267,
+          "stays": 0.5906183368869936,
+          "downward": 0.5558939993908011
+        },
+        "over_50pct": {
+          "rate_per_home_year": 0.10328194031196465,
+          "followed": 1678,
+          "reverts": 0.1865315852205006,
+          "stays": 0.6483909415971395,
+          "downward": 0.5911799761620977
+        }
+      },
+      "events": {
+        "spike_rate": 0.019524526678141137,
+        "spike_years": 18592,
+        "spike_downward": 0.5564738292011019,
+        "step_rate": 0.0307478674866098,
+        "step_transitions": 15123,
+        "step_downward": 0.5849462365591398
+      },
+      "common_year_effect": [
+        0.08129659259994781,
+        0.09667186408295603,
+        0.03519723806367647,
+        -0.019712293523782343,
+        -0.020590364849281784,
+        -0.025028443640675135,
+        -0.07240901015837498,
+        -0.07542558257446874
+      ],
+      "common_year_sd": 0.06079111235557888,
+      "ordinary_year": {
+        "walk": {
+          "sd_noise": 0.0,
+          "sd_walk_per_year": 0.15975256554917933,
+          "share_of_change_that_stays": 1.0,
+          "rmse": 0.0025673830357548907,
+          "ci95_var": {
+            "noise": [
+              0.0,
+              0.00012120927344770983
+            ],
+            "walk": [
+              0.02362305408303479,
+              0.028070818553313462
+            ]
+          }
+        },
+        "three": {
+          "sd_noise": 0.0,
+          "sd_walk_per_year": 0.15746381595050787,
+          "sd_site_trend_per_year": 0.0,
+          "ci95_sd": {
+            "noise": [
+              0.0,
+              0.015140485809512166
+            ],
+            "walk": [
+              0.15175105323622118,
+              0.1605045659149903
+            ],
+            "site_trend": [
+              0.0,
+              0.022706472838574247
+            ]
+          }
+        },
+        "fixed_share_one_year": 0.9569912086169449,
+        "reverting": {
+          "sd_noise": 5.103074729392308e-18,
+          "sd_component": 2.0572557776045883,
+          "phi": 0.9970547042876845,
+          "half_life_years": 234.99369321150377,
+          "carried_to_next_year": 0.9970547042876845,
+          "carried_three_years": 0.9911901116137989,
+          "rmse": 0.0015934823742205458
+        }
+      }
+    },
+    "household_consumption": {
+      "name": "household_consumption",
+      "homes": 6714,
+      "years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "home_years": 53266,
+      "spread_sd": 0.6024467435338898,
+      "spread_robust_sd": 0.5656806778732296,
+      "icc_last3": {
+        "icc": 0.8770013881545935,
+        "sd_site": 0.565446874160172,
+        "sd_within": 0.21175894871332035,
+        "homes": 6454,
+        "years": 3
+      },
+      "icc_all": {
+        "icc": 0.7995080524861113,
+        "sd_site": 0.5343642390172121,
+        "sd_within": 0.26759280530060625,
+        "homes": 6368,
+        "years": 8
+      },
+      "variogram_classical": [
+        0.03555033724590784,
+        0.060023194057864486,
+        0.07840482837028051,
+        0.09474071613576555,
+        0.10816341747327225,
+        0.11983828628582881,
+        0.13347668074644808
+      ],
+      "variogram_robust": [
+        0.009718448463193316,
+        0.020262258197673872,
+        0.03089857581559598,
+        0.04156843604019717,
+        0.052069512734412945,
+        0.0625855322254996,
+        0.07253693142129437
+      ],
+      "variogram_pairs": [
+        46476,
+        39783,
+        33096,
+        26420,
+        19748,
+        13084,
+        6436
+      ],
+      "growth_classical": 2.2054594820842555,
+      "growth_robust": 3.17937332616602,
+      "change_autocorr": -0.13897961213351367,
+      "jumps": {
+        "over_30pct": {
+          "rate_per_home_year": 0.15584387640932953,
+          "followed": 6120,
+          "reverts": 0.19591503267973856,
+          "stays": 0.6,
+          "downward": 0.5052287581699346
+        },
+        "over_50pct": {
+          "rate_per_home_year": 0.07853515793097512,
+          "followed": 3063,
+          "reverts": 0.19229513548808358,
+          "stays": 0.6405484818805093,
+          "downward": 0.5004897159647405
+        }
+      },
+      "events": {
+        "spike_rate": 0.01618709563728822,
+        "spike_years": 39723,
+        "spike_downward": 0.5645412130637636,
+        "step_rate": 0.028367934535535686,
+        "step_transitions": 32995,
+        "step_downward": 0.5587606837606838
+      },
+      "common_year_effect": [
+        0.07924744331355171,
+        0.09055921417836288,
+        0.060844080759046903,
+        0.04204017608238786,
+        -0.006316049750203945,
+        -0.05608856612305857,
+        -0.10067006281024504,
+        -0.10961623564983825
+      ],
+      "common_year_sd": 0.07523837743402308,
+      "ordinary_year": {
+        "walk": {
+          "sd_noise": 0.0,
+          "sd_walk_per_year": 0.14530561193781116,
+          "share_of_change_that_stays": 1.0,
+          "rmse": 0.0008777142147719689,
+          "ci95_var": {
+            "noise": [
+              0.0,
+              5.1917101027656446e-05
+            ],
+            "walk": [
+              0.01999433944443198,
+              0.022147264604001383
+            ]
+          }
+        },
+        "three": {
+          "sd_noise": 0.0,
+          "sd_walk_per_year": 0.14216603874426437,
+          "sd_site_trend_per_year": 0.010272140898363947,
+          "ci95_sd": {
+            "noise": [
+              0.0,
+              0.011164527528870228
+            ],
+            "walk": [
+              0.13865254872541874,
+              0.14523821181774224
+            ],
+            "site_trend": [
+              0.0,
+              0.01759825172745271
+            ]
+          }
+        },
+        "fixed_share_one_year": 0.9696293388302416,
+        "reverting": {
+          "sd_noise": 2.01833569159864e-24,
+          "sd_component": 4.553026477333545,
+          "phi": 0.9994999943550661,
+          "half_life_years": 1385.93210773753,
+          "carried_to_next_year": 0.999499994355066,
+          "carried_three_years": 0.9985007329571289,
+          "rmse": 0.0003785632305567512
+        }
+      }
+    }
+  },
+  "anatomy_without_2014": {
+    "pv_yield": {
+      "name": "pv_yield_2011_2013",
+      "homes": 2622,
+      "years": [
+        2011,
+        2012,
+        2013
+      ],
+      "home_years": 6737,
+      "spread_sd": 0.2423322799209413,
+      "spread_robust_sd": 0.144386449095889,
+      "icc_last3": {
+        "icc": 0.7518942498425423,
+        "sd_site": 0.19547862843908564,
+        "sd_within": 0.11228954349644274,
+        "homes": 1493,
+        "years": 3
+      },
+      "icc_all": {
+        "icc": 0.7518942498425423,
+        "sd_site": 0.19547862843908564,
+        "sd_within": 0.11228954349644274,
+        "homes": 1493,
+        "years": 3
+      },
+      "variogram_classical": [
+        0.014541686094720885,
+        0.015774232374666162
+      ],
+      "variogram_robust": [
+        0.0004076892625905181,
+        0.0009180374044607416
+      ],
+      "variogram_pairs": [
+        4112,
+        1496
+      ],
+      "growth_classical": 1.0847595163254646,
+      "growth_robust": 2.251806679006937,
+      "change_autocorr": -0.3015047313997487,
+      "jumps": {
+        "over_30pct": {
+          "rate_per_home_year": 0.07368677042801557,
+          "followed": 83,
+          "reverts": 0.40963855421686746,
+          "stays": 0.4819277108433735,
+          "downward": 0.5180722891566265
+        },
+        "over_50pct": {
+          "rate_per_home_year": 0.03964007782101167,
+          "followed": 33,
+          "reverts": 0.45454545454545453,
+          "stays": 0.48484848484848486,
+          "downward": 0.5151515151515151
+        }
+      },
+      "events": {
+        "spike_rate": 0.018754186202277295,
+        "spike_years": 1493,
+        "spike_downward": 0.9642857142857143
+      },
+      "common_year_effect": [
+        -0.03489391117285656,
+        0.0008102592947123455,
+        0.034083651878145105
+      ],
+      "common_year_sd": 0.028165800079851307,
+      "ordinary_year": {
+        "walk": {
+          "sd_noise": 0.0,
+          "sd_walk_per_year": 0.031948337730474285,
+          "share_of_change_that_stays": 1.0,
+          "rmse": 0.00010265887927970533,
+          "ci95_var": {
+            "noise": [
+              0.0,
+              1.7360417229225812e-05
+            ],
+            "walk": [
+              0.0007591809084880172,
+              0.001341559179603818
+            ]
+          }
+        },
+        "three": {
+          "sd_noise": 0.015413410242397483,
+          "sd_walk_per_year": 0.0,
+          "sd_site_trend_per_year": 0.01844538138885041,
+          "ci95_sd": {
+            "noise": [
+              0.013298999001798558,
+              0.017131012123507934
+            ],
+            "walk": [
+              0.0,
+              0.0
+            ],
+            "site_trend": [
+              0.015518838429845715,
+              0.021235611378947136
+            ]
+          }
+        },
+        "fixed_share_one_year": 0.9804441633165389
+      }
+    }
+  },
+  "pv_ageing": {
+    "cohort_medians": {
+      "2010": {
+        "homes": 1503,
+        "median_yield": [
+          1257.4193333333337,
+          1322.0716216216217,
+          1371.76333038093,
+          1321.8007142857148
+        ]
+      },
+      "2011": {
+        "homes": 1132,
+        "median_yield": [
+          null,
+          1280.1081871345023,
+          1320.5680000000004,
+          1274.0546703639666
+        ]
+      }
+    },
+    "between_installations": {
+      "slope_per_year": 0.051747510232069464,
+      "se": 0.012692201515615556,
+      "ci95": [
+        0.026870795261462976,
+        0.07662422520267595
+      ],
+      "min_detectable_per_year": 0.03553816424372355,
+      "age_sd_within_cell_years": 0.3449137193612435,
+      "homes": 2433,
+      "home_years": 8225
+    },
+    "curvature_within_site": [
+      {
+        "transition": "2012->2013",
+        "older_minus_younger": 0.0032831601770886287,
+        "ci95": [
+          0.0015058921523034897,
+          0.005227319140699116
+        ],
+        "n_2010": 1493,
+        "n_2011": 1120
+      },
+      {
+        "transition": "2013->2014",
+        "older_minus_younger": -0.0016530385762800748,
+        "ci95": [
+          -0.0037302091737486665,
+          0.0009128310914863203
+        ],
+        "n_2010": 1285,
+        "n_2011": 1113
+      }
+    ],
+    "reference_rate_per_year": -0.005
+  },
+  "weight_annual_1yr": {
+    "pv_yield": {
+      "homes": 2393,
+      "weight": 0.7386088582819559,
+      "weight_ci95": [
+        0.6886219320147743,
+        0.7948439806591899
+      ],
+      "skill": {
+        "self": {
+          "mean": 0.5025592935540392,
+          "ci95": [
+            0.42825337369861455,
+            0.5792087055202262
+          ]
+        },
+        "own": {
+          "mean": 0.5753048243149927,
+          "ci95": [
+            0.523176550604638,
+            0.6310507174204145
+          ]
+        },
+        "from_controlled_load": {
+          "mean": 0.5658804336304603,
+          "ci95": [
+            0.5087795656230361,
+            0.6310205040002564
+          ]
+        },
+        "from_household_consumption": {
+          "mean": 0.5590796620674393,
+          "ci95": [
+            0.49594303994577965,
+            0.6207216379981246
+          ]
+        },
+        "oracle": {
+          "mean": 0.5788982923004096,
+          "ci95": [
+            0.5289781723871294,
+            0.6360700744034474
+          ]
+        }
+      }
+    },
+    "controlled_load": {
+      "homes": 2871,
+      "weight": 0.8398052793979781,
+      "weight_ci95": [
+        0.8125318377914109,
+        0.8642401018667453
+      ],
+      "skill": {
+        "self": {
+          "mean": 0.7091868223124095,
+          "ci95": [
+            0.6753619382176081,
+            0.7439489958757287
+          ]
+        },
+        "own": {
+          "mean": 0.7351075144371143,
+          "ci95": [
+            0.7065091118407256,
+            0.7624306935829023
+          ]
+        },
+        "from_pv_yield": {
+          "mean": 0.7238986234776135,
+          "ci95": [
+            0.6973120018227199,
+            0.7501038824878675
+          ]
+        },
+        "from_household_consumption": {
+          "mean": 0.734834029875098,
+          "ci95": [
+            0.7063166390673662,
+            0.764570999772574
+          ]
+        },
+        "oracle": {
+          "mean": 0.7358385700162823,
+          "ci95": [
+            0.707640363172949,
+            0.7646785665794114
+          ]
+        }
+      }
+    },
+    "household_consumption": {
+      "homes": 6454,
+      "weight": 0.8675227286920721,
+      "weight_ci95": [
+        0.8509760686395806,
+        0.882792470205058
+      ],
+      "skill": {
+        "self": {
+          "mean": 0.7797299337123133,
+          "ci95": [
+            0.7587088129218715,
+            0.8000068483217997
+          ]
+        },
+        "own": {
+          "mean": 0.7980765164128374,
+          "ci95": [
+            0.780576792544332,
+            0.8146102135567753
+          ]
+        },
+        "from_pv_yield": {
+          "mean": 0.77987951812537,
+          "ci95": [
+            0.7570089598764074,
+            0.7991847455135539
+          ]
+        },
+        "from_controlled_load": {
+          "mean": 0.7973686129607132,
+          "ci95": [
+            0.7791417198515502,
+            0.8144033500666494
+          ]
+        },
+        "oracle": {
+          "mean": 0.7984398995689176,
+          "ci95": [
+            0.7808785958985148,
+            0.8148402931151594
+          ]
+        }
+      }
+    }
+  },
+  "weight_weekly": {
+    "1": {
+      "pv_yield": {
+        "r2": 0.31393303896276337,
+        "weight": 0.41768815268338627,
+        "self": -0.6183617329594158,
+        "own": 0.26812522010652806,
+        "oracle": 0.31315467288938187,
+        "from_controlled_load": -0.10894441853226675,
+        "from_household_consumption": 0.14043443648262247
+      },
+      "controlled_load": {
+        "r2": 0.655379843195042,
+        "weight": 0.7505382448620708,
+        "self": 0.5601169683250645,
+        "own": 0.6310153529802348,
+        "oracle": 0.6539829688503488,
+        "from_pv_yield": 0.5060800235223002,
+        "from_household_consumption": 0.6224599238552943
+      },
+      "household_consumption": {
+        "r2": 0.59929176153796,
+        "weight": 0.643556891701591,
+        "self": 0.3550937780773953,
+        "own": 0.5642281231147327,
+        "oracle": 0.600054650670618,
+        "from_pv_yield": 0.5008223936130565,
+        "from_controlled_load": 0.5357093291143054
+      }
+    },
+    "2": {
+      "pv_yield": {
+        "r2": 0.3389268768613224,
+        "weight": 0.4587028165272177,
+        "self": -0.4872589663477951,
+        "own": 0.28160465950925256,
+        "oracle": 0.3387588893732915,
+        "from_controlled_load": -0.07032875438382137,
+        "from_household_consumption": 0.17111761331903882
+      },
+      "controlled_load": {
+        "r2": 0.6668737650374659,
+        "weight": 0.7828024697443585,
+        "self": 0.593611769026808,
+        "own": 0.6479591482394061,
+        "oracle": 0.6666172669008116,
+        "from_pv_yield": 0.5254704321167546,
+        "from_household_consumption": 0.6358125291392731
+      },
+      "household_consumption": {
+        "r2": 0.6061535119985286,
+        "weight": 0.6532018423598625,
+        "self": 0.3686065604227473,
+        "own": 0.5673864447191824,
+        "oracle": 0.605963782713279,
+        "from_pv_yield": 0.5154143408599557,
+        "from_controlled_load": 0.5371869878332051
+      }
+    },
+    "4": {
+      "pv_yield": {
+        "r2": 0.36155084041971564,
+        "weight": 0.49049833719909863,
+        "self": -0.35297519825404505,
+        "own": 0.30728488934749254,
+        "oracle": 0.36060020485774114,
+        "from_controlled_load": -0.07109977951949248,
+        "from_household_consumption": 0.1869521307637668
+      },
+      "controlled_load": {
+        "r2": 0.6983886872642326,
+        "weight": 0.8136332340411989,
+        "self": 0.6405980287460226,
+        "own": 0.6819875325939675,
+        "oracle": 0.6983009968831567,
+        "from_pv_yield": 0.5411042066850942,
+        "from_household_consumption": 0.6662294115410365
+      },
+      "household_consumption": {
+        "r2": 0.6378791818068291,
+        "weight": 0.6835568564838271,
+        "self": 0.45504902524695434,
+        "own": 0.6080050475767843,
+        "oracle": 0.6370322175092941,
+        "from_pv_yield": 0.5311948445284045,
+        "from_controlled_load": 0.5760724048308075
+      }
+    },
+    "8": {
+      "pv_yield": {
+        "r2": 0.37776279958288034,
+        "weight": 0.5271322127668303,
+        "self": -0.21709119662832735,
+        "own": 0.332215936263408,
+        "oracle": 0.37638389939082884,
+        "from_controlled_load": -0.05702306749462043,
+        "from_household_consumption": 0.20472356955563856
+      },
+      "controlled_load": {
+        "r2": 0.72429583762798,
+        "weight": 0.8508996795264487,
+        "self": 0.6835345004312913,
+        "own": 0.7094046524502926,
+        "oracle": 0.7241555618129919,
+        "from_pv_yield": 0.5775422924451222,
+        "from_household_consumption": 0.6978205784974209
+      },
+      "household_consumption": {
+        "r2": 0.6668878875279052,
+        "weight": 0.7239874970189217,
+        "self": 0.5415110172121594,
+        "own": 0.6533709136859793,
+        "oracle": 0.6672694861388067,
+        "from_pv_yield": 0.5751218003642936,
+        "from_controlled_load": 0.6162496468834933
+      }
+    },
+    "13": {
+      "pv_yield": {
+        "r2": 0.40190054536091296,
+        "weight": 0.580885929799274,
+        "self": -0.030129255837880595,
+        "own": 0.3611111060904199,
+        "oracle": 0.401404562906948,
+        "from_controlled_load": 0.03414405406332646,
+        "from_household_consumption": 0.2650598781179961
+      },
+      "controlled_load": {
+        "r2": 0.7499286847861092,
+        "weight": 0.8816830164247073,
+        "self": 0.7231210588929433,
+        "own": 0.7386411960051323,
+        "oracle": 0.7500732684504368,
+        "from_pv_yield": 0.6182159505918003,
+        "from_household_consumption": 0.7259552268064351
+      },
+      "household_consumption": {
+        "r2": 0.7020263490170515,
+        "weight": 0.7567236424995456,
+        "self": 0.6141588782612075,
+        "own": 0.6932910172548878,
+        "oracle": 0.7017698725439091,
+        "from_pv_yield": 0.6186223803204007,
+        "from_controlled_load": 0.6595139294093535
+      }
+    },
+    "26": {
+      "pv_yield": {
+        "r2": 0.49995045207426364,
+        "weight": 0.7240867672044428,
+        "self": 0.3459018751596873,
+        "own": 0.47808697225481755,
+        "oracle": 0.49972049507833605,
+        "from_controlled_load": 0.3423992041336782,
+        "from_household_consumption": 0.4449877110230787
+      },
+      "controlled_load": {
+        "r2": 0.7942452773995847,
+        "weight": 0.9472781048801333,
+        "self": 0.7840432114934167,
+        "own": 0.7865821195826916,
+        "oracle": 0.7942661217971165,
+        "from_pv_yield": 0.7185034337045937,
+        "from_household_consumption": 0.7748771376733761
+      },
+      "household_consumption": {
+        "r2": 0.7644898192878471,
+        "weight": 0.8228147994077228,
+        "self": 0.7236242782482769,
+        "own": 0.7574412434337424,
+        "oracle": 0.7644406238186039,
+        "from_pv_yield": 0.7246082644854309,
+        "from_controlled_load": 0.7344442298902648
+      }
+    },
+    "52": {
+      "pv_yield": {
+        "r2": 0.6127995164056573,
+        "weight": 0.8691937421684716,
+        "self": 0.5941394709167156,
+        "own": 0.6040666062515052,
+        "oracle": 0.6133011906117182,
+        "from_controlled_load": 0.5958417425643152,
+        "from_household_consumption": 0.6071058050666354
+      },
+      "controlled_load": {
+        "r2": 0.8423349353920349,
+        "weight": 0.990239421202414,
+        "self": 0.8393317716346426,
+        "own": 0.835298219457695,
+        "oracle": 0.8415523418725889,
+        "from_pv_yield": 0.8244482402608891,
+        "from_household_consumption": 0.8327594264333368
+      },
+      "household_consumption": {
+        "r2": 0.8387130433401084,
+        "weight": 0.9041701194495477,
+        "self": 0.8281651940439142,
+        "own": 0.833921917722234,
+        "oracle": 0.8385135654153882,
+        "from_pv_yield": 0.8311344346632733,
+        "from_controlled_load": 0.8270223164167934
+      }
+    }
+  },
+  "transfer_cost_check": {
+    "cases": 21840,
+    "correlation": 0.7487093140109299,
+    "slope": 0.7462941656205473,
+    "mean_predicted": 0.11875773128693372,
+    "mean_realised": 0.09395929513416934,
+    "cells": 42,
+    "cell_correlation": 0.9930993008762076,
+    "cell_slope": 0.842027838433955,
+    "cell_points": [
+      {
+        "target": "pv_yield",
+        "source": "controlled_load",
+        "weeks": 1,
+        "predicted": 0.42580976834422796,
+        "realised": 0.3770696386387948
+      },
+      {
+        "target": "pv_yield",
+        "source": "household_consumption",
+        "weeks": 1,
+        "predicted": 0.17526766624232176,
+        "realised": 0.12769078362390554
+      },
+      {
+        "target": "controlled_load",
+        "source": "pv_yield",
+        "weeks": 1,
+        "predicted": 0.14748306567588537,
+        "realised": 0.12493532945793472
+      },
+      {
+        "target": "controlled_load",
+        "source": "household_consumption",
+        "weeks": 1,
+        "predicted": 0.031120560077644004,
+        "realised": 0.008555429124940565
+      },
+      {
+        "target": "household_consumption",
+        "source": "pv_yield",
+        "weeks": 1,
+        "predicted": 0.10109462285874533,
+        "realised": 0.06340572950167617
+      },
+      {
+        "target": "household_consumption",
+        "source": "controlled_load",
+        "weeks": 1,
+        "predicted": 0.0578899034156525,
+        "realised": 0.02851879400042737
+      },
+      {
+        "target": "pv_yield",
+        "source": "controlled_load",
+        "weeks": 2,
+        "predicted": 0.40341615287321037,
+        "realised": 0.35193341389307414
+      },
+      {
+        "target": "pv_yield",
+        "source": "household_consumption",
+        "weeks": 2,
+        "predicted": 0.1665828686194891,
+        "realised": 0.11048704619021373
+      },
+      {
+        "target": "controlled_load",
+        "source": "pv_yield",
+        "weeks": 2,
+        "predicted": 0.14381044092892398,
+        "realised": 0.1224887161226517
+      },
+      {
+        "target": "controlled_load",
+        "source": "household_consumption",
+        "weeks": 2,
+        "predicted": 0.032042009843218186,
+        "realised": 0.01214661910013306
+      },
+      {
+        "target": "household_consumption",
+        "source": "pv_yield",
+        "weeks": 2,
+        "predicted": 0.09864882227338834,
+        "realised": 0.05197210385922678
+      },
+      {
+        "target": "household_consumption",
+        "source": "controlled_load",
+        "weeks": 2,
+        "predicted": 0.06591033543253594,
+        "realised": 0.030199456885977527
+      },
+      {
+        "target": "pv_yield",
+        "source": "controlled_load",
+        "weeks": 4,
+        "predicted": 0.4552112838621052,
+        "realised": 0.378384668866985
+      },
+      {
+        "target": "pv_yield",
+        "source": "household_consumption",
+        "weeks": 4,
+        "predicted": 0.1915547294530821,
+        "realised": 0.12033275858372572
+      },
+      {
+        "target": "controlled_load",
+        "source": "pv_yield",
+        "weeks": 4,
+        "predicted": 0.15325943769885136,
+        "realised": 0.14088332590887337
+      },
+      {
+        "target": "controlled_load",
+        "source": "household_consumption",
+        "weeks": 4,
+        "predicted": 0.03148902480388255,
+        "realised": 0.01575812105293086
+      },
+      {
+        "target": "household_consumption",
+        "source": "pv_yield",
+        "weeks": 4,
+        "predicted": 0.10712331634879975,
+        "realised": 0.07681020304837975
+      },
+      {
+        "target": "household_consumption",
+        "source": "controlled_load",
+        "weeks": 4,
+        "predicted": 0.06096285769716836,
+        "realised": 0.03193264274597682
+      },
+      {
+        "target": "pv_yield",
+        "source": "controlled_load",
+        "weeks": 8,
+        "predicted": 0.4339968972492273,
+        "realised": 0.3892390037580285
+      },
+      {
+        "target": "pv_yield",
+        "source": "household_consumption",
+        "weeks": 8,
+        "predicted": 0.17191203407915526,
+        "realised": 0.1274923667077694
+      },
+      {
+        "target": "controlled_load",
+        "source": "pv_yield",
+        "weeks": 8,
+        "predicted": 0.14538465309162618,
+        "realised": 0.13186236000517046
+      },
+      {
+        "target": "controlled_load",
+        "source": "household_consumption",
+        "weeks": 8,
+        "predicted": 0.026259716657828086,
+        "realised": 0.011584073952871839
+      },
+      {
+        "target": "household_consumption",
+        "source": "pv_yield",
+        "weeks": 8,
+        "predicted": 0.09767898272851354,
+        "realised": 0.07824911332168569
+      },
+      {
+        "target": "household_consumption",
+        "source": "controlled_load",
+        "weeks": 8,
+        "predicted": 0.046320636363474194,
+        "realised": 0.03712126680248605
+      },
+      {
+        "target": "pv_yield",
+        "source": "controlled_load",
+        "weeks": 13,
+        "predicted": 0.36101601514376935,
+        "realised": 0.32696705202709353
+      },
+      {
+        "target": "pv_yield",
+        "source": "household_consumption",
+        "weeks": 13,
+        "predicted": 0.13763428333477173,
+        "realised": 0.09605122797242382
+      },
+      {
+        "target": "controlled_load",
+        "source": "pv_yield",
+        "weeks": 13,
+        "predicted": 0.13155369784573306,
+        "realised": 0.12042524541333198
+      },
+      {
+        "target": "controlled_load",
+        "source": "household_consumption",
+        "weeks": 13,
+        "predicted": 0.02479900270895845,
+        "realised": 0.012685969198697324
+      },
+      {
+        "target": "household_consumption",
+        "source": "pv_yield",
+        "weeks": 13,
+        "predicted": 0.08492363949086718,
+        "realised": 0.07466863693448712
+      },
+      {
+        "target": "household_consumption",
+        "source": "controlled_load",
+        "weeks": 13,
+        "predicted": 0.044997256958667596,
+        "realised": 0.03377708784553437
+      },
+      {
+        "target": "pv_yield",
+        "source": "controlled_load",
+        "weeks": 26,
+        "predicted": 0.1479696630314267,
+        "realised": 0.1356877681211394
+      },
+      {
+        "target": "pv_yield",
+        "source": "household_consumption",
+        "weeks": 26,
+        "predicted": 0.04937281556304728,
+        "realised": 0.03309926123173884
+      },
+      {
+        "target": "controlled_load",
+        "source": "pv_yield",
+        "weeks": 26,
+        "predicted": 0.07695163071364489,
+        "realised": 0.0680786858780979
+      },
+      {
+        "target": "controlled_load",
+        "source": "household_consumption",
+        "weeks": 26,
+        "predicted": 0.01973262539826607,
+        "realised": 0.011704981909315489
+      },
+      {
+        "target": "household_consumption",
+        "source": "pv_yield",
+        "weeks": 26,
+        "predicted": 0.03894713767653974,
+        "realised": 0.03283297894831133
+      },
+      {
+        "target": "household_consumption",
+        "source": "controlled_load",
+        "weeks": 26,
+        "predicted": 0.030231331748146215,
+        "realised": 0.02299701354347753
+      },
+      {
+        "target": "pv_yield",
+        "source": "controlled_load",
+        "weeks": 52,
+        "predicted": 0.01757742553147762,
+        "realised": 0.008224863687190127
+      },
+      {
+        "target": "pv_yield",
+        "source": "household_consumption",
+        "weeks": 52,
+        "predicted": 0.005643017086840502,
+        "realised": -0.0030391988151300332
+      },
+      {
+        "target": "controlled_load",
+        "source": "pv_yield",
+        "weeks": 52,
+        "predicted": 0.017376285676085894,
+        "realised": 0.010849979196805888
+      },
+      {
+        "target": "controlled_load",
+        "source": "household_consumption",
+        "weeks": 52,
+        "predicted": 0.009511279531049409,
+        "realised": 0.0025387930243584464
+      },
+      {
+        "target": "household_consumption",
+        "source": "pv_yield",
+        "weeks": 52,
+        "predicted": 0.006656032729721401,
+        "realised": 0.0027874830589606388
+      },
+      {
+        "target": "household_consumption",
+        "source": "controlled_load",
+        "weeks": 52,
+        "predicted": 0.012701787263246698,
+        "realised": 0.006899601305440719
+      }
+    ]
+  },
+  "weight_weekly_homes": {
+    "pv_yield": 299,
+    "controlled_load": 123,
+    "household_consumption": 299
+  },
+  "halfhour_pv": {
+    "icc_3yr": {
+      "icc": 0.5846398936610228,
+      "sd_site": 0.13613317835374694,
+      "sd_within": 0.11474457241166731,
+      "homes": 299,
+      "years": 3
+    },
+    "spread_sd": 0.17782547690108313,
+    "spread_robust_sd": 0.13553402772404147,
+    "year_effect": [
+      -0.004852953114833802,
+      -0.026736276579706342,
+      0.03158922969454103
+    ]
+  },
+  "standing_loss": {
+    "cl_homes": 123,
+    "homes_with_away_spell": 66,
+    "away_days_median": 22.5,
+    "heater_off_while_away": 26,
+    "heater_on_while_away": 40,
+    "loss_kwh_per_day": {
+      "median": 2.3201684332961268,
+      "iqr": [
+        1.4419257694684746,
+        3.47273040130843
+      ],
+      "p10_p90": [
+        0.8094865338836669,
+        5.038805502901475
+      ]
+    },
+    "share_of_heater_energy": {
+      "median": 0.42482561073958564,
+      "iqr": [
+        0.27168674857076597,
+        0.600213342231379
+      ]
+    },
+    "year_to_year": [
+      {
+        "years": [
+          0,
+          1
+        ],
+        "homes": 23,
+        "correlation": 0.5619665314541245
+      },
+      {
+        "years": [
+          0,
+          2
+        ],
+        "homes": 17,
+        "correlation": -0.44046670073591493
+      },
+      {
+        "years": [
+          1,
+          2
+        ],
+        "homes": 15,
+        "correlation": 0.6673248639253488
+      }
+    ],
+    "note": "an upper bound on tank standing loss: it includes any other appliance on the controlled circuit and any draw by people still at home"
+  }
+}

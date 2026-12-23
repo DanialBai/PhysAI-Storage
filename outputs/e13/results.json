@@ -1,0 +1,362 @@
+{
+ "lock": {
+  "locked_utc": "2026-11-21T11:33:58.998824+00:00",
+  "protocol_sha256": "0b7ced92bd6c65fb3b41217e2f64cbc941ef7d90aec874818fbbe0d362238f9b",
+  "forecast_predictions_sha256": "29df594e84b5836ac58c8b193408baf851f81355ccef242e7f327d6b5066078e",
+  "retirement_scores_sha256": "5995cc0217804393716b80e81f14d3a9fe4d12ff3bc1d99f214300c101d961f9",
+  "before_outcomes": true
+ },
+ "primary": {
+  "targets": 62,
+  "without_enough_sources": 0,
+  "mean_abs_error": {
+   "hold": 14.013556412740122,
+   "own": 20.108523276977667,
+   "source": 14.437247362110428
+  },
+  "median_abs_error": {
+   "hold": 8.923590556404694,
+   "own": 11.472623592530784,
+   "source": 9.285263278767708
+  },
+  "source_less_own": {
+   "mean": -5.671275914867243,
+   "low": -10.271617731184085,
+   "high": -1.2237030603143362,
+   "first_smaller": 43,
+   "second_smaller": 19,
+   "targets": 62
+  },
+  "source_less_hold": {
+   "mean": 0.4236909493703004,
+   "low": 0.13839403391666627,
+   "high": 0.7180645567235767,
+   "first_smaller": 22,
+   "second_smaller": 40,
+   "targets": 62
+  },
+  "P1": true,
+  "P2": false
+ },
+ "source_rates_by_cutoff": {
+  "2019": {
+   "lithium": {
+    "plants": 24,
+    "median": -0.0014320148650504975,
+    "mean": 0.0027937662004420064
+   },
+   "pumped": {
+    "plants": 29,
+    "median": -0.0006987174861950951,
+    "mean": -0.006374669938106836
+   },
+   "lithium_no_step": {
+    "plants": 17,
+    "median": -0.002864029730100995,
+    "mean": 0.0010252160239599146
+   }
+  },
+  "2020": {
+   "lithium": {
+    "plants": 33,
+    "median": 0.005004893820469612,
+    "mean": 0.007355205248508934
+   },
+   "pumped": {
+    "plants": 29,
+    "median": 0.0005736896426068183,
+    "mean": 0.007689928128646728
+   },
+   "lithium_no_step": {
+    "plants": 24,
+    "median": 0.006820339274065026,
+    "mean": 0.011681482764759112
+   }
+  },
+  "2021": {
+   "lithium": {
+    "plants": 35,
+    "median": 0.0005376137239497274,
+    "mean": -0.002317169851306551
+   },
+   "pumped": {
+    "plants": 30,
+    "median": 0.001031236194188932,
+    "mean": 0.005055674429910622
+   },
+   "lithium_no_step": {
+    "plants": 25,
+    "median": 0.004388176928332173,
+    "mean": -0.0015024047698386422
+   }
+  },
+  "2022": {
+   "lithium": {
+    "plants": 36,
+    "median": -0.0028446119309132323,
+    "mean": -0.01593287550125393
+   },
+   "pumped": {
+    "plants": 30,
+    "median": 0.003358087004763151,
+    "mean": 0.00866925883271307
+   },
+   "lithium_no_step": {
+    "plants": 26,
+    "median": -0.0013439321168500164,
+    "mean": -0.01897048821929967
+   }
+  }
+ },
+ "pumped_storage_source": {
+  "targets": 62,
+  "mean_abs_error": {
+   "hold": 14.013556412740122,
+   "source": 14.437247362110428,
+   "pumped": 14.0768443947376
+  },
+  "pumped_less_hold": {
+   "mean": 0.06328798199747461,
+   "low": -0.053449546370004056,
+   "high": 0.18055651729008806,
+   "first_smaller": 24,
+   "second_smaller": 38,
+   "targets": 62
+  },
+  "pumped_less_source": {
+   "mean": -0.3604029673728258,
+   "low": -0.6586311129370779,
+   "high": -0.07487420042363536,
+   "first_smaller": 37,
+   "second_smaller": 25,
+   "targets": 62
+  }
+ },
+ "ratio": {
+  "target_rate_median": -0.007074143317391146,
+  "target_rate_interval": [
+   -0.015955086100569428,
+   -0.0002788362584403541
+  ],
+  "target_rate_differs_from_zero": true,
+  "lithium": {
+   "source_rate_median": 0.0005376137239497274,
+   "ratio": -0.07599700766989725,
+   "ratio_interval": [
+    -0.7121854876658614,
+    -0.026348724947455635
+   ]
+  },
+  "pumped": {
+   "source_rate_median": 0.001031236194188932,
+   "ratio": -0.14577541730794885,
+   "ratio_interval": [
+    -0.5576767548287231,
+    -0.03447092403826141
+   ]
+  }
+ },
+ "sensitivity": {
+  "mean_rate": {
+   "targets": 62,
+   "without_enough_sources": 0,
+   "mean_abs_error": {
+    "hold": 14.013556412740122,
+    "own": 20.108523276977667,
+    "source_mean": 15.176189123069973
+   },
+   "median_abs_error": {
+    "hold": 8.923590556404694,
+    "own": 11.472623592530784,
+    "source_mean": 10.173523672647072
+   },
+   "source_less_own": {
+    "mean": -4.932334153907697,
+    "low": -9.53377178925409,
+    "high": -0.42602961689117597,
+    "first_smaller": 42,
+    "second_smaller": 20,
+    "targets": 62
+   },
+   "source_less_hold": {
+    "mean": 1.1626327103298466,
+    "low": 0.6396066947448211,
+    "high": 1.678354067666512,
+    "first_smaller": 19,
+    "second_smaller": 43,
+    "targets": 62
+   },
+   "P1": true,
+   "P2": false
+  },
+  "reported_consumption": {
+   "targets": 63,
+   "without_enough_sources": 0,
+   "mean_abs_error": {
+    "hold": 13.815165614530304,
+    "own": 21.380048443293493,
+    "source": 13.823911577924493
+   },
+   "median_abs_error": {
+    "hold": 7.4282425788952615,
+    "own": 12.788875832354085,
+    "source": 7.529940163696591
+   },
+   "source_less_own": {
+    "mean": -7.556136865369003,
+    "low": -11.513484548534924,
+    "high": -3.757713948619555,
+    "first_smaller": 47,
+    "second_smaller": 16,
+    "targets": 63
+   },
+   "source_less_hold": {
+    "mean": 0.00874596339418707,
+    "low": -0.09591086415217621,
+    "high": 0.10875628201195411,
+    "first_smaller": 17,
+    "second_smaller": 23,
+    "targets": 63
+   },
+   "P1": true,
+   "P2": false
+  },
+  "steady_use": {
+   "targets": 41,
+   "without_enough_sources": 0,
+   "mean_abs_error": {
+    "hold": 11.003339781838953,
+    "own": 20.590556365458866,
+    "source": 11.2614531056243
+   },
+   "median_abs_error": {
+    "hold": 7.4282425788952615,
+    "own": 10.373198300374831,
+    "source": 7.054526064922828
+   },
+   "source_less_own": {
+    "mean": -9.329103259834566,
+    "low": -14.606974149253467,
+    "high": -4.8395111862078934,
+    "first_smaller": 29,
+    "second_smaller": 12,
+    "targets": 41
+   },
+   "source_less_hold": {
+    "mean": 0.2581133237853488,
+    "low": -0.061388047847834463,
+    "high": 0.5823020301773517,
+    "first_smaller": 15,
+    "second_smaller": 26,
+    "targets": 41
+   },
+   "P1": true,
+   "P2": false
+  },
+  "no_capacity_step": {
+   "targets": 59,
+   "without_enough_sources": 0,
+   "mean_abs_error": {
+    "hold": 14.253039649339673,
+    "own": 20.67373806266841,
+    "source_no_step": 14.978710605172688
+   },
+   "median_abs_error": {
+    "hold": 9.12421899819973,
+    "own": 10.373198300374831,
+    "source_no_step": 9.862984287173425
+   },
+   "source_less_own": {
+    "mean": -5.695027457495719,
+    "low": -10.417725640923555,
+    "high": -1.1955566151229446,
+    "first_smaller": 39,
+    "second_smaller": 20,
+    "targets": 59
+   },
+   "source_less_hold": {
+    "mean": 0.7256709558330157,
+    "low": 0.3463206465392299,
+    "high": 1.1260045620340429,
+    "first_smaller": 19,
+    "second_smaller": 40,
+    "targets": 59
+   },
+   "P1": true,
+   "P2": false
+  }
+ },
+ "retirement": {
+  "counts": {
+   "battery_plants_with_a_score": 571,
+   "plants_fully_retired": 26,
+   "too_few_years_before": 1,
+   "index_year_too_early": 1,
+   "risk_set_too_small": 0,
+   "cases": 24,
+   "median_risk_set": 70.0
+  },
+  "identifiable": true,
+  "resamples_redrawn": 0,
+  "A": {
+   "score": "efficiency_decline",
+   "concordance": 0.6351267552498273,
+   "low": 0.49260665276760984,
+   "high": 0.77807693012815
+  },
+  "B": {
+   "score": "change_in_use",
+   "concordance": 0.7755458263795059,
+   "low": 0.6707581916104585,
+   "high": 0.8727244028650397
+  },
+  "C": {
+   "score": "age",
+   "concordance": 0.8162889519153161,
+   "low": 0.7118423167177748,
+   "high": 0.9079400230110177
+  },
+  "R1": false
+ },
+ "retirement_reported_consumption": {
+  "counts": {
+   "battery_plants_with_a_score": 571,
+   "plants_fully_retired": 27,
+   "too_few_years_before": 1,
+   "index_year_too_early": 1,
+   "risk_set_too_small": 0,
+   "cases": 25,
+   "median_risk_set": 63.0
+  },
+  "identifiable": true,
+  "resamples_redrawn": 0,
+  "A": {
+   "score": "efficiency_decline",
+   "concordance": 0.6186962851586318,
+   "low": 0.4740959161388241,
+   "high": 0.7677578641328358
+  },
+  "B": {
+   "score": "change_in_use",
+   "concordance": 0.7563045061777754,
+   "low": 0.648342023112962,
+   "high": 0.8586963539394883
+  },
+  "C": {
+   "score": "age",
+   "concordance": 0.8056193694525046,
+   "low": 0.6984609176913388,
+   "high": 0.899350294581427
+  },
+  "R1": false
+ },
+ "expectations": {
+  "X1_own_trend_is_worst": true,
+  "X2_P1_holds": true,
+  "X3_P2_fails_and_within_1_point": true,
+  "X4_lithium_rate_between_-3pc_and_-0.2pc": false,
+  "X5_pumped_rate_within_0.3pc_and_forecast_within_0.5_point": false,
+  "X6_ratio_above_1": false,
+  "X7_identifiable_A_between_0.5_and_0.7_interval_includes_0.5_B_not_below_A": true
+ }
+}

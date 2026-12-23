@@ -1,0 +1,14 @@
+{
+  "dtu_pdf_sha256": "db2220fa5ff3bead0c5ab78e560ca1939d0b1b4165fb5212dba01d47b9372e93",
+  "forecasted": 10,
+  "german_measurement_sha256": "b14f99b1980ce33c762391c47de6be25658b59540806fe5155a740d245d60ca3",
+  "horizon_days": 700,
+  "metadata_sha256": "f33616e7594036a029f03382b840214c2d2b9170203c7cd28e2972ceb8863ef3",
+  "prediction_sha256": "a752037e92f35048e4ca427db36ee1f1577b97d99f35e7b9cce97e65c1171d35",
+  "protocol_sha256": "aab868a2a481c4417b5321d21acdfabff7ca68f5a058ecbc5cd92054d6e125ca",
+  "relative_slope_per_day": -3.091065567495399e-05,
+  "source_cut_exclusive": "2019-06-01",
+  "source_devices": 15,
+  "source_last_test": "2019-05-09",
+  "source_test_days": 31
+}

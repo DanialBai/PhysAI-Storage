@@ -1,0 +1,777 @@
+{
+  "run": "x11_tank_record",
+  "homes_with_a_controlled_circuit": 136,
+  "groups": {
+    "steady": 81,
+    "seasonal": 31,
+    "small": 13,
+    "other": 11
+  },
+  "away_day_threshold": 0.5,
+  "min_spell_days": 3,
+  "heater_on_min_kwh": 0.3,
+  "steady": {
+    "theta": 0.5,
+    "homes": 81,
+    "homes_with_an_idle_night": 57,
+    "homes_with_3_or_more_idle_nights_heater_on": 45,
+    "homes_whose_every_idle_night_was_switched_off": 1,
+    "idle_nights": {
+      "heater_on": 1178,
+      "heater_off": 400
+    },
+    "spells": {
+      "heater_on_throughout": 254,
+      "switched_off_throughout": 21,
+      "partly": 11,
+      "by_length_days": {
+        "3-4": {
+          "on": 138,
+          "off": 3
+        },
+        "5-7": {
+          "on": 65,
+          "off": 5
+        },
+        "8-14": {
+          "on": 36,
+          "off": 6
+        },
+        "15+": {
+          "on": 26,
+          "off": 7
+        }
+      }
+    },
+    "home_years": {
+      "total": 243,
+      "with_an_idle_night": 121,
+      "with_an_idle_night_heater_on": 112,
+      "with_3_or_more_heater_on": 81,
+      "share_with_heater_on": 0.4609053497942387,
+      "homes_by_number_of_years_with_one": {
+        "0": 25,
+        "1": 20,
+        "2": 16,
+        "3": 20
+      }
+    },
+    "standing_loss_kwh_per_day": {
+      "median": 2.560000017285347,
+      "iqr": [
+        2.1334999799728394,
+        3.4479999244213104
+      ],
+      "p10_p90": [
+        1.623399990797043,
+        4.705799980461597
+      ],
+      "min": 1.128000020980835,
+      "max": 7.523000001907349,
+      "spread_sd_log": 0.42011093784667786,
+      "spread_robust_sd_log": 0.39367973374044096
+    },
+    "share_of_heating_energy": {
+      "median": 0.42242982814974894,
+      "iqr": [
+        0.306061584321131,
+        0.5283519354578049
+      ]
+    },
+    "night_to_night": {
+      "homes": 40,
+      "robust_cv_median": 0.12599161511694904,
+      "robust_cv_iqr": [
+        0.09759456045223941,
+        0.20592314125858455
+      ]
+    },
+    "year_to_year": {
+      "two_or_more_nights": {
+        "pairs": [
+          {
+            "years": [
+              0,
+              1
+            ],
+            "homes": 22,
+            "correlation": 0.17551622823771784,
+            "rank_correlation": 0.4116318464144552,
+            "median_abs_relative_difference": 0.16775211226082454,
+            "median_relative_change": 0.033120504964604155
+          },
+          {
+            "years": [
+              0,
+              2
+            ],
+            "homes": 22,
+            "correlation": 0.24498979633311105,
+            "rank_correlation": 0.5900621118012424,
+            "median_abs_relative_difference": 0.14707354405175158,
+            "median_relative_change": 0.0031508483661801616
+          },
+          {
+            "years": [
+              1,
+              2
+            ],
+            "homes": 19,
+            "correlation": 0.8436748676900085,
+            "rank_correlation": 0.712280701754386,
+            "median_abs_relative_difference": 0.05684197729018628,
+            "median_relative_change": -0.01789606507011645
+          }
+        ],
+        "icc_log": {
+          "homes": 31,
+          "icc": 0.5012552296248821,
+          "sd_between": 0.31254364743075363,
+          "sd_within": 0.3117600017606514
+        },
+        "all_pairs": {
+          "n": 63,
+          "correlation": 0.3011002925938001,
+          "correlation_log": 0.5252535135607367,
+          "rank_correlation": 0.5863095238095238,
+          "median_abs_relative_difference": 0.12768113483188262,
+          "share_within_20pct": 0.6349206349206349,
+          "share_beyond_50pct": 0.1746031746031746
+        }
+      },
+      "five_or_more_nights": {
+        "pairs": [
+          {
+            "years": [
+              0,
+              1
+            ],
+            "homes": 10,
+            "correlation": 0.8290651665873312,
+            "rank_correlation": 0.8181818181818182,
+            "median_abs_relative_difference": 0.036817299697781414,
+            "median_relative_change": 0.03601874998414055
+          },
+          {
+            "years": [
+              0,
+              2
+            ],
+            "homes": 11,
+            "correlation": 0.8232911235009204,
+            "rank_correlation": 0.8545454545454546,
+            "median_abs_relative_difference": 0.08121111409190228,
+            "median_relative_change": 0.0054176353707198815
+          },
+          {
+            "years": [
+              1,
+              2
+            ],
+            "homes": 14,
+            "correlation": 0.8350212884765621,
+            "rank_correlation": 0.7890109890109891,
+            "median_abs_relative_difference": 0.03480691255971252,
+            "median_relative_change": -0.008663035616966259
+          }
+        ],
+        "icc_log": {
+          "homes": 19,
+          "icc": 0.8225113197961914,
+          "sd_between": 0.363061400285067,
+          "sd_within": 0.16865315367113842
+        },
+        "all_pairs": {
+          "n": 35,
+          "correlation": 0.8042331099518726,
+          "correlation_log": 0.8148537481407306,
+          "rank_correlation": 0.8148459383753501,
+          "median_abs_relative_difference": 0.041800885911853825,
+          "share_within_20pct": 0.7714285714285715,
+          "share_beyond_50pct": 0.08571428571428572
+        }
+      },
+      "two_or_more_nights_no_season_adjustment": {
+        "pairs": [
+          {
+            "years": [
+              0,
+              1
+            ],
+            "homes": 22,
+            "correlation": 0.2127538055510463,
+            "rank_correlation": 0.4635798983625071,
+            "median_abs_relative_difference": 0.12687929048691082,
+            "median_relative_change": 0.022980641414314225
+          },
+          {
+            "years": [
+              0,
+              2
+            ],
+            "homes": 22,
+            "correlation": 0.23942169342801428,
+            "rank_correlation": 0.6070016939582158,
+            "median_abs_relative_difference": 0.1809640038054595,
+            "median_relative_change": -0.016049238967330022
+          },
+          {
+            "years": [
+              1,
+              2
+            ],
+            "homes": 19,
+            "correlation": 0.8143037618371269,
+            "rank_correlation": 0.6421052631578947,
+            "median_abs_relative_difference": 0.08849548637519998,
+            "median_relative_change": -0.039201953627255
+          }
+        ],
+        "icc_log": {
+          "homes": 31,
+          "icc": 0.5052526342274953,
+          "sd_between": 0.31868765132701793,
+          "sd_within": 0.3153571539893368
+        },
+        "all_pairs": {
+          "n": 63,
+          "correlation": 0.31082578643225484,
+          "correlation_log": 0.5295639187636315,
+          "rank_correlation": 0.5955741167434716,
+          "median_abs_relative_difference": 0.12158874688801372,
+          "share_within_20pct": 0.6190476190476191,
+          "share_beyond_50pct": 0.19047619047619047
+        }
+      }
+    },
+    "far_from_own_median": {
+      "nights": 1163,
+      "above_1p5": 0.09544282029234738,
+      "below_0p5": 0.01633705932932072
+    },
+    "season": {
+      "homes_with_both_seasons": 16,
+      "winter_over_summer_median": 1.2130626738134411,
+      "ci95": [
+        1.1537275312322977,
+        1.3290472823807489
+      ],
+      "iqr": [
+        1.1434036247735562,
+        1.3344103658156694
+      ],
+      "sinusoid": {
+        "amplitude": 0.04848111902728221,
+        "peak_month": 6.793455214938852,
+        "coldest_over_warmest": 1.1019025896316865
+      },
+      "by_month_relative_to_home_median": {
+        "1": 0.9633886587015941,
+        "2": 0.9447067472584256,
+        "3": 0.976575924648317,
+        "4": 1.0036826218778407,
+        "5": 1.0201987877186252,
+        "6": 1.0652022074314054,
+        "7": 1.0795835015652953,
+        "8": 1.0338175295368006,
+        "9": 1.017494201203586,
+        "10": 0.99231575022093,
+        "11": 0.9314391598388546,
+        "12": 0.9913787822243476
+      },
+      "nights_by_month": {
+        "1": 106,
+        "2": 62,
+        "3": 42,
+        "4": 88,
+        "5": 116,
+        "6": 119,
+        "7": 96,
+        "8": 38,
+        "9": 154,
+        "10": 119,
+        "11": 61,
+        "12": 162
+      }
+    },
+    "stand_in": {
+      "p5": {
+        "homes": 45,
+        "correlation": 0.814504012617018,
+        "median_ratio_to_idle_estimate": 1.0349599021479707,
+        "iqr_ratio": [
+          0.927128054103756,
+          1.2622400052814484
+        ]
+      },
+      "p2": {
+        "homes": 45,
+        "correlation": 0.8635125181585099,
+        "median_ratio_to_idle_estimate": 0.8969950359990548,
+        "iqr_ratio": [
+          0.8290108783287606,
+          0.9563090914266907
+        ]
+      }
+    },
+    "growth_three_years": {
+      "homes": 22,
+      "median_change_per_year": 0.001575427510245008,
+      "ci95": [
+        -0.0769763434791333,
+        0.022919897147571776
+      ],
+      "spread_robust_sd": 0.10688716002636858
+    },
+    "against_the_limit": {
+      "litres_inferred_median": 286.6739278150809,
+      "size_class_counts": {
+        "125": 4,
+        "160": 2,
+        "250": 20,
+        "315": 25,
+        "400": 30
+      },
+      "ratio_to_limit_from_1999": {
+        "median": 1.0134146084768847,
+        "iqr": [
+          0.7752613323490793,
+          1.2935540038534157
+        ]
+      },
+      "ratio_to_limit_before_1999": {
+        "median": 0.7093902259338194,
+        "iqr": [
+          0.5426829326443556,
+          0.9054878026973912
+        ]
+      },
+      "homes_above_the_older_limit": 9
+    },
+    "element_kw": {
+      "median": 4.820786114692695,
+      "iqr": [
+        3.861999988555908,
+        5.111999988555908
+      ],
+      "near_3p6": 20,
+      "near_4p8": 50,
+      "under_2": 5
+    },
+    "share_of_energy_between_22h_and_07h": {
+      "median": 0.9405641604147275,
+      "at_least_0p9": 42,
+      "under_0p5": 14
+    },
+    "heating_energy_kwh_per_day": {
+      "median": 6.773532819049163,
+      "iqr": [
+        4.985902283240862,
+        8.150850226109545
+      ],
+      "p10_p90": [
+        3.8537835627968624,
+        10.101663927474808
+      ]
+    },
+    "hot_water_drawn_kwh_per_day": {
+      "homes": 45,
+      "median": 4.680854847327674,
+      "iqr": [
+        2.549776259374796,
+        6.276023729540489
+      ]
+    }
+  },
+  "other_thresholds": {
+    "0.4": {
+      "homes_with_3_or_more_idle_nights_heater_on": 32,
+      "idle_nights": {
+        "heater_on": 606,
+        "heater_off": 321
+      },
+      "standing_loss_kwh_per_day": {
+        "median": 2.6044999957084656,
+        "iqr": [
+          2.0821249932050705,
+          3.2305000200867653
+        ],
+        "p10_p90": [
+          1.5748000100255013,
+          4.416600020229817
+        ],
+        "min": 1.2959999875165522,
+        "max": 6.050000041723251,
+        "spread_sd_log": 0.38881756719712735,
+        "spread_robust_sd_log": 0.3558466219725954
+      },
+      "night_to_night": {
+        "homes": 26,
+        "robust_cv_median": 0.1373650030941172,
+        "robust_cv_iqr": [
+          0.08978506947448979,
+          0.2514365662356374
+        ]
+      },
+      "year_to_year": {
+        "two_or_more_nights": {
+          "pairs": [
+            {
+              "years": [
+                0,
+                1
+              ],
+              "homes": 15,
+              "correlation": 0.19200353608415383,
+              "rank_correlation": 0.4535714285714285,
+              "median_abs_relative_difference": 0.12300401706004878,
+              "median_relative_change": -0.050008152823592625
+            },
+            {
+              "years": [
+                0,
+                2
+              ],
+              "homes": 13,
+              "correlation": 0.3507044417196224,
+              "rank_correlation": 0.6758241758241759,
+              "median_abs_relative_difference": 0.2585510856031403,
+              "median_relative_change": -0.1466499568679613
+            },
+            {
+              "years": [
+                1,
+                2
+              ],
+              "homes": 9,
+              "correlation": 0.8436923247043024,
+              "rank_correlation": 0.7833333333333333,
+              "median_abs_relative_difference": 0.12523473152474293,
+              "median_relative_change": -0.057609862169260034
+            }
+          ],
+          "icc_log": {
+            "homes": 19,
+            "icc": 0.4530527077111817,
+            "sd_between": 0.3073275799564373,
+            "sd_within": 0.33767577810768845
+          },
+          "all_pairs": {
+            "n": 37,
+            "correlation": 0.2919376747924416,
+            "correlation_log": 0.5175796402585741,
+            "rank_correlation": 0.6002844950213371,
+            "median_abs_relative_difference": 0.13754075089325854,
+            "share_within_20pct": 0.5675675675675675,
+            "share_beyond_50pct": 0.13513513513513514
+          }
+        },
+        "five_or_more_nights": {
+          "pairs": [],
+          "icc_log": {
+            "homes": 8,
+            "icc": 0.8299930109957219,
+            "sd_between": 0.3374774277779385,
+            "sd_within": 0.15273581984158027
+          },
+          "all_pairs": {
+            "n": 14,
+            "correlation": 0.7715710151891823,
+            "correlation_log": 0.7883723294961286,
+            "rank_correlation": 0.7538461538461538,
+            "median_abs_relative_difference": 0.13027238397665367,
+            "share_within_20pct": 0.6428571428571429,
+            "share_beyond_50pct": 0.0
+          }
+        },
+        "two_or_more_nights_no_season_adjustment": {
+          "pairs": [
+            {
+              "years": [
+                0,
+                1
+              ],
+              "homes": 15,
+              "correlation": 0.2514211610810513,
+              "rank_correlation": 0.5964285714285712,
+              "median_abs_relative_difference": 0.1821386467267765,
+              "median_relative_change": -0.0953511225544166
+            },
+            {
+              "years": [
+                0,
+                2
+              ],
+              "homes": 13,
+              "correlation": 0.34903924047030505,
+              "rank_correlation": 0.6208791208791209,
+              "median_abs_relative_difference": 0.2575140797679488,
+              "median_relative_change": -0.18811492597613652
+            },
+            {
+              "years": [
+                1,
+                2
+              ],
+              "homes": 9,
+              "correlation": 0.8120807252149044,
+              "rank_correlation": 0.6833333333333333,
+              "median_abs_relative_difference": 0.16402039005909722,
+              "median_relative_change": -0.06945352334871716
+            }
+          ],
+          "icc_log": {
+            "homes": 19,
+            "icc": 0.4604403332568464,
+            "sd_between": 0.31126895094606305,
+            "sd_within": 0.33695263821826993
+          },
+          "all_pairs": {
+            "n": 37,
+            "correlation": 0.3129246585267949,
+            "correlation_log": 0.5271051048905732,
+            "rank_correlation": 0.6301564722617353,
+            "median_abs_relative_difference": 0.18811492597613652,
+            "share_within_20pct": 0.5945945945945946,
+            "share_beyond_50pct": 0.13513513513513514
+          }
+        }
+      },
+      "home_years": {
+        "total": 243,
+        "with_an_idle_night": 86,
+        "with_an_idle_night_heater_on": 77,
+        "with_3_or_more_heater_on": 49,
+        "share_with_heater_on": 0.3168724279835391,
+        "homes_by_number_of_years_with_one": {
+          "0": 42,
+          "1": 14,
+          "2": 12,
+          "3": 13
+        }
+      },
+      "far_from_own_median": {
+        "nights": 596,
+        "above_1p5": 0.10570469798657718,
+        "below_0p5": 0.02348993288590604
+      }
+    },
+    "0.6": {
+      "homes_with_3_or_more_idle_nights_heater_on": 64,
+      "idle_nights": {
+        "heater_on": 1831,
+        "heater_off": 459
+      },
+      "standing_loss_kwh_per_day": {
+        "median": 2.837999999523163,
+        "iqr": [
+          2.173874981701374,
+          3.81275008659577
+        ],
+        "p10_p90": [
+          1.6944000259041787,
+          5.526450116652996
+        ],
+        "min": 0.926499992609024,
+        "max": 8.521999962627888,
+        "spread_sd_log": 0.4587577230419337,
+        "spread_robust_sd_log": 0.40028235547746865
+      },
+      "night_to_night": {
+        "homes": 55,
+        "robust_cv_median": 0.1909643333735998,
+        "robust_cv_iqr": [
+          0.10297214342032579,
+          0.3430891211231135
+        ]
+      },
+      "year_to_year": {
+        "two_or_more_nights": {
+          "pairs": [
+            {
+              "years": [
+                0,
+                1
+              ],
+              "homes": 33,
+              "correlation": 0.33479406228892733,
+              "rank_correlation": 0.3770053475935829,
+              "median_abs_relative_difference": 0.12106669158002926,
+              "median_relative_change": 0.03750241765796312
+            },
+            {
+              "years": [
+                0,
+                2
+              ],
+              "homes": 33,
+              "correlation": 0.6801817262277369,
+              "rank_correlation": 0.643716577540107,
+              "median_abs_relative_difference": 0.0996750680281904,
+              "median_relative_change": 0.047376286474647346
+            },
+            {
+              "years": [
+                1,
+                2
+              ],
+              "homes": 36,
+              "correlation": 0.5312553737383359,
+              "rank_correlation": 0.7045045045045046,
+              "median_abs_relative_difference": 0.1281286982996046,
+              "median_relative_change": -0.07097515977942798
+            }
+          ],
+          "icc_log": {
+            "homes": 46,
+            "icc": 0.5948485858517779,
+            "sd_between": 0.372928148686309,
+            "sd_within": 0.30777307812108806
+          },
+          "all_pairs": {
+            "n": 102,
+            "correlation": 0.4694126873390224,
+            "correlation_log": 0.5572302381083597,
+            "rank_correlation": 0.5825751621421423,
+            "median_abs_relative_difference": 0.12063386202030135,
+            "share_within_20pct": 0.5882352941176471,
+            "share_beyond_50pct": 0.21568627450980393
+          }
+        },
+        "five_or_more_nights": {
+          "pairs": [
+            {
+              "years": [
+                0,
+                1
+              ],
+              "homes": 22,
+              "correlation": 0.45505998362416966,
+              "rank_correlation": 0.4443817052512706,
+              "median_abs_relative_difference": 0.0968719647231371,
+              "median_relative_change": 0.04296258125782431
+            },
+            {
+              "years": [
+                0,
+                2
+              ],
+              "homes": 23,
+              "correlation": 0.6289108393144538,
+              "rank_correlation": 0.5849802371541503,
+              "median_abs_relative_difference": 0.09831061594365129,
+              "median_relative_change": 0.047376286474647346
+            },
+            {
+              "years": [
+                1,
+                2
+              ],
+              "homes": 20,
+              "correlation": 0.5319146995214038,
+              "rank_correlation": 0.724812030075188,
+              "median_abs_relative_difference": 0.08280390398784128,
+              "median_relative_change": -0.04373683730218524
+            }
+          ],
+          "icc_log": {
+            "homes": 31,
+            "icc": 0.6074384754483626,
+            "sd_between": 0.32412095137600994,
+            "sd_within": 0.2605612460063879
+          },
+          "all_pairs": {
+            "n": 65,
+            "correlation": 0.5112595579386857,
+            "correlation_log": 0.5648813947157284,
+            "rank_correlation": 0.5551136363636364,
+            "median_abs_relative_difference": 0.09183070688911399,
+            "share_within_20pct": 0.6615384615384615,
+            "share_beyond_50pct": 0.18461538461538463
+          }
+        },
+        "two_or_more_nights_no_season_adjustment": {
+          "pairs": [
+            {
+              "years": [
+                0,
+                1
+              ],
+              "homes": 33,
+              "correlation": 0.32287784205887426,
+              "rank_correlation": 0.43582887700534767,
+              "median_abs_relative_difference": 0.1682645435584636,
+              "median_relative_change": 0.041636719719553766
+            },
+            {
+              "years": [
+                0,
+                2
+              ],
+              "homes": 33,
+              "correlation": 0.6630043068068285,
+              "rank_correlation": 0.642379679144385,
+              "median_abs_relative_difference": 0.13638052992393665,
+              "median_relative_change": 0.0029426394608349257
+            },
+            {
+              "years": [
+                1,
+                2
+              ],
+              "homes": 36,
+              "correlation": 0.5510934634685782,
+              "rank_correlation": 0.6988416988416989,
+              "median_abs_relative_difference": 0.12845144479405385,
+              "median_relative_change": -0.08583682984132454
+            }
+          ],
+          "icc_log": {
+            "homes": 46,
+            "icc": 0.6022769515398587,
+            "sd_between": 0.37925085414502074,
+            "sd_within": 0.3081902006415377
+          },
+          "all_pairs": {
+            "n": 102,
+            "correlation": 0.4708329109271521,
+            "correlation_log": 0.5674538652179961,
+            "rank_correlation": 0.5904801216843558,
+            "median_abs_relative_difference": 0.139109592905178,
+            "share_within_20pct": 0.5588235294117647,
+            "share_beyond_50pct": 0.19607843137254902
+          }
+        }
+      },
+      "home_years": {
+        "total": 243,
+        "with_an_idle_night": 168,
+        "with_an_idle_night_heater_on": 160,
+        "with_3_or_more_heater_on": 117,
+        "share_with_heater_on": 0.6584362139917695,
+        "homes_by_number_of_years_with_one": {
+          "0": 10,
+          "1": 15,
+          "2": 23,
+          "3": 33
+        }
+      },
+      "far_from_own_median": {
+        "nights": 1821,
+        "above_1p5": 0.11422295442064799,
+        "below_0p5": 0.0356946732564525
+      }
+    }
+  },
+  "co_movement_of_hot_water_and_other_use": {
+    "home_year_changes": 22137,
+    "correlation": 0.3698954467450911,
+    "rank_correlation": 0.31478155482270004,
+    "correlation_ordinary_years": 0.25389715157225307,
+    "share_ordinary_years": 0.8484889551429733,
+    "sd_change_controlled_load": 0.29857334034650035,
+    "sd_change_general_use": 0.2526600610054851,
+    "robust_sd_change_controlled_load": 0.1395082350897902,
+    "robust_sd_change_general_use": 0.13504185906760122
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "at_risk_forecast": 277,
+  "cases": 79,
+  "complete": 79,
+  "controls": 0,
+  "coverage": {
+    "forecast_case": 79,
+    "forecast_censored": 198,
+    "forecast_prior_end": 28,
+    "forecast_prior_repair": 23,
+    "missing_features_case": 1,
+    "missing_features_censored": 7,
+    "missing_features_prior_end": 4,
+    "missing_features_prior_repair": 4
+  },
+  "lock_day": "2020-06-08",
+  "paired_auc_difference": null,
+  "prediction_sha256": "d0e44cfb310ccaca7812dc216e28f3e882ca10ecb75cdd76869571f9b21921c3",
+  "rules": [
+    {
+      "alert_cases": 0,
+      "alert_censored": 0,
+      "alert_controls": 0,
+      "alerts": 0,
+      "auc": null,
+      "rule": "spec"
+    },
+    {
+      "alert_cases": 19,
+      "alert_censored": 25,
+      "alert_controls": 0,
+      "alerts": 44,
+      "auc": null,
+      "rule": "level"
+    },
+    {
+      "alert_cases": 18,
+      "alert_censored": 28,
+      "alert_controls": 0,
+      "alerts": 46,
+      "auc": null,
+      "rule": "own_trend"
+    },
+    {
+      "alert_cases": 19,
+      "alert_censored": 25,
+      "alert_controls": 0,
+      "alerts": 44,
+      "auc": null,
+      "rule": "source_level"
+    },
+    {
+      "alert_cases": 19,
+      "alert_censored": 25,
+      "alert_controls": 0,
+      "alerts": 44,
+      "auc": null,
+      "rule": "source_level_trend"
+    }
+  ],
+  "source_cut": "2019-04-15",
+  "target_candidates": 344
+}

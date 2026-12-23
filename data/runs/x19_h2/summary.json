@@ -1,0 +1,260 @@
+{
+  "run": "x19_h2",
+  "world": "4.1",
+  "base_run": "x17_h2",
+  "homes": 299,
+  "seconds": 6.760101468011271,
+  "fade_fc_percent_per_1000_h": 2.0,
+  "fade_fc_in_4_0": 0.5,
+  "programmes_solved": 0,
+  "taken_from_4_0": [
+    "j0",
+    "jg",
+    "dj",
+    "hours",
+    "cleaned",
+    "j0_monthly",
+    "jg_monthly"
+  ],
+  "recomputed": [
+    "retained",
+    "jc",
+    "fc_out",
+    "jc_monthly"
+  ],
+  "checks": {
+    "as_new_bills_differ_from_4_0_by": 0.0,
+    "as_new_bills_in_the_monthly_view_differ_by": 0.0,
+    "older_unit_earns_more": 9481,
+    "holding_costs_money": 0,
+    "beats_the_as_new_quote": 0,
+    "earns_less_than_in_4_0_at_the_same_age": 0.9999902017140468
+  },
+  "truth": {
+    "round_trip_lost_per_year_percent": {
+      "1": {
+        "n": 299,
+        "p10": 1.9955208739347021,
+        "median": 2.931228758698139,
+        "p90": 4.551804384561428,
+        "mean": 3.1439849462205305
+      },
+      "1.5": {
+        "n": 299,
+        "p10": 2.1199742303227365,
+        "median": 3.1352129183668698,
+        "p90": 4.81351660593993,
+        "mean": 3.318518402418278
+      },
+      "2.5": {
+        "n": 299,
+        "p10": 2.0207770718426983,
+        "median": 2.9078347755008918,
+        "p90": 4.61723821705513,
+        "mean": 3.133590703201202
+      },
+      "4": {
+        "n": 299,
+        "p10": 1.3796737668837402,
+        "median": 2.4051744241537856,
+        "p90": 4.058878371234287,
+        "mean": 2.559192078334242
+      }
+    },
+    "the_same_in_4_0": {
+      "1": {
+        "n": 299,
+        "p10": 0.8148875854220612,
+        "median": 1.1951905247041519,
+        "p90": 1.7893083616867702,
+        "mean": 1.2582491671181275
+      },
+      "1.5": {
+        "n": 299,
+        "p10": 0.830707343579894,
+        "median": 1.2325848814810099,
+        "p90": 1.8143129805958775,
+        "mean": 1.2883285972352438
+      },
+      "2.5": {
+        "n": 299,
+        "p10": 0.7701657432805772,
+        "median": 1.1549069167071535,
+        "p90": 1.7578651090004764,
+        "mean": 1.2181074758894153
+      },
+      "4": {
+        "n": 299,
+        "p10": 0.6103621280913525,
+        "median": 1.0039330137863767,
+        "p90": 1.5626075097123733,
+        "mean": 1.0429322912723238
+      }
+    },
+    "retained_by_age": {
+      "1": {
+        "median": 0.9714827438097352,
+        "p10": 0.9544446097061752,
+        "at_the_floor": 0.0,
+        "below_the_kink": 0.0
+      },
+      "3": {
+        "median": 0.9144482314292057,
+        "p10": 0.8633338291185257,
+        "at_the_floor": 0.0,
+        "below_the_kink": 0.0008361204013377926
+      },
+      "5": {
+        "median": 0.8574137190486762,
+        "p10": 0.7722230485308761,
+        "at_the_floor": 0.0008361204013377926,
+        "below_the_kink": 0.007525083612040134
+      },
+      "8": {
+        "median": 0.7718619504778819,
+        "p10": 0.6355568776494017,
+        "at_the_floor": 0.010033444816053512,
+        "below_the_kink": 0.1688963210702341
+      },
+      "10": {
+        "median": 0.7148274380973524,
+        "p10": 0.5444460970617522,
+        "at_the_floor": 0.061036789297658864,
+        "below_the_kink": 0.35702341137123744
+      },
+      "12": {
+        "median": 0.6577929257168229,
+        "p10": 0.5,
+        "at_the_floor": 0.1496655518394649,
+        "below_the_kink": 0.5735785953177257
+      },
+      "15": {
+        "median": 0.5722411571460285,
+        "p10": 0.5,
+        "at_the_floor": 0.3294314381270903,
+        "below_the_kink": 0.7867892976588629
+      }
+    },
+    "years_to_the_floor": {
+      "n": 1196,
+      "p10": 10.975689236380365,
+      "median": 17.53325405445098,
+      "p90": 28.80018208492546,
+      "mean": 19.03993862127919
+    },
+    "decision_profile": {
+      "first_size": {
+        "1": 6,
+        "1.5": 114,
+        "2.5": 130,
+        "4": 49
+      },
+      "by_price": {
+        "100": {
+          "optimum_keeps_first_asset": 0.4515380150899594,
+          "buys_per_home": 2.0033444816053514,
+          "buys_by_size": [
+            7,
+            139,
+            282,
+            171
+          ]
+        },
+        "200": {
+          "optimum_keeps_first_asset": 0.638711549622751,
+          "buys_per_home": 1.2909698996655519,
+          "buys_by_size": [
+            19,
+            151,
+            159,
+            57
+          ]
+        },
+        "300": {
+          "optimum_keeps_first_asset": 0.7620429483459082,
+          "buys_per_home": 0.9632107023411371,
+          "buys_by_size": [
+            24,
+            129,
+            106,
+            29
+          ]
+        },
+        "400": {
+          "optimum_keeps_first_asset": 0.8543238537434706,
+          "buys_per_home": 0.7290969899665551,
+          "buys_by_size": [
+            40,
+            95,
+            69,
+            14
+          ]
+        },
+        "600": {
+          "optimum_keeps_first_asset": 0.9556006964596634,
+          "buys_per_home": 0.3010033444816054,
+          "buys_by_size": [
+            36,
+            33,
+            19,
+            2
+          ]
+        },
+        "900": {
+          "optimum_keeps_first_asset": 0.9988392338943702,
+          "buys_per_home": 0.013377926421404682,
+          "buys_by_size": [
+            3,
+            0,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    "what_the_optimum_holds": {
+      "100": {
+        "unit_years_held": 3446,
+        "at_the_floor": 0.0,
+        "below_the_kink": 0.0002901915264074289,
+        "median_age_given_up": 5.0,
+        "units_given_up": 599
+      },
+      "200": {
+        "unit_years_held": 3446,
+        "at_the_floor": 0.0,
+        "below_the_kink": 0.01886244921648288,
+        "median_age_given_up": 8.0,
+        "units_given_up": 386
+      },
+      "300": {
+        "unit_years_held": 3446,
+        "at_the_floor": 0.0014509576320371445,
+        "below_the_kink": 0.048461984910040626,
+        "median_age_given_up": 9.0,
+        "units_given_up": 288
+      },
+      "400": {
+        "unit_years_held": 3446,
+        "at_the_floor": 0.009286128845037725,
+        "below_the_kink": 0.09373186302959953,
+        "median_age_given_up": 11.0,
+        "units_given_up": 218
+      },
+      "600": {
+        "unit_years_held": 3446,
+        "at_the_floor": 0.025827045850261174,
+        "below_the_kink": 0.1735345327916425,
+        "median_age_given_up": 12.0,
+        "units_given_up": 90
+      },
+      "900": {
+        "unit_years_held": 3446,
+        "at_the_floor": 0.053395240858966915,
+        "below_the_kink": 0.21619268717353454,
+        "median_age_given_up": 13.0,
+        "units_given_up": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "lock_sha256": "98ccca4cd689c37755c260543e3a8fe60987ae0fcec584191aedfdabeab3e27d",
+  "total_systems": 12,
+  "window_systems": 6,
+  "n_windows": 581,
+  "n_locked": 6,
+  "n_scored": 6,
+  "sites": [
+    {
+      "site": "Avista",
+      "rows": 31,
+      "sensor": "PGCP",
+      "meters": [
+        "PAC1",
+        "PAC2",
+        "PDC1",
+        "PDC2",
+        "PFDR1",
+        "PFDR2",
+        "PGCP"
+      ]
+    },
+    {
+      "site": "ENW",
+      "rows": 0,
+      "sensor": "PDC",
+      "meters": [
+        "PAC",
+        "PAUX",
+        "PDC",
+        "PGCP"
+      ]
+    },
+    {
+      "site": "EPRI_LFP1",
+      "rows": 0,
+      "sensor": "PGCP",
+      "meters": [
+        "PAC1420-1",
+        "PAC1420-2",
+        "PAC1420-3",
+        "PAC1420-4",
+        "PAC1421-1",
+        "PAC1421-2",
+        "PAC1421-3",
+        "PAC1421-4",
+        "PAC1422-1",
+        "PAC1422-2",
+        "PAC1422-3",
+        "PAC1422-4",
+        "PAC1423-1",
+        "PAC1423-2",
+        "PAC1423-3",
+        "PAC1423-4",
+        "PAC1424-1",
+        "PAC1424-2",
+        "PAC1424-3",
+        "PAC1424-4",
+        "PAC1425-1",
+        "PAC1425-2",
+        "PAC1425-3",
+        "PAC1425-4",
+        "PAC1426-1",
+        "PAC1426-2",
+        "PAC1426-3",
+        "PAC1426-4",
+        "PAC1427-1",
+        "PAC1427-2",
+        "PAC1427-3",
+        "PAC1427-4",
+        "PAC1428-1",
+        "PAC1428-2",
+        "PAUX",
+        "PGCP"
+      ]
+    },
+    {
+      "site": "EPRI_LFP2",
+      "rows": 0,
+      "sensor": "no PGCP meter",
+      "meters": [
+        "PACI1",
+        "PACI2",
+        "PACI3",
+        "PACI4",
+        "PACI5",
+        "PACI6",
+        "PACI7",
+        "PACI8",
+        "PDC1",
+        "PDC2",
+        "PDC3",
+        "PDC4",
+        "PDC5",
+        "PDC6",
+        "PDC7",
+        "PDC8",
+        "PDCI1",
+        "PDCI2",
+        "PDCI3",
+        "PDCI4",
+        "PDCI5",
+        "PDCI6",
+        "PDCI7",
+        "PDCI8"
+      ]
+    },
+    {
+      "site": "EPRI_LFP3",
+      "rows": 300,
+      "sensor": "PGCP",
+      "meters": [
+        "PAC1",
+        "PAC2",
+        "PAC3",
+        "PGCP"
+      ]
+    },
+    {
+      "site": "EPRI_NMC1",
+      "rows": 0,
+      "sensor": "no PGCP meter",
+      "meters": [
+        "PDC",
+        "PDC1.1",
+        "PDC1.10",
+        "PDC1.11",
+        "PDC1.12",
+        "PDC1.2",
+        "PDC1.3",
+        "PDC1.4",
+        "PDC1.5",
+        "PDC1.6",
+        "PDC1.7",
+        "PDC1.8",
+        "PDC1.9"
+      ]
+    },
+    {
+      "site": "EPRI_NMC2",
+      "rows": 0,
+      "sensor": "no PGCP meter",
+      "meters": [
+        "PDC",
+        "PDC1.1",
+        "PDC1.10",
+        "PDC1.2",
+        "PDC1.3",
+        "PDC1.4",
+        "PDC1.5",
+        "PDC1.6",
+        "PDC1.7",
+        "PDC1.8",
+        "PDC1.9",
+        "PDC2.1",
+        "PDC2.10",
+        "PDC2.2",
+        "PDC2.3",
+        "PDC2.4",
+        "PDC2.5",
+        "PDC2.6",
+        "PDC2.7",
+        "PDC2.8",
+        "PDC2.9"
+      ]
+    },
+    {
+      "site": "EPRI_VRF1",
+      "rows": 0,
+      "sensor": "PGCP",
+      "meters": [
+        "PACI1",
+        "PACI2",
+        "PACI3",
+        "PDC1",
+        "PDC2",
+        "PDC3",
+        "PDC4",
+        "PDC5",
+        "PDC6",
+        "PDC7",
+        "PDC8",
+        "PDC9",
+        "PDCI1",
+        "PDCI2",
+        "PDCI3",
+        "PGCP"
+      ]
+    },
+    {
+      "site": "OPALCO",
+      "rows": 24,
+      "sensor": "PDC",
+      "meters": [
+        "PAC",
+        "PDC",
+        "PGCP"
+      ]
+    },
+    {
+      "site": "PSE",
+      "rows": 120,
+      "sensor": "PDC",
+      "meters": [
+        "PAC",
+        "PAUX",
+        "PDC",
+        "PGCP"
+      ]
+    },
+    {
+      "site": "SnoPUDMESA1",
+      "rows": 74,
+      "sensor": "mean DC string SOC",
+      "meters": [
+        "PAC1a",
+        "PAC1b",
+        "PAUX1a",
+        "PAUX1b",
+        "PDC1a",
+        "PDC1b",
+        "PGCP"
+      ]
+    },
+    {
+      "site": "SnoPUDMESA2",
+      "rows": 32,
+      "sensor": "PGCP",
+      "meters": [
+        "PAC1",
+        "PAC2",
+        "PAC3",
+        "PAC4",
+        "PDC1",
+        "PDC2",
+        "PDC3",
+        "PDC4",
+        "PFDR",
+        "PGCP"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "site": "Avista",
+      "days": 30.652719907407405,
+      "observed": 0.6866773915047004,
+      "predicted": {
+        "hold": 0.6987757192822394,
+        "own": 0.706227804472499,
+        "source": 0.7551392608020181
+      },
+      "errors_pp": {
+        "hold": 1.2098327777538942,
+        "own": 1.955041296779858,
+        "source": 6.846186929731768
+      }
+    },
+    {
+      "site": "EPRI_LFP3",
+      "days": 30.930928536073242,
+      "observed": 0.8614302709569813,
+      "predicted": {
+        "hold": 0.835902901762376,
+        "own": 0.707663627633692,
+        "source": 0.5397142141494177
+      },
+      "errors_pp": {
+        "hold": 2.55273691946053,
+        "own": 15.376664332328938,
+        "source": 32.171605680756365
+      }
+    },
+    {
+      "site": "OPALCO",
+      "days": 35.06388888888887,
+      "observed": 1.0134852359914122,
+      "predicted": {
+        "hold": 0.9524820210592618,
+        "own": 0.9450365213340537,
+        "source": 0.915730958804091
+      },
+      "errors_pp": {
+        "hold": 6.1003214932150325,
+        "own": 6.844871465735847,
+        "source": 9.77542771873211
+      }
+    },
+    {
+      "site": "PSE",
+      "days": 34.848958333333336,
+      "observed": 0.8570357727746115,
+      "predicted": {
+        "hold": 0.8826509105083243,
+        "own": 1.0041357559246964,
+        "source": 0.6846377616631678
+      },
+      "errors_pp": {
+        "hold": 2.5615137733712823,
+        "own": 14.709998315008487,
+        "source": 17.23980111114437
+      }
+    },
+    {
+      "site": "SnoPUDMESA1",
+      "days": 58.58171296296297,
+      "observed": 0.6097508566340861,
+      "predicted": {
+        "hold": 0.6559680999402137,
+        "own": 1.3216805489555117,
+        "source": 0.610577892302746
+      },
+      "errors_pp": {
+        "hold": 4.621724330612754,
+        "own": 71.19296923214256,
+        "source": 0.08270356686598257
+      }
+    },
+    {
+      "site": "SnoPUDMESA2",
+      "days": 34.03058731208534,
+      "observed": 0.5547884193981353,
+      "predicted": {
+        "hold": 0.5468387079426582,
+        "own": 0.4659407742378145,
+        "source": 0.5567568547882853
+      },
+      "errors_pp": {
+        "hold": 0.7949711455477071,
+        "own": 8.884764516032078,
+        "source": 0.1968435390150014
+      }
+    }
+  ],
+  "censored": [],
+  "errors_pp": {
+    "hold": {
+      "mean": 2.973516739993533,
+      "median": 2.557125346415906
+    },
+    "own": {
+      "mean": 19.827384859671294,
+      "median": 11.797381415520283
+    },
+    "source": {
+      "mean": 11.0520947577076,
+      "median": 8.31080732423194
+    }
+  }
+}

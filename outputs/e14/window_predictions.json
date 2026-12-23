@@ -1,0 +1,127 @@
+{
+  "protocol_sha256": "283e89f68e96d3921809f6ed4506fdc959a67496f0c1ac8465c085e80b633e98",
+  "forecast_clocks": "elapsed hours in each site record",
+  "per_site_windows": {
+    "Avista": 31,
+    "ENW": 0,
+    "EPRI_LFP1": 0,
+    "EPRI_LFP2": 0,
+    "EPRI_LFP3": 300,
+    "EPRI_NMC1": 0,
+    "EPRI_NMC2": 0,
+    "EPRI_VRF1": 0,
+    "OPALCO": 24,
+    "PSE": 120,
+    "SnoPUDMESA1": 74,
+    "SnoPUDMESA2": 32
+  },
+  "input_sha256": {
+    "Avista": "57c78e315096cc42e6f4ba428fd59806a00bc390e74989feec5233df00890ec7",
+    "ENW": "32e73055156636328b115c1a399dca7788342344c115712be8f9bb7f81564ba2",
+    "EPRI_LFP1": "32e73055156636328b115c1a399dca7788342344c115712be8f9bb7f81564ba2",
+    "EPRI_LFP2": "32e73055156636328b115c1a399dca7788342344c115712be8f9bb7f81564ba2",
+    "EPRI_LFP3": "841ae58192dbfc97eec79a8ae9795f945ca721b5b25e1bd6126b4f348a092883",
+    "EPRI_NMC1": "32e73055156636328b115c1a399dca7788342344c115712be8f9bb7f81564ba2",
+    "EPRI_NMC2": "32e73055156636328b115c1a399dca7788342344c115712be8f9bb7f81564ba2",
+    "EPRI_VRF1": "32e73055156636328b115c1a399dca7788342344c115712be8f9bb7f81564ba2",
+    "OPALCO": "54ee84fbf55eee1148537599cdc80ac9d0424c9d97023afe146b37c2a6cde5fb",
+    "PSE": "9f2f5a0e75579c87b12ba0f3eeff12a9251888cf540f59aa71cc454eedfa672a",
+    "SnoPUDMESA1": "2436f1afb6fe261bd0d323df926cf462fa372d7fc58854f7e81bd9a2e84afe7b",
+    "SnoPUDMESA2": "09bfca9f4d760d6ecc683c3da46f0d2edd63b90898bc31d3eeb1711ea5f35fd1"
+  },
+  "forecasts": [
+    {
+      "site": "Avista",
+      "anchor": 431.19675925925924,
+      "stratum": [
+        0,
+        0
+      ],
+      "last": 0.6987757192822394,
+      "own": 1.0129722599889635e-05,
+      "source": 7.66157425426356e-05,
+      "donors": [
+        "EPRI_LFP3"
+      ],
+      "predecessor": 66.76018518518518
+    },
+    {
+      "site": "EPRI_LFP3",
+      "anchor": 452.51455951894945,
+      "stratum": [
+        0,
+        0
+      ],
+      "last": 0.835902901762376,
+      "own": -0.00017274952100010627,
+      "source": -0.0003989920736719449,
+      "donors": [
+        "Avista"
+      ],
+      "predecessor": 87.28750000000001
+    },
+    {
+      "site": "OPALCO",
+      "anchor": 5202.116666666667,
+      "stratum": [
+        0,
+        0
+      ],
+      "last": 0.9524820210592618,
+      "own": -8.847539877851704e-06,
+      "source": -4.3671546686806775e-05,
+      "donors": [
+        "Avista",
+        "SnoPUDMESA2"
+      ],
+      "predecessor": 194.0
+    },
+    {
+      "site": "PSE",
+      "anchor": 1667.6,
+      "stratum": [
+        0,
+        0
+      ],
+      "last": 0.8826509105083243,
+      "own": 0.0001452516459917765,
+      "source": -0.00023675163514590532,
+      "donors": [
+        "Avista",
+        "SnoPUDMESA2"
+      ],
+      "predecessor": 1312.325
+    },
+    {
+      "site": "SnoPUDMESA1",
+      "anchor": 2108.563888888889,
+      "stratum": [
+        0,
+        0
+      ],
+      "last": 0.6559680999402137,
+      "own": 0.00047349278991735044,
+      "source": -3.2284113179771e-05,
+      "donors": [
+        "Avista",
+        "SnoPUDMESA2"
+      ],
+      "predecessor": 1542.2333333333333
+    },
+    {
+      "site": "SnoPUDMESA2",
+      "anchor": 1109.6028659611993,
+      "stratum": [
+        0,
+        0
+      ],
+      "last": 0.5468387079426582,
+      "own": -9.905051613683914e-05,
+      "source": 1.2143666954023865e-05,
+      "donors": [
+        "EPRI_LFP3"
+      ],
+      "predecessor": 770.8236259814419
+    }
+  ]
+}

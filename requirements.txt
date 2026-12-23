@@ -1,0 +1,8 @@
+# Analysis environment, Python 3.12
+numpy==2.5.2
+scipy==1.18.1
+matplotlib==3.11.1
+joblib==1.6.0
+highspy==1.16.0
+tzdata; sys_platform == 'win32'
+pyarrow==22.0.0

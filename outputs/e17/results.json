@@ -1,0 +1,2014 @@
+{
+  "protocol": "analysis/WORLD_SPEC.md section 22",
+  "seed": 20261211,
+  "draws": 2000,
+  "test_a": {
+    "targets": 62,
+    "hold_recomputed": 14.013556412740122,
+    "fleets": {
+      "2019": {
+        "kin": {
+          "plants": 46,
+          "alpha": 1.1642524129129206,
+          "beta_over_p": 0.001245401966718369
+        },
+        "other": {
+          "plants": 34,
+          "alpha": 1.2088424982205817,
+          "beta_over_p": 0.004675602631868452
+        }
+      },
+      "2020": {
+        "kin": {
+          "plants": 49,
+          "alpha": 1.1522413284938968,
+          "beta_over_p": 0.0012463349527316147
+        },
+        "other": {
+          "plants": 34,
+          "alpha": 1.2094712547485829,
+          "beta_over_p": 0.005586442599456184
+        }
+      },
+      "2021": {
+        "kin": {
+          "plants": 54,
+          "alpha": 1.1616783553026022,
+          "beta_over_p": 0.0008068099560034061
+        },
+        "other": {
+          "plants": 34,
+          "alpha": 1.220032201931308,
+          "beta_over_p": 0.0038167449928882616
+        }
+      },
+      "2022": {
+        "kin": {
+          "plants": 55,
+          "alpha": 1.1499060436611304,
+          "beta_over_p": 0.0009287108643196498
+        },
+        "other": {
+          "plants": 34,
+          "alpha": 1.2276151291436115,
+          "beta_over_p": 0.00373624915786293
+        }
+      }
+    },
+    "error_points": {
+      "hold": {
+        "n": 62,
+        "q25": 3.0743477930169654,
+        "median": 8.923590556404694,
+        "q75": 20.453909680005257,
+        "mean": 14.013556412740122
+      },
+      "trend_own": {
+        "n": 62,
+        "q25": 5.043598778306066,
+        "median": 11.472623592530784,
+        "q75": 33.575917944305615,
+        "mean": 20.108523276977667
+      },
+      "trend_kin": {
+        "n": 62,
+        "q25": 3.3330904652083464,
+        "median": 9.285263278767708,
+        "q75": 20.818212926684144,
+        "mean": 14.437247362110428
+      },
+      "own": {
+        "n": 62,
+        "q25": 1.9246289026690677,
+        "median": 5.93652915695872,
+        "q75": 13.752607635080691,
+        "mean": 11.301794662395345
+      },
+      "kin": {
+        "n": 62,
+        "q25": 2.6047400684513056,
+        "median": 8.742965838060375,
+        "q75": 25.035899475774695,
+        "mean": 14.158538862850088
+      },
+      "other": {
+        "n": 62,
+        "q25": 5.577315419740803,
+        "median": 10.654303540616517,
+        "q75": 19.928395022085063,
+        "mean": 13.003108667652642
+      },
+      "ratio": {
+        "n": 62,
+        "q25": 2.689288568336079,
+        "median": 7.434251968215422,
+        "q75": 15.790016168063556,
+        "mean": 12.958382603207964
+      },
+      "hind": {
+        "n": 62,
+        "q25": 0.7713790306322299,
+        "median": 3.2995577757579833,
+        "q75": 7.298420652436363,
+        "mean": 6.072233236621517
+      }
+    },
+    "pairs": {
+      "own_minus_hold": {
+        "n": 62,
+        "mean": -2.711761750344783,
+        "lo": -4.923232961643655,
+        "hi": -0.6592902892419981,
+        "first_better": 38,
+        "second_better": 24
+      },
+      "kin_minus_hold": {
+        "n": 62,
+        "mean": 0.14498245010996189,
+        "lo": -2.8767030292581413,
+        "hi": 3.1178125833601884,
+        "first_better": 28,
+        "second_better": 34
+      },
+      "other_minus_hold": {
+        "n": 62,
+        "mean": -1.0104477450874856,
+        "lo": -5.323148192271395,
+        "hi": 3.1719369007287956,
+        "first_better": 27,
+        "second_better": 35
+      },
+      "own_minus_kin": {
+        "n": 62,
+        "mean": -2.8567442004547443,
+        "lo": -6.092037688217309,
+        "hi": 0.4244250605794409,
+        "first_better": 38,
+        "second_better": 23
+      },
+      "ratio_minus_hold": {
+        "n": 62,
+        "mean": -1.0551738095321597,
+        "lo": -2.710199716026004,
+        "hi": 0.45109955835402066,
+        "first_better": 30,
+        "second_better": 32
+      },
+      "hind_minus_hold": {
+        "n": 62,
+        "mean": -7.941323176118607,
+        "lo": -10.86159144958921,
+        "hi": -5.239292660132726,
+        "first_better": 53,
+        "second_better": 9
+      }
+    },
+    "own_body": {
+      "alpha": {
+        "n": 62,
+        "q25": 1.0800489097774273,
+        "median": 1.1327707434090675,
+        "q75": 1.2688121853590473,
+        "mean": 1.2006268056569644
+      },
+      "beta_over_p": {
+        "n": 62,
+        "q25": 2.066221203871288e-05,
+        "median": 0.0011643576241097855,
+        "q75": 0.002833529927117086,
+        "mean": 0.0034727633810938074
+      }
+    }
+  },
+  "counts": {
+    "plant_series": 1712,
+    "scored_plant_series": 1064,
+    "act_files": 100,
+    "act_series": 100
+  },
+  "test_b": {
+    "compressed-air plant": {
+      "series": 1,
+      "months": 144,
+      "reference_for_other": "lithium-ion plant",
+      "port_ratio": {
+        "n": 1,
+        "q25": 0.6462755917628322,
+        "median": 0.6462755917628322,
+        "q75": 0.6462755917628322,
+        "mean": 0.6462755917628322
+      },
+      "alpha": {
+        "n": 1,
+        "q25": 1.1776796894291883,
+        "median": 1.1776796894291883,
+        "q75": 1.1776796894291883,
+        "mean": 1.1776796894291883
+      },
+      "predictors": {
+        "hold": {
+          "series": 1,
+          "months": 132,
+          "wape_percent": {
+            "n": 1,
+            "q25": 15.80639946630861,
+            "median": 15.80639946630861,
+            "q75": 15.80639946630861,
+            "mean": 15.80639946630861
+          },
+          "pooled_percent": 15.806399466308608
+        },
+        "own": {
+          "series": 1,
+          "months": 132,
+          "wape_percent": {
+            "n": 1,
+            "q25": 15.281290080036412,
+            "median": 15.281290080036412,
+            "q75": 15.281290080036412,
+            "mean": 15.281290080036412
+          },
+          "pooled_percent": 15.281290080036412
+        },
+        "kin": {
+          "series": 0,
+          "months": 0,
+          "wape_percent": {
+            "n": 0
+          },
+          "pooled_percent": null
+        },
+        "other": {
+          "series": 1,
+          "months": 108,
+          "wape_percent": {
+            "n": 1,
+            "q25": 20.63129938873715,
+            "median": 20.63129938873715,
+            "q75": 20.63129938873715,
+            "mean": 20.63129938873715
+          },
+          "pooled_percent": 20.631299388737155
+        },
+        "hind": {
+          "series": 1,
+          "months": 132,
+          "wape_percent": {
+            "n": 1,
+            "q25": 14.836760099443344,
+            "median": 14.836760099443344,
+            "q75": 14.836760099443344,
+            "mean": 14.836760099443344
+          },
+          "pooled_percent": 14.836760099443342
+        }
+      },
+      "pairs": {
+        "own_minus_hold": {
+          "n": 1,
+          "mean": -0.5251093862721977,
+          "months": 132,
+          "taken": 169914.00122,
+          "pooled_first_percent": 15.281290080036412,
+          "pooled_second_percent": 15.806399466308608
+        },
+        "kin_minus_hold": {
+          "n": 0,
+          "mean": null,
+          "months": 0,
+          "taken": 0.0,
+          "pooled_first_percent": null,
+          "pooled_second_percent": null
+        },
+        "other_minus_hold": {
+          "n": 1,
+          "mean": 9.33297835568926,
+          "months": 108,
+          "taken": 130177.00121999999,
+          "pooled_first_percent": 20.631299388737155,
+          "pooled_second_percent": 11.298321033047891
+        },
+        "own_minus_kin": {
+          "n": 0,
+          "mean": null,
+          "months": 0,
+          "taken": 0.0,
+          "pooled_first_percent": null,
+          "pooled_second_percent": null
+        }
+      },
+      "curve": [],
+      "curve_own_hold": [
+        {
+          "past_months": "3-5",
+          "series": 1,
+          "months": 1,
+          "taken": 142.0,
+          "own_percent": 1711.2936880542516,
+          "hold_percent": 1711.2936880542516
+        },
+        {
+          "past_months": "6-11",
+          "series": 1,
+          "months": 6,
+          "taken": 8795.0,
+          "own_percent": 51.90637412545465,
+          "hold_percent": 53.495857698094724
+        },
+        {
+          "past_months": "12-23",
+          "series": 1,
+          "months": 12,
+          "taken": 15139.0,
+          "own_percent": 33.86989362730754,
+          "hold_percent": 43.13090699724631
+        },
+        {
+          "past_months": "24-47",
+          "series": 1,
+          "months": 24,
+          "taken": 43762.0,
+          "own_percent": 14.817561813234125,
+          "hold_percent": 15.869116646480903
+        },
+        {
+          "past_months": "48+",
+          "series": 1,
+          "months": 96,
+          "taken": 111013.00122,
+          "own_percent": 12.92914042350327,
+          "hold_percent": 12.05539423112589
+        }
+      ],
+      "year_2025": {
+        "taken": 3097.99999,
+        "delivered": 652.99999,
+        "series": 1.0
+      }
+    },
+    "flow-battery plant": {
+      "series": 12,
+      "months": 332,
+      "reference_for_other": "lithium-ion plant",
+      "port_ratio": {
+        "n": 12,
+        "q25": 0.786907629435732,
+        "median": 0.8786251790968465,
+        "q75": 0.9045540581284309,
+        "mean": 0.7820085738438712
+      },
+      "alpha": {
+        "n": 12,
+        "q25": 1.089899154739288,
+        "median": 1.1018444352789336,
+        "q75": 1.1169124339544778,
+        "mean": 1.2589305027392144
+      },
+      "predictors": {
+        "hold": {
+          "series": 8,
+          "months": 188,
+          "wape_percent": {
+            "n": 8,
+            "q25": 2.667607137998595,
+            "median": 3.8846206934689826,
+            "q75": 16.685427083131668,
+            "mean": 8.894655380132274
+          },
+          "pooled_percent": 5.131230003455808
+        },
+        "own": {
+          "series": 8,
+          "months": 188,
+          "wape_percent": {
+            "n": 8,
+            "q25": 3.701931102454264,
+            "median": 4.776756373098369,
+            "q75": 11.920762260139586,
+            "mean": 7.207802867049026
+          },
+          "pooled_percent": 5.680794326968872
+        },
+        "kin": {
+          "series": 6,
+          "months": 68,
+          "wape_percent": {
+            "n": 6,
+            "q25": 4.837331801136362,
+            "median": 9.37877735342118,
+            "q75": 22.45838005757122,
+            "mean": 20.240480934220532
+          },
+          "pooled_percent": 16.618568578420522
+        },
+        "other": {
+          "series": 8,
+          "months": 188,
+          "wape_percent": {
+            "n": 8,
+            "q25": 3.476284485120452,
+            "median": 4.943492457388012,
+            "q75": 41.557255637271034,
+            "mean": 20.936787486545096
+          },
+          "pooled_percent": 9.248775234419307
+        },
+        "hind": {
+          "series": 8,
+          "months": 188,
+          "wape_percent": {
+            "n": 8,
+            "q25": 3.1456112937029097,
+            "median": 3.8725140481675027,
+            "q75": 8.676165526422363,
+            "mean": 5.899368104397031
+          },
+          "pooled_percent": 4.764643514563753
+        }
+      },
+      "pairs": {
+        "own_minus_hold": {
+          "n": 8,
+          "mean": -1.686852513083249,
+          "lo": -4.877915764937723,
+          "hi": 0.8354512505971132,
+          "first_better": 5,
+          "second_better": 3,
+          "months": 188,
+          "taken": 146578.731,
+          "pooled_first_percent": 5.680794326968872,
+          "pooled_second_percent": 5.131230003455808
+        },
+        "kin_minus_hold": {
+          "n": 6,
+          "mean": 13.204861050487821,
+          "lo": -0.07412069534945583,
+          "hi": 35.49305045571828,
+          "first_better": 3,
+          "second_better": 3,
+          "months": 68,
+          "taken": 128853.0,
+          "pooled_first_percent": 16.618568578420522,
+          "pooled_second_percent": 3.959799130641566
+        },
+        "other_minus_hold": {
+          "n": 8,
+          "mean": 12.042132106412824,
+          "lo": 2.7462345576536906,
+          "hi": 22.772683450220015,
+          "first_better": 1,
+          "second_better": 7,
+          "months": 188,
+          "taken": 146578.731,
+          "pooled_first_percent": 9.248775234419307,
+          "pooled_second_percent": 5.131230003455808
+        },
+        "own_minus_kin": {
+          "n": 6,
+          "mean": -13.55003739086852,
+          "lo": -35.98579868203188,
+          "hi": -0.9554679847469024,
+          "first_better": 4,
+          "second_better": 2,
+          "months": 68,
+          "taken": 128853.0,
+          "pooled_first_percent": 4.602316838478307,
+          "pooled_second_percent": 16.618568578420522
+        }
+      },
+      "curve": [
+        {
+          "past_months": "3-5",
+          "series": 9,
+          "months": 27,
+          "taken": 84576.839,
+          "own_percent": 1.702470246308707,
+          "kin_percent": 36.67834840372685,
+          "hold_percent": 2.3355697360074474
+        },
+        {
+          "past_months": "6-11",
+          "series": 9,
+          "months": 54,
+          "taken": 107080.386,
+          "own_percent": 2.45736913523867,
+          "kin_percent": 31.001371369365266,
+          "hold_percent": 3.0006953025812093
+        },
+        {
+          "past_months": "12-23",
+          "series": 5,
+          "months": 36,
+          "taken": 118293.0,
+          "own_percent": 3.981030195745757,
+          "kin_percent": 13.88241050903463,
+          "hold_percent": 3.0111097500939223
+        },
+        {
+          "past_months": "24-47",
+          "series": 1,
+          "months": 10,
+          "taken": 5646.0,
+          "own_percent": 2.2641502360435393,
+          "kin_percent": 65.94271481839247,
+          "hold_percent": 2.7765471862844118
+        },
+        {
+          "past_months": "48+",
+          "series": 1,
+          "months": 22,
+          "taken": 4914.0,
+          "own_percent": 22.244797397311913,
+          "kin_percent": 25.813565898523134,
+          "hold_percent": 28.156777838611237
+        }
+      ],
+      "curve_own_hold": [
+        {
+          "past_months": "3-5",
+          "series": 12,
+          "months": 36,
+          "taken": 85849.33,
+          "own_percent": 1.8788603716393726,
+          "hold_percent": 2.4768273405400656
+        },
+        {
+          "past_months": "6-11",
+          "series": 12,
+          "months": 72,
+          "taken": 109259.7,
+          "own_percent": 3.0144024242752305,
+          "hold_percent": 3.5845950249670215
+        },
+        {
+          "past_months": "12-23",
+          "series": 8,
+          "months": 72,
+          "taken": 122622.678,
+          "own_percent": 4.6345800986857455,
+          "hold_percent": 3.6495205263263903
+        },
+        {
+          "past_months": "24-47",
+          "series": 4,
+          "months": 61,
+          "taken": 11140.882,
+          "own_percent": 4.539445052674684,
+          "hold_percent": 6.276453905437222
+        },
+        {
+          "past_months": "48+",
+          "series": 1,
+          "months": 55,
+          "taken": 12815.170999999998,
+          "own_percent": 16.683786641271784,
+          "hold_percent": 18.313448153181195
+        }
+      ],
+      "year_2025": {
+        "taken": 238671.0,
+        "delivered": 209748.0,
+        "series": 10.0
+      }
+    },
+    "flywheel plant": {
+      "series": 4,
+      "months": 516,
+      "reference_for_other": "lithium-ion plant",
+      "port_ratio": {
+        "n": 3,
+        "q25": 0.4287289502662017,
+        "median": 0.6706066894597391,
+        "q75": 0.6768228423619738,
+        "mean": 0.5134989652655373
+      },
+      "alpha": {
+        "n": 3,
+        "q25": 1.2750065582679317,
+        "median": 1.3614236814814042,
+        "q75": 2.18114483442339,
+        "mean": 1.8502930346337465
+      },
+      "predictors": {
+        "hold": {
+          "series": 3,
+          "months": 468,
+          "wape_percent": {
+            "n": 3,
+            "q25": 1.9258002695815994,
+            "median": 2.538472972377993,
+            "q75": 12.91464098200662,
+            "mean": 9.047469843599481
+          },
+          "pooled_percent": 2.104798673980774
+        },
+        "own": {
+          "series": 3,
+          "months": 372,
+          "wape_percent": {
+            "n": 3,
+            "q25": 2.035794396581898,
+            "median": 2.1170959643548355,
+            "q75": 15.868214267525174,
+            "mean": 11.230307121286437
+          },
+          "pooled_percent": 2.138425225896872
+        },
+        "kin": {
+          "series": 0,
+          "months": 96,
+          "wape_percent": {
+            "n": 0
+          },
+          "pooled_percent": null
+        },
+        "other": {
+          "series": 3,
+          "months": 420,
+          "wape_percent": {
+            "n": 3,
+            "q25": 21.19707308127308,
+            "median": 23.00065752186871,
+            "q75": 49.70010886458243,
+            "mean": 39.59790212328077
+          },
+          "pooled_percent": 21.104715306984378
+        },
+        "hind": {
+          "series": 3,
+          "months": 372,
+          "wape_percent": {
+            "n": 3,
+            "q25": 2.0267384414225624,
+            "median": 2.253693676616138,
+            "q75": 13.287543856958584,
+            "mean": 9.458290306715385
+          },
+          "pooled_percent": 2.085943947606394
+        }
+      },
+      "pairs": {
+        "own_minus_hold": {
+          "n": 3,
+          "mean": 2.1828372776869545,
+          "lo": -0.5839801435690324,
+          "hi": 6.328523579060266,
+          "first_better": 1,
+          "second_better": 2,
+          "months": 372,
+          "taken": 764174.0,
+          "pooled_first_percent": 2.138425225896872,
+          "pooled_second_percent": 2.104798673980774
+        },
+        "kin_minus_hold": {
+          "n": 0,
+          "mean": null,
+          "months": 96,
+          "taken": 0.0,
+          "pooled_first_percent": null,
+          "pooled_second_percent": null
+        },
+        "other_minus_hold": {
+          "n": 3,
+          "mean": 30.396570952383513,
+          "lo": 16.695586105471076,
+          "hi": 53.1087512156609,
+          "first_better": 0,
+          "second_better": 3,
+          "months": 420,
+          "taken": 625944.0,
+          "pooled_first_percent": 21.104715306984378,
+          "pooled_second_percent": 2.3910607550178975
+        },
+        "own_minus_kin": {
+          "n": 0,
+          "mean": null,
+          "months": 0,
+          "taken": 0.0,
+          "pooled_first_percent": null,
+          "pooled_second_percent": null
+        }
+      },
+      "curve": [],
+      "curve_own_hold": [
+        {
+          "past_months": "3-5",
+          "series": 3,
+          "months": 9,
+          "taken": 17207.873999999996,
+          "own_percent": 1.3881853254321098e-05,
+          "hold_percent": 1.2304918263210732e-05
+        },
+        {
+          "past_months": "6-11",
+          "series": 3,
+          "months": 18,
+          "taken": 36108.606999999996,
+          "own_percent": 1.0344400869798093e-05,
+          "hold_percent": 7.479163734976638e-06
+        },
+        {
+          "past_months": "12-23",
+          "series": 3,
+          "months": 36,
+          "taken": 73142.0,
+          "own_percent": 0.5751723344401832,
+          "hold_percent": 0.43865054854804136
+        },
+        {
+          "past_months": "24-47",
+          "series": 3,
+          "months": 72,
+          "taken": 153717.0,
+          "own_percent": 1.8933169528122653,
+          "hold_percent": 3.187124176926748
+        },
+        {
+          "past_months": "48+",
+          "series": 3,
+          "months": 264,
+          "taken": 537315.0,
+          "own_percent": 2.4213444658225614,
+          "hold_percent": 2.021967516938917
+        }
+      ],
+      "year_2025": {
+        "taken": 43341.0,
+        "delivered": 25941.0,
+        "series": 4.0
+      }
+    },
+    "home lithium-ion (ACT)": {
+      "series": 100,
+      "months": 1199,
+      "reference_for_other": "lithium-ion plant",
+      "port_ratio": {
+        "n": 100,
+        "q25": 0.8487413892598101,
+        "median": 0.8937846055190412,
+        "q75": 0.9138877513038275,
+        "mean": 0.8808241028137723
+      },
+      "alpha": {
+        "n": 100,
+        "q25": 1.02077624574199,
+        "median": 1.0513670357211469,
+        "q75": 1.098368975496426,
+        "mean": 1.064828811042064
+      },
+      "predictors": {
+        "hold": {
+          "series": 100,
+          "months": 599,
+          "wape_percent": {
+            "n": 100,
+            "q25": 0.6549790600586645,
+            "median": 1.136824637636383,
+            "q75": 2.343233640903657,
+            "mean": 2.49116460513451
+          },
+          "pooled_percent": 2.5488022373997725
+        },
+        "own": {
+          "series": 100,
+          "months": 599,
+          "wape_percent": {
+            "n": 100,
+            "q25": 0.5437960411223078,
+            "median": 0.8796607597404074,
+            "q75": 2.2049898909207744,
+            "mean": 2.2431087028287116
+          },
+          "pooled_percent": 2.28731802554047
+        },
+        "kin": {
+          "series": 100,
+          "months": 599,
+          "wape_percent": {
+            "n": 100,
+            "q25": 1.8598616053280865,
+            "median": 3.211218012321139,
+            "q75": 7.948984018421382,
+            "mean": 5.602355519698583
+          },
+          "pooled_percent": 5.92569472217542
+        },
+        "other": {
+          "series": 100,
+          "months": 599,
+          "wape_percent": {
+            "n": 100,
+            "q25": 4.9043769794693866,
+            "median": 8.634233657401804,
+            "q75": 10.825946912686103,
+            "mean": 8.81372117373423
+          },
+          "pooled_percent": 8.664996562104221
+        },
+        "hind": {
+          "series": 100,
+          "months": 599,
+          "wape_percent": {
+            "n": 100,
+            "q25": 0.432890786521714,
+            "median": 0.6785841186282684,
+            "q75": 1.6161832959010547,
+            "mean": 1.785211272792537
+          },
+          "pooled_percent": 1.8103452184396587
+        }
+      },
+      "pairs": {
+        "own_minus_hold": {
+          "n": 100,
+          "mean": -0.2480559023057988,
+          "lo": -0.4316664393583963,
+          "hi": -0.09212200458878482,
+          "first_better": 62,
+          "second_better": 38,
+          "months": 599,
+          "taken": 119211.65835250754,
+          "pooled_first_percent": 2.28731802554047,
+          "pooled_second_percent": 2.5488022373997725
+        },
+        "kin_minus_hold": {
+          "n": 100,
+          "mean": 3.1111909145640753,
+          "lo": 2.393664647733938,
+          "hi": 3.8883846273877327,
+          "first_better": 7,
+          "second_better": 93,
+          "months": 599,
+          "taken": 119211.65835250754,
+          "pooled_first_percent": 5.92569472217542,
+          "pooled_second_percent": 2.5488022373997725
+        },
+        "other_minus_hold": {
+          "n": 100,
+          "mean": 6.32255656859972,
+          "lo": 5.289316839067727,
+          "hi": 7.408383375350984,
+          "first_better": 11,
+          "second_better": 89,
+          "months": 599,
+          "taken": 119211.65835250754,
+          "pooled_first_percent": 8.664996562104221,
+          "pooled_second_percent": 2.5488022373997725
+        },
+        "own_minus_kin": {
+          "n": 100,
+          "mean": -3.359246816869873,
+          "lo": -4.196510402960281,
+          "hi": -2.6264515808602167,
+          "first_better": 96,
+          "second_better": 4,
+          "months": 599,
+          "taken": 119211.65835250754,
+          "pooled_first_percent": 2.28731802554047,
+          "pooled_second_percent": 5.92569472217542
+        }
+      },
+      "curve": [
+        {
+          "past_months": "6-11",
+          "series": 100,
+          "months": 599,
+          "taken": 119211.65835250751,
+          "own_percent": 2.2873180255404706,
+          "kin_percent": 5.925694722175421,
+          "hold_percent": 2.548802237399773
+        }
+      ],
+      "curve_own_hold": [
+        {
+          "past_months": "3-5",
+          "series": 100,
+          "months": 300,
+          "taken": 57660.49309190062,
+          "own_percent": 3.065311404088534,
+          "hold_percent": 3.3639490779025265
+        },
+        {
+          "past_months": "6-11",
+          "series": 100,
+          "months": 599,
+          "taken": 119211.65835250751,
+          "own_percent": 2.2873180255404706,
+          "hold_percent": 2.548802237399773
+        }
+      ],
+      "year_2025": {
+        "taken": 0.0,
+        "delivered": 0.0,
+        "series": 0.0
+      }
+    },
+    "lithium-ion plant": {
+      "series": 973,
+      "months": 37151,
+      "reference_for_other": "pumped storage",
+      "port_ratio": {
+        "n": 899,
+        "q25": 0.7953189196470667,
+        "median": 0.8501960784313726,
+        "q75": 0.8879558952828353,
+        "mean": 0.8518811382205828
+      },
+      "alpha": {
+        "n": 893,
+        "q25": 1.0677595311108223,
+        "median": 1.1136499967889653,
+        "q75": 1.163953096215795,
+        "mean": 1.1496482888877284
+      },
+      "predictors": {
+        "hold": {
+          "series": 734,
+          "months": 25856,
+          "wape_percent": {
+            "n": 734,
+            "q25": 2.058055067032596,
+            "median": 3.900037472039564,
+            "q75": 9.74150161623242,
+            "mean": 12.59134919900332
+          },
+          "pooled_percent": 3.8259522632490626
+        },
+        "own": {
+          "series": 729,
+          "months": 23450,
+          "wape_percent": {
+            "n": 729,
+            "q25": 1.750142649953735,
+            "median": 3.5748895301539103,
+            "q75": 8.779536934585026,
+            "mean": 8.597852991345121
+          },
+          "pooled_percent": 3.4871605000453285
+        },
+        "kin": {
+          "series": 734,
+          "months": 25828,
+          "wape_percent": {
+            "n": 734,
+            "q25": 3.455204905460442,
+            "median": 6.658658879588482,
+            "q75": 13.876981000800054,
+            "mean": 26.39192442116359
+          },
+          "pooled_percent": 5.5378400996624855
+        },
+        "other": {
+          "series": 734,
+          "months": 25856,
+          "wape_percent": {
+            "n": 734,
+            "q25": 6.546650375522652,
+            "median": 11.09718420240514,
+            "q75": 17.809080646234055,
+            "mean": 47.94317755172
+          },
+          "pooled_percent": 8.395968696985362
+        },
+        "hind": {
+          "series": 731,
+          "months": 24358,
+          "wape_percent": {
+            "n": 731,
+            "q25": 1.5207516973281985,
+            "median": 2.9753427513446473,
+            "q75": 7.4779579952380715,
+            "mean": 9.736267523447228
+          },
+          "pooled_percent": 3.219404949923548
+        }
+      },
+      "pairs": {
+        "own_minus_hold": {
+          "n": 729,
+          "mean": -1.6186482389747103,
+          "lo": -2.438352971274487,
+          "hi": -0.9009295090581544,
+          "first_better": 440,
+          "second_better": 289,
+          "months": 23450,
+          "taken": 54389192.161,
+          "pooled_first_percent": 3.4871605000453285,
+          "pooled_second_percent": 3.8107027602283408
+        },
+        "kin_minus_hold": {
+          "n": 734,
+          "mean": 13.80168532555745,
+          "lo": 2.9080213357454996,
+          "hi": 33.96266095020266,
+          "first_better": 199,
+          "second_better": 535,
+          "months": 25828,
+          "taken": 54413567.514,
+          "pooled_first_percent": 5.5378400996624855,
+          "pooled_second_percent": 3.82473819447388
+        },
+        "other_minus_hold": {
+          "n": 734,
+          "mean": 35.35182835271668,
+          "lo": 6.777259964055054,
+          "hi": 86.48067973895121,
+          "first_better": 144,
+          "second_better": 590,
+          "months": 25856,
+          "taken": 54419540.514,
+          "pooled_first_percent": 8.395968696985362,
+          "pooled_second_percent": 3.8259522632490626
+        },
+        "own_minus_kin": {
+          "n": 729,
+          "mean": -8.879976747504067,
+          "lo": -17.73963153508563,
+          "hi": -4.030309968434543,
+          "first_better": 573,
+          "second_better": 156,
+          "months": 23442,
+          "taken": 54383310.161,
+          "pooled_first_percent": 3.4860230032366353,
+          "pooled_second_percent": 5.504425387883944
+        }
+      },
+      "curve": [
+        {
+          "past_months": "3-5",
+          "series": 676,
+          "months": 1942,
+          "taken": 9988153.179,
+          "own_percent": 3.7725316105797315,
+          "kin_percent": 4.554508046881021,
+          "hold_percent": 5.035125205118582
+        },
+        {
+          "past_months": "6-11",
+          "series": 742,
+          "months": 4105,
+          "taken": 18345184.457000002,
+          "own_percent": 3.3005202319839992,
+          "kin_percent": 4.617652766592515,
+          "hold_percent": 3.8896678898822334
+        },
+        {
+          "past_months": "12-23",
+          "series": 711,
+          "months": 7768,
+          "taken": 27556783.789000005,
+          "own_percent": 2.9806440060954964,
+          "kin_percent": 4.801947229259334,
+          "hold_percent": 3.237080115103184
+        },
+        {
+          "past_months": "24-47",
+          "series": 475,
+          "months": 8717,
+          "taken": 21861859.762000002,
+          "own_percent": 3.6990297622691743,
+          "kin_percent": 5.689330541437065,
+          "hold_percent": 4.001460169746301
+        },
+        {
+          "past_months": "48+",
+          "series": 252,
+          "months": 6957,
+          "taken": 4964666.609999999,
+          "own_percent": 5.353196892158147,
+          "kin_percent": 8.58935926171432,
+          "hold_percent": 6.14205443184571
+        }
+      ],
+      "curve_own_hold": [
+        {
+          "past_months": "3-5",
+          "series": 698,
+          "months": 2004,
+          "taken": 10045654.940000001,
+          "own_percent": 3.7545351662156783,
+          "hold_percent": 5.0120249958996546
+        },
+        {
+          "past_months": "6-11",
+          "series": 762,
+          "months": 4232,
+          "taken": 18465781.706,
+          "own_percent": 3.2880968255939678,
+          "hold_percent": 3.873977233244883
+        },
+        {
+          "past_months": "12-23",
+          "series": 711,
+          "months": 7776,
+          "taken": 27562665.789000005,
+          "own_percent": 2.9829964698327873,
+          "hold_percent": 3.2394700769958638
+        },
+        {
+          "past_months": "24-47",
+          "series": 475,
+          "months": 8717,
+          "taken": 21861859.762000002,
+          "own_percent": 3.6990297622691743,
+          "hold_percent": 4.001460169746301
+        },
+        {
+          "past_months": "48+",
+          "series": 252,
+          "months": 6957,
+          "taken": 4964666.609999999,
+          "own_percent": 5.353196892158147,
+          "hold_percent": 6.14205443184571
+        }
+      ],
+      "year_2025": {
+        "taken": 30063957.0,
+        "delivered": 25917491.0,
+        "series": 896.0
+      }
+    },
+    "mixed-chemistry plant": {
+      "series": 16,
+      "months": 859,
+      "reference_for_other": "lithium-ion plant",
+      "port_ratio": {
+        "n": 15,
+        "q25": 0.8440061546430695,
+        "median": 0.8750801224983975,
+        "q75": 0.8826103142075878,
+        "mean": 0.840951037407996
+      },
+      "alpha": {
+        "n": 15,
+        "q25": 1.1153903526416324,
+        "median": 1.1203064130363793,
+        "q75": 1.1248718276430756,
+        "mean": 1.4172239231242285
+      },
+      "predictors": {
+        "hold": {
+          "series": 15,
+          "months": 667,
+          "wape_percent": {
+            "n": 15,
+            "q25": 1.5289079015774973,
+            "median": 2.5844051895715885,
+            "q75": 17.27016270044198,
+            "mean": 25.2463959130051
+          },
+          "pooled_percent": 7.4012200132564265
+        },
+        "own": {
+          "series": 15,
+          "months": 615,
+          "wape_percent": {
+            "n": 15,
+            "q25": 1.4123056451030203,
+            "median": 2.282700762358612,
+            "q75": 24.975935813757992,
+            "mean": 64.02538434208496
+          },
+          "pooled_percent": 57.2666108751462
+        },
+        "kin": {
+          "series": 15,
+          "months": 590,
+          "wape_percent": {
+            "n": 15,
+            "q25": 1.705357464944639,
+            "median": 2.8000916242852516,
+            "q75": 31.90376595250304,
+            "mean": 39.145277852082586
+          },
+          "pooled_percent": 9.884350861077484
+        },
+        "other": {
+          "series": 15,
+          "months": 667,
+          "wape_percent": {
+            "n": 15,
+            "q25": 1.437944688107929,
+            "median": 2.9377017295542025,
+            "q75": 19.608337741058797,
+            "mean": 30.55735139107378
+          },
+          "pooled_percent": 9.592048942009246
+        },
+        "hind": {
+          "series": 15,
+          "months": 641,
+          "wape_percent": {
+            "n": 15,
+            "q25": 1.2401598664930127,
+            "median": 1.9700163382266989,
+            "q75": 22.097741081414373,
+            "mean": 35.54422532079163
+          },
+          "pooled_percent": 23.743781487341565
+        }
+      },
+      "pairs": {
+        "own_minus_hold": {
+          "n": 15,
+          "mean": 38.856378326414365,
+          "lo": -7.073375857046291,
+          "hi": 120.78249367483471,
+          "first_better": 11,
+          "second_better": 4,
+          "months": 615,
+          "taken": 211875.106,
+          "pooled_first_percent": 57.2666108751462,
+          "pooled_second_percent": 7.364320520882006
+        },
+        "kin_minus_hold": {
+          "n": 15,
+          "mean": 13.626670583575695,
+          "lo": -1.7736570786403218,
+          "hi": 37.216249197857664,
+          "first_better": 6,
+          "second_better": 9,
+          "months": 590,
+          "taken": 205391.482,
+          "pooled_first_percent": 9.884350861077484,
+          "pooled_second_percent": 5.66670376413572
+        },
+        "other_minus_hold": {
+          "n": 15,
+          "mean": 5.310955478068683,
+          "lo": 0.1274348595560081,
+          "hi": 13.071684461226722,
+          "first_better": 8,
+          "second_better": 7,
+          "months": 667,
+          "taken": 211965.877,
+          "pooled_first_percent": 9.592048942009246,
+          "pooled_second_percent": 7.4012200132564265
+        },
+        "own_minus_kin": {
+          "n": 15,
+          "mean": 17.857227112150806,
+          "lo": -25.30872001788049,
+          "hi": 84.14834859531123,
+          "first_better": 9,
+          "second_better": 6,
+          "months": 541,
+          "taken": 205387.711,
+          "pooled_first_percent": 35.10368053448754,
+          "pooled_second_percent": 9.566587001288664
+        }
+      },
+      "curve": [
+        {
+          "past_months": "3-5",
+          "series": 4,
+          "months": 10,
+          "taken": 86716.86,
+          "own_percent": 7.336548316454103,
+          "kin_percent": 6.060066190678136,
+          "hold_percent": 8.062941717953608
+        },
+        {
+          "past_months": "6-11",
+          "series": 11,
+          "months": 57,
+          "taken": 217646.06900000002,
+          "own_percent": 1.8455897385056381,
+          "kin_percent": 3.521247290489077,
+          "hold_percent": 2.0631313900837775
+        },
+        {
+          "past_months": "12-23",
+          "series": 11,
+          "months": 122,
+          "taken": 165698.515,
+          "own_percent": 2.1087856195695687,
+          "kin_percent": 3.668049768610747,
+          "hold_percent": 2.2666803173344703
+        },
+        {
+          "past_months": "24-47",
+          "series": 6,
+          "months": 82,
+          "taken": 20926.196,
+          "own_percent": 57.89478119057531,
+          "kin_percent": 18.31041204211281,
+          "hold_percent": 5.791309639210078
+        },
+        {
+          "past_months": "48+",
+          "series": 5,
+          "months": 337,
+          "taken": 18763.0,
+          "own_percent": 301.0672285064503,
+          "kin_percent": 51.905438119603765,
+          "hold_percent": 35.459528913391466
+        }
+      ],
+      "curve_own_hold": [
+        {
+          "past_months": "3-5",
+          "series": 6,
+          "months": 16,
+          "taken": 100901.595,
+          "own_percent": 7.7348575567305335,
+          "hold_percent": 16.64343748128008
+        },
+        {
+          "past_months": "6-11",
+          "series": 13,
+          "months": 69,
+          "taken": 248555.033,
+          "own_percent": 2.7626279519786165,
+          "hold_percent": 10.399374760929662
+        },
+        {
+          "past_months": "12-23",
+          "series": 14,
+          "months": 157,
+          "taken": 168617.515,
+          "own_percent": 20.317884366666476,
+          "hold_percent": 4.072456854262621
+        },
+        {
+          "past_months": "24-47",
+          "series": 6,
+          "months": 121,
+          "taken": 24494.591,
+          "own_percent": 124.86404320860777,
+          "hold_percent": 8.50397931802192
+        },
+        {
+          "past_months": "48+",
+          "series": 5,
+          "months": 337,
+          "taken": 18763.0,
+          "own_percent": 301.0672285064503,
+          "hold_percent": 35.459528913391466
+        }
+      ],
+      "year_2025": {
+        "taken": 270063.0,
+        "delivered": 234757.0,
+        "series": 15.0
+      }
+    },
+    "nickel-based plant": {
+      "series": 8,
+      "months": 418,
+      "reference_for_other": "lithium-ion plant",
+      "port_ratio": {
+        "n": 7,
+        "q25": 0.76087960982288,
+        "median": 0.8919226393629124,
+        "q75": 0.9066336006527317,
+        "mean": 0.7557072238057981
+      },
+      "alpha": {
+        "n": 7,
+        "q25": 1.0601307791244277,
+        "median": 1.0996500020491906,
+        "q75": 1.10295971185701,
+        "mean": 1.6332221081399705
+      },
+      "predictors": {
+        "hold": {
+          "series": 7,
+          "months": 322,
+          "wape_percent": {
+            "n": 7,
+            "q25": 3.5197807875873908,
+            "median": 7.1760553659699635,
+            "q75": 15.682699044736054,
+            "mean": 16.517309863338944
+          },
+          "pooled_percent": 50.294240589167366
+        },
+        "own": {
+          "series": 7,
+          "months": 298,
+          "wape_percent": {
+            "n": 7,
+            "q25": 2.747235610184893,
+            "median": 5.147738413282169,
+            "q75": 8.833350525970898,
+            "mean": 8.418463294043613
+          },
+          "pooled_percent": 21.680110066254453
+        },
+        "kin": {
+          "series": 7,
+          "months": 238,
+          "wape_percent": {
+            "n": 7,
+            "q25": 6.6461947883739185,
+            "median": 7.270371014981725,
+            "q75": 24.981533650515594,
+            "mean": 23.539737537873094
+          },
+          "pooled_percent": 58.44690726115128
+        },
+        "other": {
+          "series": 7,
+          "months": 322,
+          "wape_percent": {
+            "n": 7,
+            "q25": 6.214499899756999,
+            "median": 8.510657339452464,
+            "q75": 21.137537119762985,
+            "mean": 21.19690181666365
+          },
+          "pooled_percent": 61.45622917492424
+        },
+        "hind": {
+          "series": 7,
+          "months": 322,
+          "wape_percent": {
+            "n": 7,
+            "q25": 2.645845236124866,
+            "median": 4.844071809062783,
+            "q75": 7.936574907024443,
+            "mean": 9.176885346756475
+          },
+          "pooled_percent": 26.994243018890785
+        }
+      },
+      "pairs": {
+        "own_minus_hold": {
+          "n": 7,
+          "mean": -7.931580209740335,
+          "lo": -18.95084305025238,
+          "hi": -0.6274344965993791,
+          "first_better": 7,
+          "second_better": 0,
+          "months": 298,
+          "taken": 49226.067,
+          "pooled_first_percent": 21.680110066254453,
+          "pooled_second_percent": 50.46110035896879
+        },
+        "kin_minus_hold": {
+          "n": 7,
+          "mean": 7.078887025923849,
+          "lo": 1.0799800028991073,
+          "hi": 13.689378733359344,
+          "first_better": 3,
+          "second_better": 4,
+          "months": 238,
+          "taken": 31375.225,
+          "pooled_first_percent": 58.44690726115128,
+          "pooled_second_percent": 42.48080566018411
+        },
+        "other_minus_hold": {
+          "n": 7,
+          "mean": 4.679591953324711,
+          "lo": 1.1976642966927573,
+          "hi": 8.641805089282808,
+          "first_better": 1,
+          "second_better": 6,
+          "months": 322,
+          "taken": 49443.067,
+          "pooled_first_percent": 61.45622917492424,
+          "pooled_second_percent": 50.294240589167366
+        },
+        "own_minus_kin": {
+          "n": 7,
+          "mean": -13.172681809147337,
+          "lo": -27.962683478424164,
+          "hi": -1.0990197387665304,
+          "first_better": 4,
+          "second_better": 3,
+          "months": 214,
+          "taken": 31158.225,
+          "pooled_first_percent": 24.14725282576121,
+          "pooled_second_percent": 58.65599053371876
+        }
+      },
+      "curve": [
+        {
+          "past_months": "3-5",
+          "series": 1,
+          "months": 3,
+          "taken": 153.0,
+          "own_percent": 34.40523920614949,
+          "kin_percent": 30.633508305633537,
+          "hold_percent": 58.714433141677716
+        },
+        {
+          "past_months": "6-11",
+          "series": 2,
+          "months": 12,
+          "taken": 784.521,
+          "own_percent": 5.144578043931769,
+          "kin_percent": 15.433808865133248,
+          "hold_percent": 20.327213463561964
+        },
+        {
+          "past_months": "12-23",
+          "series": 3,
+          "months": 30,
+          "taken": 1515.932,
+          "own_percent": 5.012014907348988,
+          "kin_percent": 19.30870516260454,
+          "hold_percent": 9.192286188752401
+        },
+        {
+          "past_months": "24-47",
+          "series": 5,
+          "months": 93,
+          "taken": 7208.293,
+          "own_percent": 4.1087522667751974,
+          "kin_percent": 7.217058395844687,
+          "hold_percent": 4.897426777262826
+        },
+        {
+          "past_months": "48+",
+          "series": 4,
+          "months": 91,
+          "taken": 22434.0,
+          "own_percent": 31.878870138677737,
+          "kin_percent": 77.84270282150145,
+          "hold_percent": 57.096722288771765
+        }
+      ],
+      "curve_own_hold": [
+        {
+          "past_months": "3-5",
+          "series": 5,
+          "months": 15,
+          "taken": 1068.6209999999999,
+          "own_percent": 7.8651382348436485,
+          "hold_percent": 25.75138985615674
+        },
+        {
+          "past_months": "6-11",
+          "series": 5,
+          "months": 30,
+          "taken": 2759.12,
+          "own_percent": 3.4856741709728376,
+          "hold_percent": 21.351982707439916
+        },
+        {
+          "past_months": "12-23",
+          "series": 5,
+          "months": 60,
+          "taken": 5479.226,
+          "own_percent": 12.023476366942443,
+          "hold_percent": 38.403897386411415
+        },
+        {
+          "past_months": "24-47",
+          "series": 6,
+          "months": 118,
+          "taken": 13449.841,
+          "own_percent": 9.548652144232946,
+          "hold_percent": 32.3401597295506
+        },
+        {
+          "past_months": "48+",
+          "series": 4,
+          "months": 120,
+          "taken": 30297.0,
+          "own_percent": 28.81207226010619,
+          "hold_percent": 60.68613617936779
+        }
+      ],
+      "year_2025": {
+        "taken": 9631.0,
+        "delivered": 5223.0,
+        "series": 8.0
+      }
+    },
+    "pumped storage": {
+      "series": 41,
+      "months": 6068,
+      "reference_for_other": "lithium-ion plant",
+      "port_ratio": {
+        "n": 38,
+        "q25": 0.7137668930577459,
+        "median": 0.7906730017563378,
+        "q75": 1.1057007042071847,
+        "mean": 4.17795014942133
+      },
+      "alpha": {
+        "n": 38,
+        "q25": 1.0,
+        "median": 1.218928942507251,
+        "q75": 1.3085346191460714,
+        "mean": 1.2011370707932347
+      },
+      "predictors": {
+        "hold": {
+          "series": 38,
+          "months": 5576,
+          "wape_percent": {
+            "n": 38,
+            "q25": 3.7973304688044216,
+            "median": 20.303638848991504,
+            "q75": 100.4369162745727,
+            "mean": 355.34164535639184
+          },
+          "pooled_percent": 13.127349941581743
+        },
+        "own": {
+          "series": 38,
+          "months": 5283,
+          "wape_percent": {
+            "n": 38,
+            "q25": 3.692784906076525,
+            "median": 21.805041381484873,
+            "q75": 93.81920196121926,
+            "mean": 364.3284972676292
+          },
+          "pooled_percent": 12.125562208601904
+        },
+        "kin": {
+          "series": 38,
+          "months": 5576,
+          "wape_percent": {
+            "n": 38,
+            "q25": 13.72977976337503,
+            "median": 37.87777187976947,
+            "q75": 110.15851480508586,
+            "mean": 447.70693124556226
+          },
+          "pooled_percent": 19.898150569496995
+        },
+        "other": {
+          "series": 38,
+          "months": 4640,
+          "wape_percent": {
+            "n": 38,
+            "q25": 16.11516285711816,
+            "median": 36.32907252082798,
+            "q75": 125.9464407123355,
+            "mean": 413.20533390294486
+          },
+          "pooled_percent": 22.154668187282006
+        },
+        "hind": {
+          "series": 38,
+          "months": 5298,
+          "wape_percent": {
+            "n": 38,
+            "q25": 3.7224111113473843,
+            "median": 20.692683616888544,
+            "q75": 95.29451956133383,
+            "mean": 364.98582880983497
+          },
+          "pooled_percent": 12.275584831971635
+        }
+      },
+      "pairs": {
+        "own_minus_hold": {
+          "n": 38,
+          "mean": 9.178641105129435,
+          "lo": -7.276299264890578,
+          "hi": 30.93058351243816,
+          "first_better": 19,
+          "second_better": 19,
+          "months": 5283,
+          "taken": 326363062.0,
+          "pooled_first_percent": 12.125562208601904,
+          "pooled_second_percent": 12.613948737902758
+        },
+        "kin_minus_hold": {
+          "n": 38,
+          "mean": 92.36528588917027,
+          "lo": 10.607295298141976,
+          "hi": 213.65183919059663,
+          "first_better": 4,
+          "second_better": 34,
+          "months": 5576,
+          "taken": 326364076.0,
+          "pooled_first_percent": 19.898150569496995,
+          "pooled_second_percent": 13.127349941581743
+        },
+        "other_minus_hold": {
+          "n": 38,
+          "mean": 68.41906032220909,
+          "lo": 8.862717905228196,
+          "hi": 162.628694030592,
+          "first_better": 5,
+          "second_better": 33,
+          "months": 4640,
+          "taken": 272032304.0,
+          "pooled_first_percent": 22.154668187282006,
+          "pooled_second_percent": 13.100939290372807
+        },
+        "own_minus_kin": {
+          "n": 38,
+          "mean": -83.14861473319468,
+          "lo": -185.13470602312717,
+          "hi": -16.32460842990256,
+          "first_better": 38,
+          "second_better": 0,
+          "months": 5283,
+          "taken": 326363062.0,
+          "pooled_first_percent": 12.125562208601904,
+          "pooled_second_percent": 19.256930739125327
+        }
+      },
+      "curve": [
+        {
+          "past_months": "12-23",
+          "series": 37,
+          "months": 444,
+          "taken": 25202438.0,
+          "own_percent": 12.612083109683235,
+          "kin_percent": 21.81371589464351,
+          "hold_percent": 13.562813941974582
+        },
+        {
+          "past_months": "24-47",
+          "series": 38,
+          "months": 909,
+          "taken": 58374958.0,
+          "own_percent": 11.907379261042523,
+          "kin_percent": 20.979529063637518,
+          "hold_percent": 12.969551889196971
+        },
+        {
+          "past_months": "48+",
+          "series": 38,
+          "months": 3930,
+          "taken": 242785666.0,
+          "own_percent": 12.127518286004301,
+          "kin_percent": 18.57734439070582,
+          "hold_percent": 12.429950908733367
+        }
+      ],
+      "curve_own_hold": [
+        {
+          "past_months": "3-5",
+          "series": 34,
+          "months": 102,
+          "taken": 6488640.0,
+          "own_percent": 12.164097600431736,
+          "hold_percent": 15.766496135717304
+        },
+        {
+          "past_months": "6-11",
+          "series": 37,
+          "months": 215,
+          "taken": 14531958.0,
+          "own_percent": 10.833545442797643,
+          "hold_percent": 21.723611496747587
+        },
+        {
+          "past_months": "12-23",
+          "series": 37,
+          "months": 444,
+          "taken": 25202438.0,
+          "own_percent": 12.612083109683235,
+          "hold_percent": 13.562813941974582
+        },
+        {
+          "past_months": "24-47",
+          "series": 38,
+          "months": 909,
+          "taken": 58374958.0,
+          "own_percent": 11.907379261042523,
+          "hold_percent": 12.969551889196971
+        },
+        {
+          "past_months": "48+",
+          "series": 38,
+          "months": 3930,
+          "taken": 242785666.0,
+          "own_percent": 12.127518286004301,
+          "hold_percent": 12.429950908733367
+        }
+      ],
+      "year_2025": {
+        "taken": 29545586.0,
+        "delivered": 24183628.0,
+        "series": 39.0
+      }
+    },
+    "sodium-based plant": {
+      "series": 9,
+      "months": 609,
+      "reference_for_other": "lithium-ion plant",
+      "port_ratio": {
+        "n": 8,
+        "q25": 0.4428233216369829,
+        "median": 0.546898253870745,
+        "q75": 0.6530047972074806,
+        "mean": 0.5402797326097812
+      },
+      "alpha": {
+        "n": 8,
+        "q25": 1.3208650406495894,
+        "median": 1.352937211696993,
+        "q75": 1.6962458533718408,
+        "mean": 1.5587002983268592
+      },
+      "predictors": {
+        "hold": {
+          "series": 7,
+          "months": 501,
+          "wape_percent": {
+            "n": 7,
+            "q25": 11.717314393862537,
+            "median": 21.731817994528633,
+            "q75": 34.87441907521599,
+            "mean": 22.674854310797407
+          },
+          "pooled_percent": 33.27816849848794
+        },
+        "own": {
+          "series": 7,
+          "months": 346,
+          "wape_percent": {
+            "n": 7,
+            "q25": 12.381523543508557,
+            "median": 14.967459577523357,
+            "q75": 28.42236967474821,
+            "mean": 23.89820874159366
+          },
+          "pooled_percent": 25.0721100789187
+        },
+        "kin": {
+          "series": 7,
+          "months": 465,
+          "wape_percent": {
+            "n": 7,
+            "q25": 39.14516229630335,
+            "median": 48.11801708275667,
+            "q75": 178.5363351791289,
+            "mean": 430.4141895783683
+          },
+          "pooled_percent": 68.0873472185296
+        },
+        "other": {
+          "series": 7,
+          "months": 501,
+          "wape_percent": {
+            "n": 7,
+            "q25": 36.99502253393979,
+            "median": 42.91169403480282,
+            "q75": 53.40789847840189,
+            "mean": 43.93393355705338
+          },
+          "pooled_percent": 46.56372932895254
+        },
+        "hind": {
+          "series": 7,
+          "months": 385,
+          "wape_percent": {
+            "n": 7,
+            "q25": 9.669102930214706,
+            "median": 17.068582283158083,
+            "q75": 27.939650406639302,
+            "mean": 21.22495714805558
+          },
+          "pooled_percent": 22.1251045398734
+        }
+      },
+      "pairs": {
+        "own_minus_hold": {
+          "n": 7,
+          "mean": 1.8409611687776664,
+          "lo": -10.775789245074323,
+          "hi": 20.150074382641865,
+          "first_better": 4,
+          "second_better": 3,
+          "months": 346,
+          "taken": 47312.669,
+          "pooled_first_percent": 25.0721100789187,
+          "pooled_second_percent": 33.17465689104419
+        },
+        "kin_minus_hold": {
+          "n": 7,
+          "mean": 405.4202085515052,
+          "lo": 14.20426667783553,
+          "hi": 1115.0494387440006,
+          "first_better": 2,
+          "second_better": 5,
+          "months": 465,
+          "taken": 34654.0,
+          "pooled_first_percent": 68.0873472185296,
+          "pooled_second_percent": 36.30584989468574
+        },
+        "other_minus_hold": {
+          "n": 7,
+          "mean": 21.25907924625597,
+          "lo": 12.037962951674551,
+          "hi": 33.58086383771936,
+          "first_better": 0,
+          "second_better": 7,
+          "months": 501,
+          "taken": 47589.0,
+          "pooled_first_percent": 46.56372932895254,
+          "pooled_second_percent": 33.27816849848794
+        },
+        "own_minus_kin": {
+          "n": 7,
+          "mean": -288.429690364465,
+          "lo": -804.5364666898906,
+          "hi": -10.807548150056917,
+          "first_better": 6,
+          "second_better": 1,
+          "months": 310,
+          "taken": 34377.669,
+          "pooled_first_percent": 29.238308404434513,
+          "pooled_second_percent": 53.80104929989776
+        }
+      },
+      "curve": [
+        {
+          "past_months": "3-5",
+          "series": 2,
+          "months": 4,
+          "taken": 1430.0,
+          "own_percent": 23.618837568848452,
+          "kin_percent": 9.643811169116661,
+          "hold_percent": 33.67782392015002
+        },
+        {
+          "past_months": "6-11",
+          "series": 2,
+          "months": 12,
+          "taken": 6222.0,
+          "own_percent": 5.476004406356721,
+          "kin_percent": 9.80162775299172,
+          "hold_percent": 13.343164365365652
+        },
+        {
+          "past_months": "12-23",
+          "series": 1,
+          "months": 12,
+          "taken": 1967.0,
+          "own_percent": 19.53066799624055,
+          "kin_percent": 27.70276199888047,
+          "hold_percent": 18.191884908861557
+        },
+        {
+          "past_months": "24-47",
+          "series": 7,
+          "months": 165,
+          "taken": 24474.669,
+          "own_percent": 18.21268901437809,
+          "kin_percent": 43.33348742064779,
+          "hold_percent": 25.995839768272788
+        },
+        {
+          "past_months": "48+",
+          "series": 7,
+          "months": 133,
+          "taken": 7936.0,
+          "own_percent": 65.64749612803965,
+          "kin_percent": 92.55173520624376,
+          "hold_percent": 72.07997869571518
+        }
+      ],
+      "curve_own_hold": [
+        {
+          "past_months": "3-5",
+          "series": 5,
+          "months": 13,
+          "taken": 3789.867,
+          "own_percent": 8.912010335221714,
+          "hold_percent": 12.707483593363259
+        },
+        {
+          "past_months": "6-11",
+          "series": 5,
+          "months": 30,
+          "taken": 12236.79,
+          "own_percent": 2.784423101750099,
+          "hold_percent": 6.784612051580512
+        },
+        {
+          "past_months": "12-23",
+          "series": 4,
+          "months": 48,
+          "taken": 14902.0,
+          "own_percent": 14.729592054521676,
+          "hold_percent": 24.246092876112847
+        },
+        {
+          "past_months": "24-47",
+          "series": 7,
+          "months": 165,
+          "taken": 24474.669,
+          "own_percent": 18.21268901437809,
+          "hold_percent": 25.995839768272788
+        },
+        {
+          "past_months": "48+",
+          "series": 7,
+          "months": 133,
+          "taken": 7936.0,
+          "own_percent": 65.64749612803965,
+          "hold_percent": 72.07997869571518
+        }
+      ],
+      "year_2025": {
+        "taken": 6110.0,
+        "delivered": 4175.0,
+        "series": 2.0
+      }
+    }
+  }
+}

@@ -1,0 +1,2556 @@
+{
+  "protocol": "analysis/WORLD_SPEC.md section 25",
+  "seed": 20261211,
+  "draws": 2000,
+  "k_grid": [
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    3.0,
+    6.0,
+    12.0,
+    24.0,
+    48.0
+  ],
+  "w_grid": [
+    1.0,
+    0.9,
+    0.75,
+    0.5,
+    0.25,
+    0.1,
+    0.0
+  ],
+  "counts": {
+    "plant_series": 1064,
+    "act_series": 100
+  },
+  "families": {
+    "lithium-ion plant | most similar 20": {
+      "series": 973,
+      "fleet_model": "most similar 20",
+      "late_from": 12,
+      "segments": {
+        "first": {
+          "each_on_its_own_months": {
+            "own": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "kin": {
+              "pooled_percent": 7.9778566000319335,
+              "months": 927,
+              "series": 927
+            },
+            "p1": {
+              "pooled_percent": 7.9778566000319335,
+              "months": 927,
+              "series": 927
+            },
+            "p2": {
+              "pooled_percent": 7.9778566000319335,
+              "months": 927,
+              "series": 927
+            },
+            "hold": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "own_all": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "o12": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            }
+          },
+          "on_common_months": {
+            "own": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "kin": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "p1": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "p2": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            }
+          }
+        },
+        "early": {
+          "each_on_its_own_months": {
+            "own": {
+              "pooled_percent": 4.649897730227113,
+              "months": 10322,
+              "series": 973
+            },
+            "kin": {
+              "pooled_percent": 5.004349040940824,
+              "months": 9944,
+              "series": 944
+            },
+            "p1": {
+              "pooled_percent": 4.065796536066641,
+              "months": 9836,
+              "series": 939
+            },
+            "p2": {
+              "pooled_percent": 3.9779421802993338,
+              "months": 9868,
+              "series": 941
+            },
+            "hold": {
+              "pooled_percent": 5.324685106766816,
+              "months": 10322,
+              "series": 973
+            },
+            "own_all": {
+              "pooled_percent": 3.4524406529096354,
+              "months": 6236,
+              "series": 796
+            },
+            "o12": {
+              "pooled_percent": 3.4524406529096354,
+              "months": 6236,
+              "series": 796
+            }
+          },
+          "on_common_months": {
+            "own": {
+              "pooled_percent": 4.647697929090308,
+              "months": 9836,
+              "series": 939
+            },
+            "kin": {
+              "pooled_percent": 4.964502145200736,
+              "months": 9836,
+              "series": 939
+            },
+            "p1": {
+              "pooled_percent": 4.065796536066641,
+              "months": 9836,
+              "series": 939
+            },
+            "p2": {
+              "pooled_percent": 3.9703861013150985,
+              "months": 9836,
+              "series": 939
+            }
+          }
+        },
+        "late": {
+          "each_on_its_own_months": {
+            "own": {
+              "pooled_percent": 3.289280209659479,
+              "months": 25856,
+              "series": 784
+            },
+            "kin": {
+              "pooled_percent": 4.9416384904684,
+              "months": 25828,
+              "series": 784
+            },
+            "p1": {
+              "pooled_percent": 3.280732660206666,
+              "months": 25682,
+              "series": 784
+            },
+            "p2": {
+              "pooled_percent": 3.205554721121561,
+              "months": 25743,
+              "series": 784
+            },
+            "hold": {
+              "pooled_percent": 3.8259522632490586,
+              "months": 25856,
+              "series": 784
+            },
+            "own_all": {
+              "pooled_percent": 3.4871605000453276,
+              "months": 23450,
+              "series": 738
+            },
+            "o12": {
+              "pooled_percent": 3.2561750842421837,
+              "months": 22247,
+              "series": 738
+            }
+          },
+          "on_common_months": {
+            "own": {
+              "pooled_percent": 3.2863881717097265,
+              "months": 25682,
+              "series": 784
+            },
+            "kin": {
+              "pooled_percent": 4.924776367940541,
+              "months": 25682,
+              "series": 784
+            },
+            "p1": {
+              "pooled_percent": 3.280732660206666,
+              "months": 25682,
+              "series": 784
+            },
+            "p2": {
+              "pooled_percent": 3.2037230018010234,
+              "months": 25682,
+              "series": 784
+            }
+          }
+        },
+        "months_1_2": {
+          "each_on_its_own_months": {
+            "own": {
+              "pooled_percent": 9.775913970564266,
+              "months": 1946,
+              "series": 973
+            },
+            "kin": {
+              "pooled_percent": 6.589074755760504,
+              "months": 1868,
+              "series": 934
+            },
+            "p1": {
+              "pooled_percent": 7.1226155405306155,
+              "months": 1832,
+              "series": 917
+            },
+            "p2": {
+              "pooled_percent": 7.1226155405306155,
+              "months": 1832,
+              "series": 917
+            },
+            "hold": {
+              "pooled_percent": 9.775913970564266,
+              "months": 1946,
+              "series": 973
+            },
+            "own_all": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "o12": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            }
+          },
+          "on_common_months": {
+            "own": {
+              "pooled_percent": 9.793818326382176,
+              "months": 1832,
+              "series": 917
+            },
+            "kin": {
+              "pooled_percent": 6.5013178666002345,
+              "months": 1832,
+              "series": 917
+            },
+            "p1": {
+              "pooled_percent": 7.1226155405306155,
+              "months": 1832,
+              "series": 917
+            },
+            "p2": {
+              "pooled_percent": 7.1226155405306155,
+              "months": 1832,
+              "series": 917
+            }
+          }
+        }
+      },
+      "pairs": {
+        "first": {
+          "p1_minus_own": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p2_minus_own": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p1_minus_kin": {
+            "n": 543,
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "first_better": 0,
+            "second_better": 0,
+            "months": 543,
+            "pooled_first_percent": 6.677013981114418,
+            "pooled_second_percent": 6.677013981114418
+          },
+          "p2_minus_kin": {
+            "n": 543,
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "first_better": 0,
+            "second_better": 0,
+            "months": 543,
+            "pooled_first_percent": 6.677013981114418,
+            "pooled_second_percent": 6.677013981114418
+          },
+          "own_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          }
+        },
+        "early": {
+          "p1_minus_own": {
+            "n": 790,
+            "mean": 115.09395088094095,
+            "lo": 0.03416133794307645,
+            "hi": 345.0338582313299,
+            "first_better": 441,
+            "second_better": 349,
+            "months": 8253,
+            "pooled_first_percent": 4.01570389035283,
+            "pooled_second_percent": 4.618584348046881
+          },
+          "p2_minus_own": {
+            "n": 791,
+            "mean": 56.83668642454563,
+            "lo": -0.19770386309088,
+            "hi": 170.3412898229511,
+            "first_better": 316,
+            "second_better": 466,
+            "months": 8269,
+            "pooled_first_percent": 3.9326719592666977,
+            "pooled_second_percent": 4.617852827071254
+          },
+          "p1_minus_kin": {
+            "n": 790,
+            "mean": -224.45415440381743,
+            "lo": -654.391961870583,
+            "hi": -6.02674321011773,
+            "first_better": 578,
+            "second_better": 212,
+            "months": 8253,
+            "pooled_first_percent": 4.01570389035283,
+            "pooled_second_percent": 4.842351587778538
+          },
+          "p2_minus_kin": {
+            "n": 791,
+            "mean": -282.27436288894853,
+            "lo": -825.8702259199496,
+            "hi": -6.603811663873605,
+            "first_better": 548,
+            "second_better": 242,
+            "months": 8269,
+            "pooled_first_percent": 3.9326719592666977,
+            "pooled_second_percent": 4.846076234194826
+          },
+          "own_minus_kin": {
+            "n": 792,
+            "mean": -338.64502643406973,
+            "lo": -1000.1715571317128,
+            "hi": -6.107717444792888,
+            "first_better": 529,
+            "second_better": 263,
+            "months": 8309,
+            "pooled_first_percent": 4.6223847759742105,
+            "pooled_second_percent": 4.858379434735495
+          }
+        },
+        "late": {
+          "p1_minus_own": {
+            "n": 734,
+            "mean": 0.9958764617016771,
+            "lo": 0.13051799500450578,
+            "hi": 2.55280833594695,
+            "first_better": 365,
+            "second_better": 369,
+            "months": 23905,
+            "pooled_first_percent": 3.2750533811341658,
+            "pooled_second_percent": 3.284194892953339
+          },
+          "p2_minus_own": {
+            "n": 734,
+            "mean": 0.05202810653950252,
+            "lo": -0.19860752837222892,
+            "hi": 0.34165010445719246,
+            "first_better": 260,
+            "second_better": 406,
+            "months": 23956,
+            "pooled_first_percent": 3.202710463173182,
+            "pooled_second_percent": 3.2845947485755276
+          },
+          "p1_minus_kin": {
+            "n": 734,
+            "mean": -15.149638074348301,
+            "lo": -32.49451161676133,
+            "hi": -5.529027998608827,
+            "first_better": 636,
+            "second_better": 98,
+            "months": 23905,
+            "pooled_first_percent": 3.2750533811341658,
+            "pooled_second_percent": 4.884003034503449
+          },
+          "p2_minus_kin": {
+            "n": 734,
+            "mean": -16.089677882717265,
+            "lo": -34.95409022938816,
+            "hi": -5.729190656379213,
+            "first_better": 627,
+            "second_better": 99,
+            "months": 23956,
+            "pooled_first_percent": 3.202710463173182,
+            "pooled_second_percent": 4.8915204485549975
+          },
+          "own_minus_kin": {
+            "n": 734,
+            "mean": -16.129011764247903,
+            "lo": -35.37049385362583,
+            "hi": -5.690183802942675,
+            "first_better": 622,
+            "second_better": 112,
+            "months": 24029,
+            "pooled_first_percent": 3.2854834845665017,
+            "pooled_second_percent": 4.900001430516217
+          }
+        },
+        "months_1_2": {
+          "p1_minus_own": {
+            "n": 622,
+            "mean": -1.04505109975897,
+            "lo": -3.020159471059963,
+            "hi": 1.8589825690174038,
+            "first_better": 373,
+            "second_better": 249,
+            "months": 1242,
+            "pooled_first_percent": 6.97867506069432,
+            "pooled_second_percent": 9.781707013792813
+          },
+          "p2_minus_own": {
+            "n": 622,
+            "mean": -1.04505109975897,
+            "lo": -2.947931948081832,
+            "hi": 2.042719096996001,
+            "first_better": 373,
+            "second_better": 249,
+            "months": 1242,
+            "pooled_first_percent": 6.97867506069432,
+            "pooled_second_percent": 9.781707013792813
+          },
+          "p1_minus_kin": {
+            "n": 622,
+            "mean": -9.765293379421644,
+            "lo": -24.44344462356236,
+            "hi": -1.594659727897142,
+            "first_better": 408,
+            "second_better": 214,
+            "months": 1242,
+            "pooled_first_percent": 6.97867506069432,
+            "pooled_second_percent": 6.182667669089783
+          },
+          "p2_minus_kin": {
+            "n": 622,
+            "mean": -9.765293379421644,
+            "lo": -24.86135489140753,
+            "hi": -1.4880235565011666,
+            "first_better": 408,
+            "second_better": 214,
+            "months": 1242,
+            "pooled_first_percent": 6.97867506069432,
+            "pooled_second_percent": 6.182667669089783
+          },
+          "own_minus_kin": {
+            "n": 631,
+            "mean": -9.145818713472655,
+            "lo": -25.873133293850355,
+            "hi": 0.6453805766296883,
+            "first_better": 356,
+            "second_better": 275,
+            "months": 1262,
+            "pooled_first_percent": 9.782507678423016,
+            "pooled_second_percent": 6.230694865736851
+          }
+        }
+      },
+      "bins": [
+        {
+          "past_months": "0",
+          "series": 927,
+          "months": 927,
+          "kin_percent": 7.9778566000319335
+        },
+        {
+          "past_months": "1-2",
+          "series": 917,
+          "months": 1832,
+          "own_percent": 9.793818326382176,
+          "kin_percent": 6.5013178666002345,
+          "p1_percent": 7.1226155405306155,
+          "p2_percent": 7.1226155405306155
+        },
+        {
+          "past_months": "3-5",
+          "series": 927,
+          "months": 2739,
+          "own_percent": 3.8332667142765016,
+          "kin_percent": 4.5134384033973465,
+          "p1_percent": 3.5919695049919076,
+          "p2_percent": 3.35145408238099
+        },
+        {
+          "past_months": "6-11",
+          "series": 905,
+          "months": 5265,
+          "own_percent": 3.3895060369221297,
+          "kin_percent": 4.702170270873891,
+          "p1_percent": 3.3129963083971123,
+          "p2_percent": 3.2651950040487305
+        },
+        {
+          "past_months": "12-23",
+          "series": 783,
+          "months": 8625,
+          "own_percent": 2.902322116268909,
+          "kin_percent": 4.326738994074736,
+          "p1_percent": 2.891066250376691,
+          "p2_percent": 2.8978057198206213
+        },
+        {
+          "past_months": "24-47",
+          "series": 510,
+          "months": 9514,
+          "own_percent": 3.5312025237755518,
+          "kin_percent": 4.979871098378179,
+          "p1_percent": 3.5332122247014293,
+          "p2_percent": 3.3710969996931013
+        },
+        {
+          "past_months": "48+",
+          "series": 262,
+          "months": 7543,
+          "own_percent": 4.332567890856608,
+          "kin_percent": 7.989494158536387,
+          "p1_percent": 4.324137722514924,
+          "p2_percent": 4.158651751861631
+        }
+      ],
+      "fixed_k": [
+        {
+          "past_months": "1-2",
+          "months": 1868,
+          "own_percent": 9.825823461659597,
+          "kin_percent": 6.589074755760504,
+          "k_0.25_percent": 8.85386017570299,
+          "k_0.5_percent": 8.255841043832543,
+          "k_1_percent": 7.5580860377265555,
+          "k_2_percent": 6.927739053229111,
+          "k_3_percent": 6.704148617644644,
+          "k_6_percent": 6.542244899022665,
+          "k_12_percent": 6.499250913201394,
+          "k_24_percent": 6.517916079253122,
+          "k_48_percent": 6.53919114715827
+        },
+        {
+          "past_months": "3-5",
+          "months": 2784,
+          "own_percent": 3.8799933192943676,
+          "kin_percent": 4.585761991682628,
+          "k_0.25_percent": 3.7871929596917013,
+          "k_0.5_percent": 3.728220906905943,
+          "k_1_percent": 3.6663294789501526,
+          "k_2_percent": 3.650182707292758,
+          "k_3_percent": 3.683475177008863,
+          "k_6_percent": 3.832393442428724,
+          "k_12_percent": 4.032587856010732,
+          "k_24_percent": 4.233347205298735,
+          "k_48_percent": 4.377149718705793
+        },
+        {
+          "past_months": "6-11",
+          "months": 5292,
+          "own_percent": 3.391733406299607,
+          "kin_percent": 4.70786647680975,
+          "k_0.25_percent": 3.3705271822724767,
+          "k_0.5_percent": 3.355836623776493,
+          "k_1_percent": 3.341770662337403,
+          "k_2_percent": 3.3525403020574087,
+          "k_3_percent": 3.388505824751103,
+          "k_6_percent": 3.5314914859350153,
+          "k_12_percent": 3.782839255828957,
+          "k_24_percent": 4.0660501283222805,
+          "k_48_percent": 4.306137066756311
+        },
+        {
+          "past_months": "12-23",
+          "months": 8766,
+          "own_percent": 2.9075986274416445,
+          "kin_percent": 4.362577567841642,
+          "k_0.25_percent": 2.8997137530084993,
+          "k_0.5_percent": 2.894582789085322,
+          "k_1_percent": 2.8913725523766045,
+          "k_2_percent": 2.903616876495,
+          "k_3_percent": 2.9305223779792797,
+          "k_6_percent": 3.0504912452007815,
+          "k_12_percent": 3.28311386372623,
+          "k_24_percent": 3.5843634517159573,
+          "k_48_percent": 3.8767262867489314
+        },
+        {
+          "past_months": "24-47",
+          "months": 9519,
+          "own_percent": 3.5312025237755518,
+          "kin_percent": 4.979871098378179,
+          "k_0.25_percent": 3.5211839092399,
+          "k_0.5_percent": 3.5145924118271354,
+          "k_1_percent": 3.5089537940809166,
+          "k_2_percent": 3.5171059261703723,
+          "k_3_percent": 3.5434963570441664,
+          "k_6_percent": 3.6648659673054462,
+          "k_12_percent": 3.900387980455257,
+          "k_24_percent": 4.2088347746642345,
+          "k_48_percent": 4.495058700166232
+        },
+        {
+          "past_months": "48+",
+          "months": 7543,
+          "own_percent": 4.332567890856608,
+          "kin_percent": 7.989494158536387,
+          "k_0.25_percent": 4.321092709058974,
+          "k_0.5_percent": 4.315823089835067,
+          "k_1_percent": 4.329057784913983,
+          "k_2_percent": 4.418175085611898,
+          "k_3_percent": 4.541494070269092,
+          "k_6_percent": 4.920996654434394,
+          "k_12_percent": 5.52712186982647,
+          "k_24_percent": 6.243114335115818,
+          "k_48_percent": 6.893567449282907
+        }
+      ],
+      "halves": {
+        "median_utilisation": 0.045539084446831524,
+        "low": {
+          "series": 367,
+          "own_percent": 7.29393008788394,
+          "kin_percent": 14.600225229843058,
+          "p1_percent": 7.406118120902334,
+          "p2_percent": 7.4039415058352205,
+          "p1_minus_own": {
+            "n": 367,
+            "mean": 1.970513010788423,
+            "lo": 0.25192385277382,
+            "hi": 5.0127315963687495,
+            "first_better": 177,
+            "second_better": 190
+          },
+          "p2_minus_own": {
+            "n": 367,
+            "mean": 0.16910071694755688,
+            "lo": -0.3364499379156865,
+            "hi": 0.7497610631092132,
+            "first_better": 129,
+            "second_better": 202
+          }
+        },
+        "high": {
+          "series": 367,
+          "own_percent": 3.011099932046493,
+          "kin_percent": 4.222250776161495,
+          "p1_percent": 2.9936949101216785,
+          "p2_percent": 2.915205627383574,
+          "p1_minus_own": {
+            "n": 367,
+            "mean": 0.0212399126149312,
+            "lo": -0.012076793210006542,
+            "hi": 0.05749617679696113,
+            "first_better": 188,
+            "second_better": 179
+          },
+          "p2_minus_own": {
+            "n": 367,
+            "mean": -0.06738144240350553,
+            "lo": -0.1777697020113207,
+            "hi": 0.03244544460484832,
+            "first_better": 132,
+            "second_better": 203
+          }
+        }
+      },
+      "k_chosen": {
+        "by_calendar_month": {
+          "n": 111,
+          "q25": 0.25,
+          "median": 0.5,
+          "q75": 1.0,
+          "mean": 0.6824324324324325
+        },
+        "calendar_months": 111,
+        "over_scored_months": {
+          "0.25": 5791,
+          "0.5": 8214,
+          "1": 11544,
+          "2": 9969,
+          "3": 0,
+          "6": 0,
+          "12": 0,
+          "24": 0,
+          "48": 0
+        }
+      },
+      "w_chosen_late": {
+        "1": 14754,
+        "0.9": 2735,
+        "0.75": 2444,
+        "0.5": 1913,
+        "0.25": 1105,
+        "0.1": 645,
+        "0": 2142
+      }
+    },
+    "lithium-ion plant | all others": {
+      "series": 973,
+      "fleet_model": "all others",
+      "late_from": 12,
+      "segments": {
+        "first": {
+          "each_on_its_own_months": {
+            "own": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "kin": {
+              "pooled_percent": 7.130514166396187,
+              "months": 928,
+              "series": 928
+            },
+            "p1": {
+              "pooled_percent": 7.130514166396187,
+              "months": 928,
+              "series": 928
+            },
+            "p2": {
+              "pooled_percent": 7.130514166396187,
+              "months": 928,
+              "series": 928
+            },
+            "hold": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "own_all": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "o12": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            }
+          },
+          "on_common_months": {
+            "own": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "kin": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "p1": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "p2": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            }
+          }
+        },
+        "early": {
+          "each_on_its_own_months": {
+            "own": {
+              "pooled_percent": 4.649897730227113,
+              "months": 10322,
+              "series": 973
+            },
+            "kin": {
+              "pooled_percent": 5.078911869449899,
+              "months": 9953,
+              "series": 944
+            },
+            "p1": {
+              "pooled_percent": 4.0939519501903465,
+              "months": 9845,
+              "series": 939
+            },
+            "p2": {
+              "pooled_percent": 3.9939456339461783,
+              "months": 9877,
+              "series": 941
+            },
+            "hold": {
+              "pooled_percent": 5.324685106766816,
+              "months": 10322,
+              "series": 973
+            },
+            "own_all": {
+              "pooled_percent": 3.4524406529096354,
+              "months": 6236,
+              "series": 796
+            },
+            "o12": {
+              "pooled_percent": 3.4524406529096354,
+              "months": 6236,
+              "series": 796
+            }
+          },
+          "on_common_months": {
+            "own": {
+              "pooled_percent": 4.647697929090308,
+              "months": 9845,
+              "series": 939
+            },
+            "kin": {
+              "pooled_percent": 5.03927991049606,
+              "months": 9845,
+              "series": 939
+            },
+            "p1": {
+              "pooled_percent": 4.0939519501903465,
+              "months": 9845,
+              "series": 939
+            },
+            "p2": {
+              "pooled_percent": 3.986147684336804,
+              "months": 9845,
+              "series": 939
+            }
+          }
+        },
+        "late": {
+          "each_on_its_own_months": {
+            "own": {
+              "pooled_percent": 3.289280209659479,
+              "months": 25856,
+              "series": 784
+            },
+            "kin": {
+              "pooled_percent": 5.537840099662484,
+              "months": 25828,
+              "series": 784
+            },
+            "p1": {
+              "pooled_percent": 3.2923129506471103,
+              "months": 25682,
+              "series": 784
+            },
+            "p2": {
+              "pooled_percent": 3.1943489788823234,
+              "months": 25743,
+              "series": 784
+            },
+            "hold": {
+              "pooled_percent": 3.8259522632490586,
+              "months": 25856,
+              "series": 784
+            },
+            "own_all": {
+              "pooled_percent": 3.4871605000453276,
+              "months": 23450,
+              "series": 738
+            },
+            "o12": {
+              "pooled_percent": 3.2561750842421837,
+              "months": 22247,
+              "series": 738
+            }
+          },
+          "on_common_months": {
+            "own": {
+              "pooled_percent": 3.2863881717097265,
+              "months": 25682,
+              "series": 784
+            },
+            "kin": {
+              "pooled_percent": 5.518230700411542,
+              "months": 25682,
+              "series": 784
+            },
+            "p1": {
+              "pooled_percent": 3.2923129506471103,
+              "months": 25682,
+              "series": 784
+            },
+            "p2": {
+              "pooled_percent": 3.192309723527317,
+              "months": 25682,
+              "series": 784
+            }
+          }
+        },
+        "months_1_2": {
+          "each_on_its_own_months": {
+            "own": {
+              "pooled_percent": 9.775913970564266,
+              "months": 1946,
+              "series": 973
+            },
+            "kin": {
+              "pooled_percent": 6.683771160455551,
+              "months": 1870,
+              "series": 935
+            },
+            "p1": {
+              "pooled_percent": 7.30701806120543,
+              "months": 1834,
+              "series": 918
+            },
+            "p2": {
+              "pooled_percent": 7.30701806120543,
+              "months": 1834,
+              "series": 918
+            },
+            "hold": {
+              "pooled_percent": 9.775913970564266,
+              "months": 1946,
+              "series": 973
+            },
+            "own_all": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "o12": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            }
+          },
+          "on_common_months": {
+            "own": {
+              "pooled_percent": 9.793818326382176,
+              "months": 1834,
+              "series": 918
+            },
+            "kin": {
+              "pooled_percent": 6.597812647668591,
+              "months": 1834,
+              "series": 918
+            },
+            "p1": {
+              "pooled_percent": 7.30701806120543,
+              "months": 1834,
+              "series": 918
+            },
+            "p2": {
+              "pooled_percent": 7.30701806120543,
+              "months": 1834,
+              "series": 918
+            }
+          }
+        }
+      },
+      "pairs": {
+        "first": {
+          "p1_minus_own": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p2_minus_own": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p1_minus_kin": {
+            "n": 543,
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "first_better": 0,
+            "second_better": 0,
+            "months": 543,
+            "pooled_first_percent": 6.406715901680401,
+            "pooled_second_percent": 6.406715901680401
+          },
+          "p2_minus_kin": {
+            "n": 543,
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "first_better": 0,
+            "second_better": 0,
+            "months": 543,
+            "pooled_first_percent": 6.406715901680401,
+            "pooled_second_percent": 6.406715901680401
+          },
+          "own_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          }
+        },
+        "early": {
+          "p1_minus_own": {
+            "n": 790,
+            "mean": 56.96051124342333,
+            "lo": 0.28459346590669443,
+            "hi": 169.4145724639281,
+            "first_better": 425,
+            "second_better": 365,
+            "months": 8253,
+            "pooled_first_percent": 4.055780925368877,
+            "pooled_second_percent": 4.618584348046881
+          },
+          "p2_minus_own": {
+            "n": 791,
+            "mean": 32.11150140227179,
+            "lo": 0.02055947249426222,
+            "hi": 96.00162284208827,
+            "first_better": 308,
+            "second_better": 478,
+            "months": 8269,
+            "pooled_first_percent": 3.953483196084189,
+            "pooled_second_percent": 4.617852827071254
+          },
+          "p1_minus_kin": {
+            "n": 790,
+            "mean": -108.51760315947158,
+            "lo": -301.8223206571529,
+            "hi": -7.839310138730787,
+            "first_better": 586,
+            "second_better": 204,
+            "months": 8253,
+            "pooled_first_percent": 4.055780925368877,
+            "pooled_second_percent": 4.958381562250919
+          },
+          "p2_minus_kin": {
+            "n": 791,
+            "mean": -133.15128839980346,
+            "lo": -382.58461266388235,
+            "hi": -8.303487320068712,
+            "first_better": 555,
+            "second_better": 235,
+            "months": 8269,
+            "pooled_first_percent": 3.953483196084189,
+            "pooled_second_percent": 4.962393172428777
+          },
+          "own_minus_kin": {
+            "n": 792,
+            "mean": -165.01646980758858,
+            "lo": -471.5191105011551,
+            "hi": -8.308257957580892,
+            "first_better": 557,
+            "second_better": 235,
+            "months": 8309,
+            "pooled_first_percent": 4.6223847759742105,
+            "pooled_second_percent": 4.975259072969984
+          }
+        },
+        "late": {
+          "p1_minus_own": {
+            "n": 734,
+            "mean": 0.6119459485878596,
+            "lo": 0.0577616305370506,
+            "hi": 1.5944055192195272,
+            "first_better": 370,
+            "second_better": 364,
+            "months": 23905,
+            "pooled_first_percent": 3.2883992270607783,
+            "pooled_second_percent": 3.284194892953339
+          },
+          "p2_minus_own": {
+            "n": 734,
+            "mean": -0.01067443212625884,
+            "lo": -0.2737485585399003,
+            "hi": 0.3082450872766012,
+            "first_better": 241,
+            "second_better": 433,
+            "months": 23956,
+            "pooled_first_percent": 3.1914814329044896,
+            "pooled_second_percent": 3.2845947485755276
+          },
+          "p1_minus_kin": {
+            "n": 734,
+            "mean": -15.891316387424245,
+            "lo": -35.35099256289279,
+            "hi": -5.537162502873259,
+            "first_better": 624,
+            "second_better": 110,
+            "months": 23905,
+            "pooled_first_percent": 3.2883992270607783,
+            "pooled_second_percent": 5.4949128207277305
+          },
+          "p2_minus_kin": {
+            "n": 734,
+            "mean": -16.511612839916765,
+            "lo": -35.50268124375326,
+            "hi": -5.6857431262698555,
+            "first_better": 628,
+            "second_better": 94,
+            "months": 23956,
+            "pooled_first_percent": 3.1914814329044896,
+            "pooled_second_percent": 5.502513202535174
+          },
+          "own_minus_kin": {
+            "n": 734,
+            "mean": -16.486168575581413,
+            "lo": -36.327952719985376,
+            "hi": -5.593680378420093,
+            "first_better": 616,
+            "second_better": 118,
+            "months": 24029,
+            "pooled_first_percent": 3.2854834845665017,
+            "pooled_second_percent": 5.513755619496837
+          }
+        },
+        "months_1_2": {
+          "p1_minus_own": {
+            "n": 622,
+            "mean": -1.0626968574964537,
+            "lo": -3.04118785856055,
+            "hi": 1.9069159975309906,
+            "first_better": 365,
+            "second_better": 257,
+            "months": 1242,
+            "pooled_first_percent": 7.2381027332954275,
+            "pooled_second_percent": 9.781707013792813
+          },
+          "p2_minus_own": {
+            "n": 622,
+            "mean": -1.0626968574964537,
+            "lo": -3.004402907893276,
+            "hi": 1.8207415153495143,
+            "first_better": 365,
+            "second_better": 257,
+            "months": 1242,
+            "pooled_first_percent": 7.2381027332954275,
+            "pooled_second_percent": 9.781707013792813
+          },
+          "p1_minus_kin": {
+            "n": 622,
+            "mean": -9.621789081673507,
+            "lo": -24.09670625962292,
+            "hi": -1.4690963550430463,
+            "first_better": 387,
+            "second_better": 235,
+            "months": 1242,
+            "pooled_first_percent": 7.2381027332954275,
+            "pooled_second_percent": 6.44587964481874
+          },
+          "p2_minus_kin": {
+            "n": 622,
+            "mean": -9.621789081673507,
+            "lo": -24.01494499036119,
+            "hi": -1.4100541544186465,
+            "first_better": 387,
+            "second_better": 235,
+            "months": 1242,
+            "pooled_first_percent": 7.2381027332954275,
+            "pooled_second_percent": 6.44587964481874
+          },
+          "own_minus_kin": {
+            "n": 631,
+            "mean": -8.876678140073496,
+            "lo": -27.826503740277982,
+            "hi": 0.8299367781640856,
+            "first_better": 347,
+            "second_better": 284,
+            "months": 1262,
+            "pooled_first_percent": 9.782507678423016,
+            "pooled_second_percent": 6.491861910298813
+          }
+        }
+      },
+      "bins": [
+        {
+          "past_months": "0",
+          "series": 928,
+          "months": 928,
+          "kin_percent": 7.130514166396187
+        },
+        {
+          "past_months": "1-2",
+          "series": 918,
+          "months": 1834,
+          "own_percent": 9.793818326382176,
+          "kin_percent": 6.597812647668591,
+          "p1_percent": 7.30701806120543,
+          "p2_percent": 7.30701806120543
+        },
+        {
+          "past_months": "3-5",
+          "series": 928,
+          "months": 2742,
+          "own_percent": 3.8332667142765016,
+          "kin_percent": 4.644564263607631,
+          "p1_percent": 3.564225747965954,
+          "p2_percent": 3.4013081209281677
+        },
+        {
+          "past_months": "6-11",
+          "series": 905,
+          "months": 5269,
+          "own_percent": 3.3895060369221297,
+          "kin_percent": 4.739017118276095,
+          "p1_percent": 3.3199587411575213,
+          "p2_percent": 3.206559905346286
+        },
+        {
+          "past_months": "12-23",
+          "series": 783,
+          "months": 8625,
+          "own_percent": 2.902322116268909,
+          "kin_percent": 4.805358252394413,
+          "p1_percent": 2.9051577284993786,
+          "p2_percent": 2.8866015274329873
+        },
+        {
+          "past_months": "24-47",
+          "series": 510,
+          "months": 9514,
+          "own_percent": 3.5312025237755518,
+          "kin_percent": 5.703238925673221,
+          "p1_percent": 3.546132043507943,
+          "p2_percent": 3.3616671717517685
+        },
+        {
+          "past_months": "48+",
+          "series": 262,
+          "months": 7543,
+          "own_percent": 4.332567890856608,
+          "kin_percent": 8.646071499733706,
+          "p1_percent": 4.315933410639253,
+          "p2_percent": 4.1373501298639965
+        }
+      ],
+      "fixed_k": [
+        {
+          "past_months": "1-2",
+          "months": 1870,
+          "own_percent": 9.825823461659597,
+          "kin_percent": 6.683771160455551,
+          "k_0.25_percent": 8.861447083229672,
+          "k_0.5_percent": 8.27275903108661,
+          "k_1_percent": 7.593119109074328,
+          "k_2_percent": 7.030118260207185,
+          "k_3_percent": 6.826212192446526,
+          "k_6_percent": 6.619632555186958,
+          "k_12_percent": 6.582368589616383,
+          "k_24_percent": 6.5949394310798635,
+          "k_48_percent": 6.621939622612051
+        },
+        {
+          "past_months": "3-5",
+          "months": 2787,
+          "own_percent": 3.8799933192943676,
+          "kin_percent": 4.715043978244767,
+          "k_0.25_percent": 3.779016302955069,
+          "k_0.5_percent": 3.7158249519817153,
+          "k_1_percent": 3.653856004561257,
+          "k_2_percent": 3.6521217211906163,
+          "k_3_percent": 3.7060315207836405,
+          "k_6_percent": 3.89329645536781,
+          "k_12_percent": 4.13255635836233,
+          "k_24_percent": 4.346894439851537,
+          "k_48_percent": 4.4992730023390894
+        },
+        {
+          "past_months": "6-11",
+          "months": 5296,
+          "own_percent": 3.391733406299607,
+          "kin_percent": 4.745846685985978,
+          "k_0.25_percent": 3.3683507243074944,
+          "k_0.5_percent": 3.351090126168579,
+          "k_1_percent": 3.332575648263239,
+          "k_2_percent": 3.338463893988758,
+          "k_3_percent": 3.372496715044007,
+          "k_6_percent": 3.5255883013371405,
+          "k_12_percent": 3.7872824256563558,
+          "k_24_percent": 4.086959847196082,
+          "k_48_percent": 4.336299289686118
+        },
+        {
+          "past_months": "12-23",
+          "months": 8766,
+          "own_percent": 2.9075986274416445,
+          "kin_percent": 4.847078366110983,
+          "k_0.25_percent": 2.900849553523412,
+          "k_0.5_percent": 2.8976462139007646,
+          "k_1_percent": 2.898879909461707,
+          "k_2_percent": 2.9266218824711245,
+          "k_3_percent": 2.9726130903911394,
+          "k_6_percent": 3.14421683557364,
+          "k_12_percent": 3.467537481394608,
+          "k_24_percent": 3.8660116785465473,
+          "k_48_percent": 4.2315051387208396
+        },
+        {
+          "past_months": "24-47",
+          "months": 9519,
+          "own_percent": 3.5312025237755518,
+          "kin_percent": 5.703279804720478,
+          "k_0.25_percent": 3.5220070190462796,
+          "k_0.5_percent": 3.5173791187249774,
+          "k_1_percent": 3.5177735510030925,
+          "k_2_percent": 3.5449877358301305,
+          "k_3_percent": 3.5944516001944335,
+          "k_6_percent": 3.7845835306678013,
+          "k_12_percent": 4.133139274641113,
+          "k_24_percent": 4.574954186505386,
+          "k_48_percent": 4.992113259361273
+        },
+        {
+          "past_months": "48+",
+          "months": 7543,
+          "own_percent": 4.332567890856608,
+          "kin_percent": 8.646071499733706,
+          "k_0.25_percent": 4.31711776161418,
+          "k_0.5_percent": 4.309730409128899,
+          "k_1_percent": 4.323002463207138,
+          "k_2_percent": 4.423412488161357,
+          "k_3_percent": 4.564424661980651,
+          "k_6_percent": 5.019926647737311,
+          "k_12_percent": 5.756535210610108,
+          "k_24_percent": 6.637586086924928,
+          "k_48_percent": 7.409255114106384
+        }
+      ],
+      "halves": {
+        "median_utilisation": 0.045539084446831524,
+        "low": {
+          "series": 367,
+          "own_percent": 7.29393008788394,
+          "kin_percent": 16.31195319032175,
+          "p1_percent": 7.333481232515001,
+          "p2_percent": 7.31917111584784,
+          "p1_minus_own": {
+            "n": 367,
+            "mean": 1.2059509001131155,
+            "lo": 0.08535680249340935,
+            "hi": 3.114053084893607,
+            "first_better": 181,
+            "second_better": 186
+          },
+          "p2_minus_own": {
+            "n": 367,
+            "mean": 0.04073494997041835,
+            "lo": -0.5010161240274601,
+            "hi": 0.6641668194429626,
+            "first_better": 128,
+            "second_better": 200
+          }
+        },
+        "high": {
+          "series": 367,
+          "own_percent": 3.011099932046493,
+          "kin_percent": 4.758186061165941,
+          "p1_percent": 3.012896866321056,
+          "p2_percent": 2.9087636575246445,
+          "p1_minus_own": {
+            "n": 367,
+            "mean": 0.01794099706260373,
+            "lo": -0.017711527267800647,
+            "hi": 0.05196139830753785,
+            "first_better": 189,
+            "second_better": 178
+          },
+          "p2_minus_own": {
+            "n": 367,
+            "mean": -0.06537994279423483,
+            "lo": -0.176111399784042,
+            "hi": 0.0389990886354158,
+            "first_better": 114,
+            "second_better": 231
+          }
+        }
+      },
+      "k_chosen": {
+        "by_calendar_month": {
+          "n": 111,
+          "q25": 0.25,
+          "median": 0.5,
+          "q75": 1.0,
+          "mean": 0.6013513513513513
+        },
+        "calendar_months": 111,
+        "over_scored_months": {
+          "0.25": 5796,
+          "0.5": 8256,
+          "1": 18642,
+          "2": 2833,
+          "3": 0,
+          "6": 0,
+          "12": 0,
+          "24": 0,
+          "48": 0
+        }
+      },
+      "w_chosen_late": {
+        "1": 15325,
+        "0.9": 2858,
+        "0.75": 2418,
+        "0.5": 1514,
+        "0.25": 941,
+        "0.1": 512,
+        "0": 2171
+      }
+    },
+    "pumped storage | all others": {
+      "series": 41,
+      "fleet_model": "all others",
+      "late_from": 12,
+      "segments": {
+        "first": {
+          "each_on_its_own_months": {
+            "own": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "kin": {
+              "pooled_percent": null,
+              "months": 1,
+              "series": 1
+            },
+            "p1": {
+              "pooled_percent": null,
+              "months": 1,
+              "series": 1
+            },
+            "p2": {
+              "pooled_percent": null,
+              "months": 1,
+              "series": 1
+            },
+            "hold": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "own_all": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "o12": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            }
+          },
+          "on_common_months": {
+            "own": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "kin": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "p1": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "p2": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            }
+          }
+        },
+        "early": {
+          "each_on_its_own_months": {
+            "own": {
+              "pooled_percent": 13.139136592481282,
+              "months": 451,
+              "series": 41
+            },
+            "kin": {
+              "pooled_percent": null,
+              "months": 15,
+              "series": 2
+            },
+            "p1": {
+              "pooled_percent": null,
+              "months": 15,
+              "series": 2
+            },
+            "p2": {
+              "pooled_percent": null,
+              "months": 15,
+              "series": 2
+            },
+            "hold": {
+              "pooled_percent": 20.539987545708914,
+              "months": 451,
+              "series": 41
+            },
+            "own_all": {
+              "pooled_percent": 11.24426039734417,
+              "months": 317,
+              "series": 37
+            },
+            "o12": {
+              "pooled_percent": 11.24426039734417,
+              "months": 317,
+              "series": 37
+            }
+          },
+          "on_common_months": {
+            "own": {
+              "pooled_percent": null,
+              "months": 15,
+              "series": 2
+            },
+            "kin": {
+              "pooled_percent": null,
+              "months": 15,
+              "series": 2
+            },
+            "p1": {
+              "pooled_percent": null,
+              "months": 15,
+              "series": 2
+            },
+            "p2": {
+              "pooled_percent": null,
+              "months": 15,
+              "series": 2
+            }
+          }
+        },
+        "late": {
+          "each_on_its_own_months": {
+            "own": {
+              "pooled_percent": 12.385465465589448,
+              "months": 5576,
+              "series": 41
+            },
+            "kin": {
+              "pooled_percent": 19.898150569497,
+              "months": 5576,
+              "series": 41
+            },
+            "p1": {
+              "pooled_percent": 12.342920941382918,
+              "months": 5342,
+              "series": 41
+            },
+            "p2": {
+              "pooled_percent": 12.450658733544264,
+              "months": 5459,
+              "series": 41
+            },
+            "hold": {
+              "pooled_percent": 13.127349941581745,
+              "months": 5576,
+              "series": 41
+            },
+            "own_all": {
+              "pooled_percent": 12.125562208601904,
+              "months": 5283,
+              "series": 38
+            },
+            "o12": {
+              "pooled_percent": 11.789777925976622,
+              "months": 5186,
+              "series": 38
+            }
+          },
+          "on_common_months": {
+            "own": {
+              "pooled_percent": 12.323268044936867,
+              "months": 5342,
+              "series": 41
+            },
+            "kin": {
+              "pooled_percent": 19.765637106483272,
+              "months": 5342,
+              "series": 41
+            },
+            "p1": {
+              "pooled_percent": 12.342920941382918,
+              "months": 5342,
+              "series": 41
+            },
+            "p2": {
+              "pooled_percent": 12.395571753712089,
+              "months": 5342,
+              "series": 41
+            }
+          }
+        },
+        "months_1_2": {
+          "each_on_its_own_months": {
+            "own": {
+              "pooled_percent": 19.359617258227956,
+              "months": 82,
+              "series": 41
+            },
+            "kin": {
+              "pooled_percent": null,
+              "months": 2,
+              "series": 1
+            },
+            "p1": {
+              "pooled_percent": null,
+              "months": 2,
+              "series": 1
+            },
+            "p2": {
+              "pooled_percent": null,
+              "months": 2,
+              "series": 1
+            },
+            "hold": {
+              "pooled_percent": 19.359617258227956,
+              "months": 82,
+              "series": 41
+            },
+            "own_all": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "o12": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            }
+          },
+          "on_common_months": {
+            "own": {
+              "pooled_percent": null,
+              "months": 2,
+              "series": 1
+            },
+            "kin": {
+              "pooled_percent": null,
+              "months": 2,
+              "series": 1
+            },
+            "p1": {
+              "pooled_percent": null,
+              "months": 2,
+              "series": 1
+            },
+            "p2": {
+              "pooled_percent": null,
+              "months": 2,
+              "series": 1
+            }
+          }
+        }
+      },
+      "pairs": {
+        "first": {
+          "p1_minus_own": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p2_minus_own": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p1_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p2_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "own_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          }
+        },
+        "early": {
+          "p1_minus_own": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p2_minus_own": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p1_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p2_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "own_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          }
+        },
+        "late": {
+          "p1_minus_own": {
+            "n": 38,
+            "mean": 1.5864480028495136,
+            "lo": 0.12124903848663474,
+            "hi": 3.854749422193156,
+            "first_better": 17,
+            "second_better": 21,
+            "months": 5070,
+            "pooled_first_percent": 11.822461559950442,
+            "pooled_second_percent": 11.805458482751568
+          },
+          "p2_minus_own": {
+            "n": 38,
+            "mean": 0.3765769270373582,
+            "lo": 0.05689847032035283,
+            "hi": 0.7626256527081694,
+            "first_better": 5,
+            "second_better": 25,
+            "months": 5184,
+            "pooled_first_percent": 11.942712143319307,
+            "pooled_second_percent": 11.870910341088454
+          },
+          "p1_minus_kin": {
+            "n": 38,
+            "mean": -81.3113988902851,
+            "lo": -182.17803542810398,
+            "hi": -16.339468644910358,
+            "first_better": 38,
+            "second_better": 0,
+            "months": 5070,
+            "pooled_first_percent": 11.822461559950442,
+            "pooled_second_percent": 19.118002625210554
+          },
+          "p2_minus_kin": {
+            "n": 38,
+            "mean": -83.5223390293243,
+            "lo": -185.64195982949207,
+            "hi": -15.974874757592996,
+            "first_better": 38,
+            "second_better": 0,
+            "months": 5184,
+            "pooled_first_percent": 11.942712143319307,
+            "pooled_second_percent": 19.195007670300654
+          },
+          "own_minus_kin": {
+            "n": 38,
+            "mean": -83.50470448982487,
+            "lo": -188.62945167626933,
+            "hi": -15.597097757993007,
+            "first_better": 38,
+            "second_better": 0,
+            "months": 5298,
+            "pooled_first_percent": 11.885402155925428,
+            "pooled_second_percent": 19.27270288573076
+          }
+        },
+        "months_1_2": {
+          "p1_minus_own": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p2_minus_own": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p1_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p2_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "own_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          }
+        }
+      },
+      "bins": [
+        {
+          "past_months": "12-23",
+          "series": 41,
+          "months": 258,
+          "own_percent": 11.607867179225558,
+          "kin_percent": 20.7984102409204,
+          "p1_percent": 11.668670525391212,
+          "p2_percent": 12.275035524441087
+        },
+        {
+          "past_months": "24-47",
+          "series": 41,
+          "months": 984,
+          "own_percent": 12.323735459396653,
+          "kin_percent": 21.438309182645575,
+          "p1_percent": 12.359516410899081,
+          "p2_percent": 12.390882068366581
+        },
+        {
+          "past_months": "48+",
+          "series": 41,
+          "months": 4100,
+          "own_percent": 12.364459715356041,
+          "kin_percent": 19.303828075415876,
+          "p1_percent": 12.377858899770478,
+          "p2_percent": 12.40365857750433
+        }
+      ],
+      "fixed_k": [
+        {
+          "past_months": "12-23",
+          "months": 492,
+          "own_percent": 12.730806823965942,
+          "kin_percent": 22.056065865927625,
+          "k_0.25_percent": 12.706233525877467,
+          "k_0.5_percent": 12.699417319475288,
+          "k_1_percent": 12.748840586539925,
+          "k_2_percent": 12.921823918779179,
+          "k_3_percent": 13.178567087034297,
+          "k_6_percent": 14.171236894025913,
+          "k_12_percent": 15.79882988111029,
+          "k_24_percent": 17.70346925044202,
+          "k_48_percent": 19.395418805821663
+        },
+        {
+          "past_months": "24-47",
+          "months": 984,
+          "own_percent": 12.323735459396653,
+          "kin_percent": 21.438309182645575,
+          "k_0.25_percent": 12.352778844629228,
+          "k_0.5_percent": 12.394228454128667,
+          "k_1_percent": 12.510169087695425,
+          "k_2_percent": 12.818433827318362,
+          "k_3_percent": 13.155216758490122,
+          "k_6_percent": 14.150115677569863,
+          "k_12_percent": 15.717606099482111,
+          "k_24_percent": 17.51405028494355,
+          "k_48_percent": 19.040090298666815
+        },
+        {
+          "past_months": "48+",
+          "months": 4100,
+          "own_percent": 12.364459715356041,
+          "kin_percent": 19.303828075415876,
+          "k_0.25_percent": 12.377858899770478,
+          "k_0.5_percent": 12.40464122004667,
+          "k_1_percent": 12.487427933133015,
+          "k_2_percent": 12.715421741702759,
+          "k_3_percent": 12.97269422458116,
+          "k_6_percent": 13.72394973769119,
+          "k_12_percent": 14.896554649632499,
+          "k_24_percent": 16.239531062847295,
+          "k_48_percent": 17.41635353125069
+        }
+      ],
+      "halves": {
+        "median_utilisation": 0.10303905547985656,
+        "low": {
+          "series": 19,
+          "own_percent": 31.572547753340476,
+          "kin_percent": 43.634106657532136,
+          "p1_percent": 31.602513885606548,
+          "p2_percent": 31.62562368180126,
+          "p1_minus_own": {
+            "n": 19,
+            "mean": 0.12810205355558696,
+            "lo": 0.008017954394886504,
+            "hi": 0.25819062801958925,
+            "first_better": 9,
+            "second_better": 10
+          },
+          "p2_minus_own": {
+            "n": 19,
+            "mean": 0.626647064558716,
+            "lo": 0.02416311017569132,
+            "hi": 1.3679159147138809,
+            "first_better": 4,
+            "second_better": 12
+          }
+        },
+        "high": {
+          "series": 19,
+          "own_percent": 6.033366715380463,
+          "kin_percent": 11.959174114048531,
+          "p1_percent": 6.046584513805663,
+          "p2_percent": 6.111285034933152,
+          "p1_minus_own": {
+            "n": 19,
+            "mean": 3.04479395214344,
+            "lo": 0.14214367066912226,
+            "hi": 7.090739592628085,
+            "first_better": 8,
+            "second_better": 11
+          },
+          "p2_minus_own": {
+            "n": 19,
+            "mean": 0.10471740594978494,
+            "lo": -0.02981609373327268,
+            "hi": 0.27797968320393096,
+            "first_better": 1,
+            "second_better": 12
+          }
+        }
+      },
+      "k_chosen": {
+        "by_calendar_month": {
+          "n": 134,
+          "q25": 0.25,
+          "median": 0.25,
+          "q75": 0.25,
+          "mean": 0.26865671641791045
+        },
+        "calendar_months": 134,
+        "over_scored_months": {
+          "0.25": 5038,
+          "0.5": 281,
+          "1": 37,
+          "2": 1,
+          "3": 0,
+          "6": 0,
+          "12": 0,
+          "24": 0,
+          "48": 0
+        }
+      },
+      "w_chosen_late": {
+        "1": 3851,
+        "0.9": 543,
+        "0.75": 442,
+        "0.5": 246,
+        "0.25": 77,
+        "0.1": 60,
+        "0": 240
+      }
+    },
+    "home lithium-ion (ACT) | all others": {
+      "series": 100,
+      "fleet_model": "all others",
+      "late_from": 6,
+      "segments": {
+        "first": {
+          "each_on_its_own_months": {
+            "own": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "kin": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "p1": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "p2": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "hold": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "own_all": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "o12": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            }
+          },
+          "on_common_months": {
+            "own": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "kin": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "p1": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "p2": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            }
+          }
+        },
+        "early": {
+          "each_on_its_own_months": {
+            "own": {
+              "pooled_percent": 2.8844264784695364,
+              "months": 500,
+              "series": 100
+            },
+            "kin": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "p1": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "p2": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "hold": {
+              "pooled_percent": 3.0633826772388515,
+              "months": 500,
+              "series": 100
+            },
+            "own_all": {
+              "pooled_percent": 3.065311404088534,
+              "months": 300,
+              "series": 100
+            },
+            "o12": {
+              "pooled_percent": 3.065311404088534,
+              "months": 300,
+              "series": 100
+            }
+          },
+          "on_common_months": {
+            "own": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "kin": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "p1": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "p2": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            }
+          }
+        },
+        "late": {
+          "each_on_its_own_months": {
+            "own": {
+              "pooled_percent": 2.2873180255404706,
+              "months": 599,
+              "series": 100
+            },
+            "kin": {
+              "pooled_percent": 5.925694722175421,
+              "months": 599,
+              "series": 100
+            },
+            "p1": {
+              "pooled_percent": 1.9350733867913594,
+              "months": 299,
+              "series": 100
+            },
+            "p2": {
+              "pooled_percent": 1.9354119104415675,
+              "months": 299,
+              "series": 100
+            },
+            "hold": {
+              "pooled_percent": 2.548802237399773,
+              "months": 599,
+              "series": 100
+            },
+            "own_all": {
+              "pooled_percent": 2.2873180255404706,
+              "months": 599,
+              "series": 100
+            },
+            "o12": {
+              "pooled_percent": 2.2873180255404706,
+              "months": 599,
+              "series": 100
+            }
+          },
+          "on_common_months": {
+            "own": {
+              "pooled_percent": 1.8903289353960495,
+              "months": 299,
+              "series": 100
+            },
+            "kin": {
+              "pooled_percent": 5.719667548264455,
+              "months": 299,
+              "series": 100
+            },
+            "p1": {
+              "pooled_percent": 1.9350733867913594,
+              "months": 299,
+              "series": 100
+            },
+            "p2": {
+              "pooled_percent": 1.9354119104415675,
+              "months": 299,
+              "series": 100
+            }
+          }
+        },
+        "months_1_2": {
+          "each_on_its_own_months": {
+            "own": {
+              "pooled_percent": 2.613954555464222,
+              "months": 200,
+              "series": 100
+            },
+            "kin": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "p1": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "p2": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "hold": {
+              "pooled_percent": 2.613954555464222,
+              "months": 200,
+              "series": 100
+            },
+            "own_all": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "o12": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            }
+          },
+          "on_common_months": {
+            "own": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "kin": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "p1": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            },
+            "p2": {
+              "pooled_percent": null,
+              "months": 0,
+              "series": 0
+            }
+          }
+        }
+      },
+      "pairs": {
+        "first": {
+          "p1_minus_own": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p2_minus_own": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p1_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p2_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "own_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          }
+        },
+        "early": {
+          "p1_minus_own": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p2_minus_own": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p1_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p2_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "own_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          }
+        },
+        "late": {
+          "p1_minus_own": {
+            "n": 100,
+            "mean": 0.04130199563345293,
+            "lo": 0.019342574013237402,
+            "hi": 0.06490678647302373,
+            "first_better": 34,
+            "second_better": 66,
+            "months": 299,
+            "pooled_first_percent": 1.9350733867913594,
+            "pooled_second_percent": 1.8903289353960495
+          },
+          "p2_minus_own": {
+            "n": 100,
+            "mean": 0.07348245910560908,
+            "lo": -0.06711766796733656,
+            "hi": 0.17950734158769507,
+            "first_better": 15,
+            "second_better": 38,
+            "months": 299,
+            "pooled_first_percent": 1.9354119104415675,
+            "pooled_second_percent": 1.8903289353960495
+          },
+          "p1_minus_kin": {
+            "n": 100,
+            "mean": -3.6268230209801935,
+            "lo": -4.422846814354555,
+            "hi": -2.9184497448611353,
+            "first_better": 90,
+            "second_better": 10,
+            "months": 299,
+            "pooled_first_percent": 1.9350733867913594,
+            "pooled_second_percent": 5.719667548264455
+          },
+          "p2_minus_kin": {
+            "n": 100,
+            "mean": -3.5946425575080365,
+            "lo": -4.388338910504981,
+            "hi": -2.8742783982919056,
+            "first_better": 89,
+            "second_better": 6,
+            "months": 299,
+            "pooled_first_percent": 1.9354119104415675,
+            "pooled_second_percent": 5.719667548264455
+          },
+          "own_minus_kin": {
+            "n": 100,
+            "mean": -3.359246816869873,
+            "lo": -4.122660291242367,
+            "hi": -2.6186932023690757,
+            "first_better": 96,
+            "second_better": 4,
+            "months": 599,
+            "pooled_first_percent": 2.2873180255404706,
+            "pooled_second_percent": 5.925694722175421
+          }
+        },
+        "months_1_2": {
+          "p1_minus_own": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p2_minus_own": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p1_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "p2_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          },
+          "own_minus_kin": {
+            "n": 0,
+            "mean": null,
+            "months": 0,
+            "pooled_first_percent": null,
+            "pooled_second_percent": null
+          }
+        }
+      },
+      "bins": [
+        {
+          "past_months": "6-11",
+          "series": 100,
+          "months": 299,
+          "own_percent": 1.8903289353960495,
+          "kin_percent": 5.719667548264455,
+          "p1_percent": 1.9350733867913594,
+          "p2_percent": 1.9354119104415675
+        }
+      ],
+      "fixed_k": [
+        {
+          "past_months": "6-11",
+          "months": 599,
+          "own_percent": 2.2873180255404706,
+          "kin_percent": 5.925694722175421,
+          "k_0.25_percent": 2.3188303111316397,
+          "k_0.5_percent": 2.3614457136431186,
+          "k_1_percent": 2.4723886442673533,
+          "k_2_percent": 2.7246520447751057,
+          "k_3_percent": 2.9653831761475122,
+          "k_6_percent": 3.532900939740135,
+          "k_12_percent": 4.2111845134811645,
+          "k_24_percent": 4.832944808307618,
+          "k_48_percent": 5.2937691697327764
+        }
+      ],
+      "halves": {
+        "median_utilisation": 0.0603641475607773,
+        "low": {
+          "series": 50,
+          "own_percent": 2.4714530123973257,
+          "kin_percent": 7.5152000747057075,
+          "p1_percent": 2.545916232767818,
+          "p2_percent": 2.4648382562789246,
+          "p1_minus_own": {
+            "n": 50,
+            "mean": 0.0663307721186162,
+            "lo": 0.02905878936759958,
+            "hi": 0.10344903067505404,
+            "first_better": 16,
+            "second_better": 34
+          },
+          "p2_minus_own": {
+            "n": 50,
+            "mean": 0.03663717724083054,
+            "lo": -0.22422761334437272,
+            "hi": 0.2331054735338154,
+            "first_better": 7,
+            "second_better": 21
+          }
+        },
+        "high": {
+          "series": 50,
+          "own_percent": 1.3448612905981545,
+          "kin_percent": 4.03430475378197,
+          "p1_percent": 1.3617104480954116,
+          "p2_percent": 1.4384699433352464,
+          "p1_minus_own": {
+            "n": 50,
+            "mean": 0.016273219148289653,
+            "lo": -0.006260314093761553,
+            "hi": 0.038973165476223814,
+            "first_better": 18,
+            "second_better": 32
+          },
+          "p2_minus_own": {
+            "n": 50,
+            "mean": 0.11032774097038761,
+            "lo": 0.029503416513581193,
+            "hi": 0.19796184720784965,
+            "first_better": 8,
+            "second_better": 17
+          }
+        }
+      },
+      "k_chosen": {
+        "by_calendar_month": {
+          "n": 4,
+          "q25": 0.25,
+          "median": 0.25,
+          "q75": 0.25,
+          "mean": 0.25
+        },
+        "calendar_months": 4,
+        "over_scored_months": {
+          "0.25": 299,
+          "0.5": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "6": 0,
+          "12": 0,
+          "24": 0,
+          "48": 0
+        }
+      },
+      "w_chosen_late": {
+        "1": 170,
+        "0.9": 47,
+        "0.75": 32,
+        "0.5": 21,
+        "0.25": 11,
+        "0.1": 1,
+        "0": 17
+      }
+    }
+  },
+  "check": {
+    "recomputed": {
+      "hold": 3.823348817893551,
+      "own": 3.48685428755825,
+      "o12": 3.2559870112265124,
+      "k0": 5.513755619496837,
+      "k1": 4.900001430516217
+    },
+    "e18": {
+      "hold": 3.8233488178935553,
+      "own": 3.4868542875582516,
+      "o12": 3.2559870112265146,
+      "k0": 5.5137556194968385,
+      "k1": 4.900001430516217
+    },
+    "largest_difference": 4.440892098500626e-15
+  }
+}

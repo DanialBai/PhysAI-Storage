@@ -1,0 +1,52 @@
+{
+  "homes": 81,
+  "home_years": 243,
+  "worst_store_violation_kwh": 9.992007221626409e-15,
+  "bill_Jown": 1632.1248083073815,
+  "contrasts": {
+    "stake:S_minus_Jown": {
+      "mean": 107.59645638585452,
+      "lo": 94.08425203644997,
+      "hi": 120.6479582636797,
+      "positive": 77,
+      "percent_of_bill_S": 6.184695133034828
+    },
+    "coordination:B_minus_Jown": {
+      "mean": -64.69168843239336,
+      "lo": -70.52128919785552,
+      "hi": -58.92041479626666,
+      "positive": 0,
+      "percent_of_bill_S": -3.718508806282851
+    },
+    "foresight:Jown_minus_D": {
+      "mean": 162.54702972039934,
+      "lo": 152.3055124694535,
+      "hi": 173.1755890285628,
+      "positive": 81,
+      "percent_of_bill_S": 9.343280042568265
+    },
+    "kin_for_both:Jkin_minus_Jown": {
+      "mean": 26.553589634803387,
+      "lo": 18.681994223325958,
+      "hi": 35.045281586406084,
+      "positive": 59,
+      "percent_of_bill_S": 1.526312874004306
+    },
+    "against_record:Jown_minus_record_Jown": {
+      "mean": 51.11298595665797,
+      "lo": 46.5800054505606,
+      "hi": 55.969144991987164,
+      "positive": 81,
+      "percent_of_bill_S": 2.9379985744826023
+    }
+  },
+  "home_years_below_ceiling": 0,
+  "protocol": "analysis/WORLD_SPEC.md section 24.6 (post hoc)",
+  "tank_value_at_horizon": 0.0495,
+  "battery_kwh_kw": [
+    7.0,
+    3.5
+  ],
+  "days": null,
+  "seconds": 910.3603936060099
+}

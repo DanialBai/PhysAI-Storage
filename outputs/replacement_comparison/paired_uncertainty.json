@@ -1,0 +1,44 @@
+{
+  "draws": 2000,
+  "excess_loss_per_home_year": {
+    "estimate": 4.5428952663032875,
+    "high": 5.412367447766193,
+    "low": 3.5757626701186016
+  },
+  "exposed_home_years": 3446,
+  "fast_loss": {
+    "estimate": 4.999769223188282,
+    "high": 5.7884770005793795,
+    "low": 4.1384743981739955
+  },
+  "households": 299,
+  "input_sha256": {
+    "contrasts.csv.gz": "252e9f3183b10d1256539c31a1f9ed6951261b8e4bec8ed51f5370069e942f7f",
+    "home_metrics.csv.gz": "9d4e77af44f6a31cb1a3993bd0267a938c5a513fb6d92f0e5f0798cfa49a7b56"
+  },
+  "loss_to_gain": {
+    "estimate": 10.943432313973721,
+    "high": 20.733383320766738,
+    "low": 6.611313400631612
+  },
+  "nonpositive_bootstrap_gain": 0,
+  "scenarios": {
+    "above_ten": 39,
+    "count": 100,
+    "median": 9.095182189848384,
+    "p05": 5.972419207264287,
+    "p95": 14.252985835001251
+  },
+  "script_sha256": "e039737ed8591a01b724fecadbe83f25eb81d30f33ecd1e1784d8c37ff40eecd",
+  "seed": [
+    20261119,
+    0,
+    0,
+    30
+  ],
+  "slow_gain": {
+    "estimate": 0.45687395688499416,
+    "high": 0.6758099557430075,
+    "low": 0.2567535322342236
+  }
+}

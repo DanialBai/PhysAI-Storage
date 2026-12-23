@@ -1,0 +1,95 @@
+{
+  "samples": 300768,
+  "start": "2024-03-27T11:34:27",
+  "end": "2024-04-15T02:00:00",
+  "calendar_span_hours": 446.42583333333334,
+  "opens": 20,
+  "closes": 20,
+  "boundary_pairs": 19,
+  "long_gap_pairs": 2,
+  "nonpositive_pairs": 4,
+  "contiguous_pairs": 300742,
+  "incomplete_port_pairs": 2,
+  "common_hours": 418.43361111111113,
+  "signed_port_balance_kwh": 1.1368683772161603e-13,
+  "net_grid_import_kwh": -245.494718875,
+  "residual_w_on_common_intervals": {
+    "n": 300740,
+    "mean": 2.3980876398101405e-17,
+    "median": 0.0,
+    "q25": 0.0,
+    "q75": 0.0
+  },
+  "energy_and_hours": [
+    {
+      "port": "P_pan",
+      "valid_hours": 418.43583333333333,
+      "energy_kwh": 475.84722105555556,
+      "above_50w_hours": 186.41,
+      "common_energy_kwh": 475.84722105555556
+    },
+    {
+      "port": "P_imp",
+      "valid_hours": 418.43583333333333,
+      "energy_kwh": 0.22093097222222222,
+      "above_50w_hours": 0.5163888888888889,
+      "common_energy_kwh": 0.22093097222222222
+    },
+    {
+      "port": "P_des",
+      "valid_hours": 418.43583333333333,
+      "energy_kwh": 121.03619930555556,
+      "above_50w_hours": 262.2113888888889,
+      "common_energy_kwh": 121.03550408333334
+    },
+    {
+      "port": "P_pila",
+      "valid_hours": 418.43583333333333,
+      "energy_kwh": 0.0,
+      "above_50w_hours": 0.0,
+      "common_energy_kwh": 0.0
+    },
+    {
+      "port": "P_viv",
+      "valid_hours": 418.43361111111113,
+      "energy_kwh": 162.21732455555554,
+      "above_50w_hours": 409.87916666666666,
+      "common_energy_kwh": 162.21732455555554
+    },
+    {
+      "port": "P_exp",
+      "valid_hours": 418.43583333333333,
+      "energy_kwh": 245.7156498472222,
+      "above_50w_hours": 92.84291666666667,
+      "common_energy_kwh": 245.7156498472222
+    },
+    {
+      "port": "P_car",
+      "valid_hours": 418.43583333333333,
+      "energy_kwh": 91.12314490277777,
+      "above_50w_hours": 71.85472222222222,
+      "common_energy_kwh": 91.12314490277777
+    },
+    {
+      "port": "P_elec",
+      "valid_hours": 418.435,
+      "energy_kwh": 83.60782805555556,
+      "above_50w_hours": 87.59222222222223,
+      "common_energy_kwh": 83.60775305555555
+    },
+    {
+      "port": "P_comp",
+      "valid_hours": 418.43361111111113,
+      "energy_kwh": 2.8569643055555556,
+      "above_50w_hours": 5.80375,
+      "common_energy_kwh": 2.8569643055555556
+    },
+    {
+      "port": "P_pur",
+      "valid_hours": 418.435,
+      "energy_kwh": 11.582901388888889,
+      "above_50w_hours": 35.67736111111111,
+      "common_energy_kwh": 11.582819444444443
+    }
+  ]
+}

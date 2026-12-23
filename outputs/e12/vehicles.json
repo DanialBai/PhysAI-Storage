@@ -1,0 +1,27 @@
+{
+  "errors_kwh": {
+    "german": {
+      "mean": 1.1298009846607724,
+      "median": 1.2172009846607725
+    },
+    "hold": {
+      "mean": 1.6490999999999993,
+      "median": 1.7364999999999995
+    },
+    "own": {
+      "mean": 1.6255102564102533,
+      "median": 1.470525641025631
+    }
+  },
+  "german_ties": {
+    "hold": 0,
+    "own": 0
+  },
+  "german_wins": {
+    "hold": 10,
+    "own": 8
+  },
+  "horizon_days": 700,
+  "paired_vehicles": 10,
+  "prediction_sha256": "a752037e92f35048e4ca427db36ee1f1577b97d99f35e7b9cce97e65c1171d35"
+}

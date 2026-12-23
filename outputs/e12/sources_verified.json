@@ -1,0 +1,110 @@
+[
+  {
+    "bytes": 4277068,
+    "file": "ACES_2020.pdf",
+    "sha256": "30eaac0186531294e8a02292ba0a46e2eacc7285f87e443a13f79792bbe86ed3",
+    "source": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/238801002/ACES_project_final_report_04_11_2020.pdf"
+  },
+  {
+    "bytes": 3140936,
+    "file": "Thingvad_2021.pdf",
+    "sha256": "db2220fa5ff3bead0c5ab78e560ca1939d0b1b4165fb5212dba01d47b9372e93",
+    "source": "https://backend.orbit.dtu.dk/ws/files/251913315/09468399.pdf"
+  },
+  {
+    "bytes": 83771698,
+    "file": "GITT_OCV.mpt",
+    "sha256": "c6741d932e35414a5c30e34e03a03bf9f011ad6eb10c647e8312deff201151a5",
+    "source": "https://ora.ox.ac.uk/objects/uuid:e41d3d4c-f74e-4d76-81fd-0caa77ec6cec/files/dw0892b24g"
+  },
+  {
+    "bytes": 1153,
+    "file": "LICENSE",
+    "sha256": "8f93512c89ad9a4519834b315d7aa089bd3b567c805134043f382a27ada0a607",
+    "source": "https://ora.ox.ac.uk/objects/uuid:e41d3d4c-f74e-4d76-81fd-0caa77ec6cec/files/r3b591896q"
+  },
+  {
+    "bytes": 30337,
+    "file": "meta_data.csv",
+    "sha256": "3561d90a99b3b07dc8b256bae873cae55ce1183fdcf9538cd46466ebd5025490",
+    "source": "https://ora.ox.ac.uk/objects/uuid:e41d3d4c-f74e-4d76-81fd-0caa77ec6cec/files/dtd96k277p"
+  },
+  {
+    "bytes": 3076,
+    "file": "readme.md.txt",
+    "sha256": "2ebfbb40bd60073dffc6600d32e63b256547aae4ba4d59eb9e61896b28454237",
+    "source": "https://ora.ox.ac.uk/objects/uuid:e41d3d4c-f74e-4d76-81fd-0caa77ec6cec/files/rkw52j8536"
+  },
+  {
+    "bytes": 292802485,
+    "file": "set_0.zip",
+    "sha256": "dc96006e960663f46a6b7dfe331eb8467d067cd3c57f1b041caaca37f60c3fa7",
+    "source": "https://ora.ox.ac.uk/objects/uuid:e41d3d4c-f74e-4d76-81fd-0caa77ec6cec/files/d3b591882v"
+  },
+  {
+    "bytes": 287351389,
+    "file": "set_1.zip",
+    "sha256": "a08ac13f23789ef9d262f5760ebd4021c878b164bda3317679a088f73fbc162b",
+    "source": "https://ora.ox.ac.uk/objects/uuid:e41d3d4c-f74e-4d76-81fd-0caa77ec6cec/files/d7d278t433"
+  },
+  {
+    "bytes": 81975272,
+    "file": "set_10.zip",
+    "sha256": "3466d4ecfadab3754432afae518a9abb8384b5b1da780147fb318bd267f849e9",
+    "source": "https://ora.ox.ac.uk/objects/uuid:e41d3d4c-f74e-4d76-81fd-0caa77ec6cec/files/d9g54xh85t"
+  },
+  {
+    "bytes": 284543563,
+    "file": "set_2.zip",
+    "sha256": "2b479e45853358c0f9b1ede5a54b20f3780c8bed7cfc978577d185266e27a5eb",
+    "source": "https://ora.ox.ac.uk/objects/uuid:e41d3d4c-f74e-4d76-81fd-0caa77ec6cec/files/dqj72p736b"
+  },
+  {
+    "bytes": 288562736,
+    "file": "set_3.zip",
+    "sha256": "e95beb1cd12d57d1655d3675410e452dbbd029f12795a38c3cb69c14a165fa4c",
+    "source": "https://ora.ox.ac.uk/objects/uuid:e41d3d4c-f74e-4d76-81fd-0caa77ec6cec/files/d8049g533x"
+  },
+  {
+    "bytes": 291836884,
+    "file": "set_4.zip",
+    "sha256": "b7d80036afef0df71ddbbaa63b7d09045013cd35e55c8a8cbeb3ccbc2018e905",
+    "source": "https://ora.ox.ac.uk/objects/uuid:e41d3d4c-f74e-4d76-81fd-0caa77ec6cec/files/df7623c86j"
+  },
+  {
+    "bytes": 280380830,
+    "file": "set_5.zip",
+    "sha256": "2502d02227cb2268cb0b83764d3a1121c796a8bf9ce22f4d9996dc5e3d341615",
+    "source": "https://ora.ox.ac.uk/objects/uuid:e41d3d4c-f74e-4d76-81fd-0caa77ec6cec/files/dcz30ps94w"
+  },
+  {
+    "bytes": 300798725,
+    "file": "set_6.zip",
+    "sha256": "f480305949a13a86575b017e7446258b08650114b8b83b6144f5b4625692da38",
+    "source": "https://ora.ox.ac.uk/objects/uuid:e41d3d4c-f74e-4d76-81fd-0caa77ec6cec/files/dgt54kn28c"
+  },
+  {
+    "bytes": 264814532,
+    "file": "set_7.zip",
+    "sha256": "541227e780cc47652bfa1292025b4e5fbf61cf52234cb6b61d58d83128cb80cd",
+    "source": "https://ora.ox.ac.uk/objects/uuid:e41d3d4c-f74e-4d76-81fd-0caa77ec6cec/files/drx913q19w"
+  },
+  {
+    "bytes": 283778513,
+    "file": "set_8.zip",
+    "sha256": "abc241c3b6b31dc4afb8580c1441916fb8c5f7bf50aff80f53634979c1914eef",
+    "source": "https://ora.ox.ac.uk/objects/uuid:e41d3d4c-f74e-4d76-81fd-0caa77ec6cec/files/dp8418n53w"
+  },
+  {
+    "bytes": 300694522,
+    "file": "set_9.zip",
+    "sha256": "39805140844500eb203d64c4166c4b583a3bfb7a0f6a1ba0cce6c3da05feaae2",
+    "source": "https://ora.ox.ac.uk/objects/uuid:e41d3d4c-f74e-4d76-81fd-0caa77ec6cec/files/dfq977v07k"
+  },
+  {
+    "bytes": 717,
+    "file": "zip_to_npy.py",
+    "sha256": "7fe486cf8c4b21442ecee7708e6533578581e60f34a250722774b7e0eae4aa72",
+    "source": "https://ora.ox.ac.uk/objects/uuid:e41d3d4c-f74e-4d76-81fd-0caa77ec6cec/files/dxp68kg603"
+  }
+]
