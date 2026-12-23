@@ -92,5 +92,9 @@
   "outputs/e25/schedule_all.csv": "0ffe78992783907823c9cfb43bb216e398433ef982e8e855bc261569c1999a41",
   "outputs/e25/sites.csv": "ab22aaa5bb15e93e47ad83e0defb35767c8c169b7e247d81b8885a6c153ac50c",
   "outputs/e25/states.json": "ee70221093b7b355efa4881e0c967db3c4cc7dc73c1dfc7c409fad864389fad1",
+  "outputs/e26/kernel_li.csv": "4bc5521f3b6f205ea8493d64a4c93899e85f30b1ebb0631ac66d380ac3c8b8c2",
+  "outputs/e26/kernel_ps.csv": "7b7b8239cd21e9196187ff9aecd2ad303da30d2620a4d01f423b774e1d4899d0",
+  "outputs/e26/kernel_small.csv": "431f4cf650390710d8736bd52cc0bdfa5d21dc96d5a8f0a9a1a2137d5f627c4f",
+  "outputs/e26/results.json": "e5249a0fa1d217971a4fd46c3dd11a87d04ee0c0c8b220503f3c0a7897463808",
   "outputs/replacement_comparison/paired_uncertainty.json": "5d7f8be46b647ed10ecea0a58fc28e717863bacc47404a19134f57da6c7d532a"
 }

@@ -10,11 +10,14 @@ The links below identify the releases used in *Physical artificial intelligence 
 | Australian home batteries | [Sturmberg and Shaw, ACT NextGen trial (2025)](https://doi.org/10.5281/zenodo.14885589) | Monthly energy flows for 100 batteries and parameter estimates for simulated dispatch. |
 | Australian solar homes | [Ausgrid Solar home electricity data, archived ZIP](https://pierreh.eu/downloads/Ausgrid_solar_home_data.zip) | Half-hourly consumption, generation and controlled load from July 2010 to June 2013. The simulations use 299 homes for battery replacement and 81 for water heating. |
 | German home batteries | [Figgener et al., system metadata (2024)](https://doi.org/10.5281/zenodo.12091223), `Metadata_and_Code.zip`, and [source data for Fig. 8](https://static-content.springer.com/esm/art%3A10.1038%2Fs41560-024-01620-9/MediaObjects/41560_2024_1620_MOESM2_ESM.xlsx) from [the associated article](https://doi.org/10.1038/s41560-024-01620-9) | Nominal capacities and measured capacity tests for the last-test forecasts and the shared rate of decline. |
+| Published fleet efficiency | [US Energy Information Administration, Today in Energy, 12 February 2021](https://www.eia.gov/todayinenergy/detail.php?id=46756) | Fleet-average monthly round-trip efficiencies for 2019, 82% for utility-scale batteries and 79% for pumped storage, used as the least specific starting estimate in E26. |
 | Danish electric vans | [Thingvad et al. (2021), Table V](https://doi.org/10.1109/TVT.2021.3093161) · [DTU copy](https://backend.orbit.dtu.dk/ws/files/251913315/09468399.pdf) | Measured values outside parentheses for ten vans, converted to kWh using 23.0 kWh of initial usable capacity. |
 
 The ACT batteries and Ausgrid homes came from separate studies. The dispatch experiment paired them by simulation. The Ausgrid analysis used an archive because the original provider had removed the download. The archive's SHA-256 is `5a766f52b6c8b3b72730380f4422e478934bc94640a4b089dd0e0e3c055c5d82`.
 
 The US tables are derived from the [Public Utility Data Liberation Project release by Selvans et al.](https://doi.org/10.5281/zenodo.24119965) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The original SQLite archive had SHA-256 `5629e1d00a2b770dad6cebf97f0b609ec5b974dc270218bf45c7d87d7983d295`. We selected storage filings, aggregated them by plant, prime mover and month, applied the reporting criteria and added forecasts. The Australian household simulations derive from Ausgrid's Solar home electricity data ([CC BY 3.0 AU](https://creativecommons.org/licenses/by/3.0/au/)).
+
+The two published efficiencies were read from the EIA page on 23 December 2026 through a page-retrieval tool. A direct download from the analysis workstation was refused, so no archived copy of that page accompanies the study.
 
 The German workbook has two measures. For the German last-test forecasts, divide measured capacity in Ah (column D of `Fig 8 a)-d)`) by nominal capacity in Ah (column B of `Metadata_Systems.xlsx`). For the shared rate applied to vans, use the corresponding kWh values in columns E and D.
 
@@ -54,7 +57,7 @@ cp outputs/e17/targets_e17.csv "$PROJECT/outputs/field_validation/e17/"
 python hpc/e21_clean.py "$PROJECT"
 ```
 
-The new comparison is written to `$PROJECT/outputs/field_validation/e21/`. The historical files distributed under [outputs/e21](outputs/e21/) use the public ACT labels. Match summaries by technology and history length.
+The new comparison is written to `$PROJECT/outputs/field_validation/e21/`. To repeat E26 afterwards, run `python hpc/e26_kernel.py "$PROJECT"`. It reads the same database and the two E21 plant tables in that folder, refuses tables whose checksums differ from the archived ones, and writes to `$PROJECT/outputs/field_validation/e26/`. The historical files distributed under [outputs/e21](outputs/e21/) use the public ACT labels. Match summaries by technology and history length.
 
 ### Simulated dispatch and heating
 

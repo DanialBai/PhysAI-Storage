@@ -12,7 +12,8 @@ import sys
 from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
-MAIN = ["e25/fig_" + name for name in ("overview", "individual", "source", "length", "capacity", "dispatch")]
+MAIN = ["e25/fig_overview", "e25/fig_individual", "e25/fig_source", "e25/fig_length", "e26/fig_start",
+        "e25/fig_capacity", "e25/fig_dispatch"]
 SUPPLEMENT = [
     "e25/fig_history", "e15/fig_contract", "fig4_transfer", "fig5_cold_start_e8",
     "fig6_ratio_e8", "e12/fig_replacement", "fig3_ladders", "e14/fig_window_errors",
@@ -66,6 +67,31 @@ def comparisons():
         text = ", ".join(f"{r} {v:.2f}%" for r, v in numbers.items())
         print(f"{label} ({len(rows):,} months)  {text}")
 
+    # Figure 5 pools the same errors by the origin of a starting estimate and the way the own record is added.
+    study = read("outputs/e26/results.json")["families"]["li"]
+    rows = list(records("e26/kernel_li.csv"))
+    first = [r for r in rows if int(r["n"]) == 0]
+    intake = math.fsum(float(r["c"]) for r in first)
+    numbers = {}
+    for rule in ("pub", "other", "kin"):
+        numbers[rule] = 100 * math.fsum(abs(float(r[rule]) - float(r["c"])) for r in first) / intake
+        check(numbers[rule], study["first"]["rules"][rule]["pooled"], f"First month {rule}")
+    text = ", ".join(f"{r} {v:.2f}%" for r, v in numbers.items())
+    print(f"Starting estimates alone, first month ({len(first):,} months)  {text}")
+    for band, low, high in [("1-2", 1, 2), ("12+", 12, math.inf)]:
+        part = [r for r in rows if low <= int(r["n"]) <= high]
+        tab = study["by_n"][band]["all"]
+        intake = math.fsum(float(r["c"]) for r in part)
+        check(len(part), tab["months"], band)
+        check(intake, tab["intake"], band)
+        numbers = {}
+        for rule in ("own", "kin", "kin_learned", "kin_bayes", "other_fixed", "other_bayes", "pub_fixed"):
+            err = math.fsum(abs(float(r[rule]) - float(r["c"])) for r in part)
+            numbers[rule] = 100 * err / intake
+            check(numbers[rule], tab["rules"][rule]["pooled"], f"{band} {rule}")
+        text = ", ".join(f"{r} {v:.2f}%" for r, v in numbers.items())
+        print(f"Lithium-ion plants, {band} earlier records ({len(part):,} months)  {text}")
+
     pairs = list(records("e22/pairs.csv"))
     params = read("outputs/e24/results.json")["parameters"]
     check(len(pairs), read("outputs/e22/results.json")["paired"]["homes"], "Pair count")
@@ -87,7 +113,7 @@ def command(cwd, *args):
 
 def tests():
     command(ROOT, "hpc/e21_test.py")
-    for script in ["e22_link", "e23_heat", "e24_reread", "e25_figures"]:
+    for script in ["e22_link", "e23_heat", "e24_reread", "e25_figures", "e26_kernel"]:
         command(ROOT, f"hpc/{script}.py", "--self-test")
 
 
@@ -106,11 +132,12 @@ def render(full):
         out = work / "outputs"
         (out / "tables").mkdir(exist_ok=True)
         command(work, "src/x56_figures.py")
+        command(work, "src/x57_kernel.py", "figure", "text")
         figures = MAIN + (SUPPLEMENT if full else SUPPLEMENT[:1])
         if full:
             supplement.render(work)
         fragments = read("checks/typeset.json")
-        selected = [f for f in fragments if full or f.startswith("e25/")]
+        selected = [f for f in fragments if full or f.startswith(("e25/", "e26/"))]
         for path in selected:
             normalized = (out / path).read_text(encoding="utf-8").encode("utf-8")
             if hashlib.sha256(normalized).hexdigest() != fragments[path]:

@@ -747,7 +747,7 @@ percentile intervals from 2,000 resamples of plant series.}}
 \end{{figure}}
 
 \paragraph{{Examples.}} The plant in Fig.~3a of the main text is the one nearest the median errors of all three sources at once, in
-log distance, among lithium-ion plants with at least 36 scored months. The household in Fig.~6a is the pair nearest the
+log distance, among lithium-ion plants with at least 36 scored months. The household in Fig.~7a is the pair nearest the
 means of three paired differences, each divided by its standard deviation. They are the changes in monthly error and in bill from the
 fleet to the individual estimate and the saving from knowing the assigned parameters. Replaying its four plans returned the stored bills
 to within $10^{{-6}}$ dollars. We first drew three January days. The plans lay closer together there than in the other periods, so we

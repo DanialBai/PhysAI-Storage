@@ -11,10 +11,11 @@ This English digest describes the study designs, the order in which they were de
 | E23 | How well does a heater's previous year predict its next one? | Exploratory comparison, 21 December 2026, after E3a and E17–E20 | 1 |
 | E24 | How do assets differ, and how do forecast and bill differences relate? | Post hoc descriptions of E21 and E22, 22 December 2026 | 1 and 4 |
 | E25 | Which observations and examples underlie the figures? | Post hoc descriptions and a dispatch replay, 22 December 2026 | 1, 2 and 4 |
+| E26 | How specific must a starting estimate be, and what does it add to a plant's own record? | Retrospective comparison with five written expectations, 23 December 2026, after E21–E25 | 1 |
 
-All five analyses were post hoc relative to earlier work. For E21–E23 the comparisons were specified before the respective new scores were calculated. E24 and E25 describe existing forecasts. None of these analyses constitutes a prospective deployment.
+All six analyses were post hoc relative to earlier work. For E21–E23 and E26 the comparisons were specified before the respective new scores were calculated. E24 and E25 describe existing forecasts. None of these analyses constitutes a prospective deployment.
 
-The dated protocols in Chinese accompany the code for [E21](../hpc/e21_protocol.md), [E22](../hpc/e22_protocol.md), [E23](../hpc/e23_protocol.md), [E24](../hpc/e24_protocol.md) and [E25](../hpc/e25_protocol.md), including the [dispatch addendum](../hpc/e25_schedule.md). The opening sentences of E24 and E25 were edited for release to remove internal drafting references. The analysis definitions are unchanged.
+The dated protocols in Chinese accompany the code for [E21](../hpc/e21_protocol.md), [E22](../hpc/e22_protocol.md), [E23](../hpc/e23_protocol.md), [E24](../hpc/e24_protocol.md), [E25](../hpc/e25_protocol.md) and [E26](../hpc/e26_protocol.md), including the [dispatch addendum](../hpc/e25_schedule.md). The opening sentences of E24, E25 and E26 were edited for release to remove internal drafting references. The analysis definitions are unchanged.
 
 ## E21. Monthly intake conditional on use
 
@@ -106,7 +107,7 @@ These descriptions in `e24_reread.py` followed inspection of the results. They r
 
 ## E25. Figure definitions and example selection
 
-`e25_figures.py` assembled descriptive tables and `x56_figures.py` drew the six main figures and Supplementary Figure 1. The examples illustrate stored comparisons. Most descriptive values had already been inspected when the rules were documented. The direction of the German capacity errors had yet to be examined.
+`e25_figures.py` assembled descriptive tables and `x56_figures.py` drew six of the main figures and Supplementary Figure 1. Figure 5 was added with E26, so the capacity and dispatch figures are now Figures 6 and 7. The examples illustrate stored comparisons. Most descriptive values had already been inspected when the rules were documented. The direction of the German capacity errors had yet to be examined.
 
 | Figure | Selection or transformation |
 | --- | --- |
@@ -114,11 +115,44 @@ These descriptions in `e24_reread.py` followed inspection of the results. They r
 | 2. Individual differences | Use the E24 ratios. Count values outside the displayed 40–110% range. Among ACT homes sharing the most frequent combination of rated energy and peak power, select the two with 12 positive-intake months nearest the lower and upper quartiles of the group medians. The fitted lines describe daily loss versus daily delivery adjusted for inventory. Shared ratings alone cannot identify a common model. |
 | 3. Forecast sources | Calculate error within each positive-intake series using the E21 later-history comparison. Count sites above 20%, 50% and 100% local error and their shares of intake. Among lithium-ion plants with at least 36 scored months, minimise the sum of squared log distances from the three source-specific median errors. |
 | 4. Record length | Calculate pooled errors at each of 1–35 previous records for all eligible lithium-ion plants and the fixed cohort. Inspect the largest individual contribution to the highest local error after at least 12 records. Keep the observation in the analysis. |
-| 5. Capacity and annual efficiency | For ten vans and eleven German systems, compare the mean measured decline with the mean predicted decline and count final values below the shared forecast. Use the existing E13 annual plant errors for the separate efficiency panel. |
-| 6. Dispatch | Select the pair nearest the means of three differences, each scaled by its standard deviation. Use the local minus peer changes in monthly absolute error and bill, and the peer minus known-parameter bill. Verify the four replayed bills within A$0.000001 of their stored values. |
+| 6. Capacity and annual efficiency | For ten vans and eleven German systems, compare the mean measured decline with the mean predicted decline and count final values below the shared forecast. Use the existing E13 annual plant errors for the separate efficiency panel. |
+| 7. Dispatch | Select the pair nearest the means of three differences, each scaled by its standard deviation. Use the local minus peer changes in monthly absolute error and bill, and the peer minus known-parameter bill. Verify the four replayed bills within A$0.000001 of their stored values. |
 | Supplementary 1. Available and used history | Contrast the changing samples by record length with the E21 fixed-target ratio comparison. |
 
-**Dispatch addendum.** The initial three January days showed unusually similar plans. `e25_schedule.py` subsequently exported all four periods for the same pair. Figure 6 uses the fourth and fifth days in both January and October to show periods with and without peak pricing. `schedule_all.csv` contains the complete replay.
+**Dispatch addendum.** The initial three January days showed unusually similar plans. `e25_schedule.py` subsequently exported all four periods for the same pair. Figure 7 uses the fourth and fifth days in both January and October to show periods with and without peak pricing. `schedule_all.csv` contains the complete replay.
+
+## E26. Starting estimates and a plant's own record
+
+`e26_kernel.py` asks two things on the E21 records. Before a plant has a record of its own, how specific must a starting estimate be? Once the record exists, how much does the origin of the start still matter? The comparison followed everything above. A regrouping of the stored E21 forecasts by number of records, including the other technology used alone, had been inspected the same day. No combination of a start with the own record had been scored, apart from the E21 weighted average.
+
+**Records and checks.** Apply the E21 rules. Besides lithium-ion plants and pumped storage, read sodium-based (NAB), nickel-based (NIB), flow (FLB, as filed) and mixed-chemistry battery plants by the dated technology filing, and flywheels by prime mover FW. No compressed-air series files monthly quantities. Home batteries are left out because, in the order of observation, the homes of 2018 had no US source with twelve reported months. Before scoring, verify the checksums of the two E21 plant tables, require the lithium-ion and pumped-storage series to equal the E21 selection, and recalculate `own`, `ratio`, `kin`, `median`, `swap`, `other` and the weighted average row by row. Stop without output if any value differs by more than $10^{-9}$ in relative terms.
+
+**Starting estimates.** Five estimates use no record of the target.
+
+| Code | Estimator |
+| --- | --- |
+| `pub` | Divide delivery by the fleet-average monthly round-trip efficiency published for 2019, 0.82 for batteries and 0.79 for pumped storage, with no time term. The value appeared in February 2021. It is a reference for earlier months, and the months from March 2021 are also reported separately. |
+| `other` | The E21 estimate from the other of the two large technologies. |
+| `rest` | Component medians of the eligible sources of all other families pooled, at least three. The mixed-chemistry family may contain lithium-ion equipment. |
+| `median`, `kin` | The E21 estimates from all eligible plants of the family and from the 20 matched plants. |
+
+**Adding the own record.** With $n\geq1$ earlier records, combine the E21 local prediction with each start by three rules.
+
+1. *Fixed weight.* Put weight $n/(n+2)$ on the local prediction. This rule uses no past error of the family.
+2. *Learned weights.* Apply the E21 weighting rule separately for each start. With the matched plants it is the E21 weighted average.
+3. *Shrinkage.* For the sources $S$ of a start, take the medians $(\alpha_0,b_0)$ of $\alpha$ and $b=\beta/P$, the spreads $s_\alpha$ and $s_b$ as 1.4826 times the median absolute deviations across $S$, floored at 0.01 and 0.001, and the noise $\sigma$ as the median over $S$ of the root-mean-square residual $(C-\alpha x-\beta h)/(Ph)$ of each source's own fit, floored at $10^{-4}$. Over the target's latest 12 eligible months minimise
+
+$$
+\sum_j\Bigl(\frac{C_j}{Ph_j}-\alpha\frac{x_j}{Ph_j}-b\Bigr)^2+\Bigl(\frac{\sigma}{s_\alpha}\Bigr)^2(\alpha-\alpha_0)^2+\Bigl(\frac{\sigma}{s_b}\Bigr)^2(b-b_0)^2
+$$
+
+subject to $1\leq\alpha\leq5$ and $b\geq0$, with $P$ the target's current power, and predict $\alpha x+bPh$. The published efficiency has no sources and takes no shrinkage.
+
+**Scoring.** Use the E21 aggregate error on common site-months, by 0, 1, 2, 1–2, 3–5, 6–11 and at least 12 earlier records, and for the fixed cohort of plants. Resample whole series 2,000 times with seed 20261223. For the small families report counts and pooled errors only.
+
+**Expectations written before scoring.** (1) With one earlier record, pumped storage added by learned weights errs by at most 1.1 percentage points more than the matched plants added the same way, and by at most 0.3 points with three to five records. (2) With at least 12 records, every start added by learned weights lies within 0.05 points of the local prediction. (3) With one earlier record, the published efficiency and the pumped-storage coefficients used alone cannot be told apart. (4) In at least half of the small families with a start of their own kind, lithium-ion coefficients are no less accurate than that start, and at pumped storage a lithium-ion start added by learned weights lies within 0.05 points of the local prediction. (5) Shrinkage and learned weights with the matched plants differ by less than 0.1 points in every band. The protocol also fixed the wording each outcome would permit. Expectations 2 to 4 held, the fourth on a single small family. The first held for one record and failed narrowly for three to five. The fifth failed because shrinkage was more accurate with one and two records. Supplementary Note 1 reports the values and four observations made only after scoring.
+
+`x57_kernel.py` draws Figure 5 from the E26 summary and the E23 water-heater comparison and writes the corresponding numbers and tables. Before writing, it checks every statement of the manuscript that rests on E26 against the summary.
 
 ## Earlier experiments and guide to the supplement
 
